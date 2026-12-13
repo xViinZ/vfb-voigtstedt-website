@@ -1,1 +1,65 @@
 
+{
+  "gesamtvorstand": [
+    {
+      "name": "Name folgt",
+      "funktion": "Funktion folgt",
+      "foto": ""
+    },
+    {
+      "name": "Name folgt",
+      "funktion": "Funktion folgt",
+      "foto": ""
+    },
+    {
+      "name": "Name folgt",
+      "funktion": "Funktion folgt",
+      "foto": ""
+    },
+    {
+      "name": "Name folgt",
+      "funktion": "Funktion folgt",
+      "foto": ""
+    },
+    {
+      "name": "Name folgt",
+      "funktion": "Funktion folgt",
+      "foto": ""
+    }
+  ],
+  "fussball": [
+    {
+      "name": "Name folgt",
+      "funktion": "Funktion folgt",
+      "foto": ""
+    },
+    {
+      "name": "Name folgt",
+      "funktion": "Funktion folgt",
+      "foto": ""
+    },
+    {
+      "name": "Name folgt",
+      "funktion": "Funktion folgt",
+      "foto": ""
+    }
+  ],
+  "kegeln": [
+    {
+      "name": "Name folgt",
+      "funktion": "Funktion folgt",
+      "foto": ""
+    },
+    {
+      "name": "Name folgt",
+      "funktion": "Funktion folgt",
+      "foto": ""
+    },
+    {
+      "name": "Name folgt",
+      "funktion": "Funktion folgt",
+      "foto": ""
+    }
+  ]
+}
+

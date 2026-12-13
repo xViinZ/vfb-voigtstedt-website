@@ -1,1 +1,689 @@
 
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Entdecke den VfB Blau-Weiß Voigtstedt: unseren Verein, unsere Abteilungen, den Vorstand, unsere Sportanlage und die Mitgliedschaft.">
+
+  <title>Verein | VfB Blau-Weiß Voigtstedt</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* TITELBEREICH */
+
+    .club-hero {
+      background:linear-gradient(125deg,#08172e,#123b75);
+      color:#fff;
+      padding:85px 0 90px;
+    }
+
+    .club-hero .eyebrow {
+      color:#8dbaff;
+      font-size:12px;
+      font-weight:800;
+      letter-spacing:2px;
+    }
+
+    .club-hero h1 {
+      font-size:clamp(48px,8vw,95px);
+      font-weight:900;
+      line-height:1;
+      margin:22px 0;
+    }
+
+    .club-hero h1 em {
+      color:#86baff;
+      font-style:normal;
+    }
+
+    .club-hero p {
+      max-width:680px;
+      color:#d3e2f5;
+      font-size:17px;
+      line-height:1.7;
+    }
+
+    /* ALLGEMEINE BEREICHE */
+
+    .club-section {
+      padding:80px 0;
+    }
+
+    .club-section.alt {
+      background:#f5f7fb;
+    }
+
+    .club-section h2 {
+      color:#08172e;
+      font-size:clamp(28px,4vw,43px);
+      font-weight:900;
+      margin:12px 0 25px;
+      text-transform:uppercase;
+    }
+
+    .club-intro {
+      color:#5b6778;
+      line-height:1.9;
+      font-size:16px;
+      max-width:850px;
+    }
+
+    /* ÜBER UNS */
+
+    .about-grid {
+      display:grid;
+      grid-template-columns:1.3fr 1fr;
+      gap:55px;
+      align-items:center;
+    }
+
+    .about-visual {
+      background:linear-gradient(135deg,#102c55,#2265b1);
+      border-radius:8px;
+      padding:45px;
+      min-height:320px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      gap:20px;
+      color:#fff;
+    }
+
+    .about-visual img {
+      width:135px;
+      height:160px;
+      object-fit:contain;
+    }
+
+    .about-visual strong {
+      font-size:19px;
+      letter-spacing:1px;
+    }
+
+    /* ABTEILUNGEN */
+
+    .department-grid {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:22px;
+      margin-top:35px;
+    }
+
+    .department-card {
+      background:#fff;
+      border:1px solid #e4eaf3;
+      border-radius:8px;
+      padding:32px;
+      text-decoration:none;
+      display:flex;
+      flex-direction:column;
+      min-height:250px;
+      transition:transform .2s,box-shadow .2s;
+    }
+
+    .department-card:hover {
+      transform:translateY(-5px);
+      box-shadow:0 12px 28px rgba(8,23,46,.08);
+    }
+
+    .department-number {
+      color:#2265b1;
+      font-weight:900;
+      font-size:13px;
+      letter-spacing:2px;
+    }
+
+    .department-card h3 {
+      color:#08172e;
+      font-size:26px;
+      font-weight:900;
+      margin:22px 0 12px;
+    }
+
+    .department-card p {
+      color:#5b6778;
+      line-height:1.7;
+      margin:0 0 25px;
+      flex:1;
+    }
+
+    .department-link {
+      color:#1456a3;
+      font-size:13px;
+      font-weight:800;
+    }
+
+    /* VORSTAND */
+
+    .board-grid {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:22px;
+      margin-top:35px;
+    }
+
+    .board-card {
+      background:#fff;
+      border:1px solid #e4eaf3;
+      border-radius:8px;
+      overflow:hidden;
+    }
+
+    .board-photo {
+      height:190px;
+      background:linear-gradient(135deg,#e6edf7,#cbdcf1);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#58769c;
+    }
+
+    .board-photo svg {
+      width:65px;
+      height:65px;
+    }
+
+    .board-info {
+      padding:25px;
+    }
+
+    .board-info h3 {
+      color:#08172e;
+      font-size:20px;
+      margin:0 0 8px;
+    }
+
+    .board-info p {
+      color:#1456a3;
+      font-weight:700;
+      font-size:13px;
+      margin:0;
+    }
+
+    /* SPORTGELÄNDE */
+
+    .ground-grid {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:50px;
+      align-items:center;
+    }
+
+    .ground-visual {
+      min-height:300px;
+      background:linear-gradient(135deg,#102c55,#2265b1);
+      border-radius:8px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:35px;
+      color:#fff;
+      text-align:center;
+    }
+
+    .ground-visual span {
+      font-size:30px;
+      font-weight:900;
+      line-height:1.2;
+    }
+
+    .ground-text p {
+      color:#5b6778;
+      line-height:1.9;
+    }
+
+    /* MITGLIED WERDEN */
+
+    .membership-box {
+      background:#08172e;
+      color:#fff;
+      border-radius:8px;
+      padding:55px;
+      display:grid;
+      grid-template-columns:1.3fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    .membership-box h2 {
+      color:#fff;
+      margin:0 0 20px;
+    }
+
+    .membership-box p {
+      color:#d3e2f5;
+      line-height:1.8;
+      margin:0;
+    }
+
+    .membership-action {
+      display:flex;
+      justify-content:flex-end;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:900px) {
+      .about-grid,
+      .ground-grid,
+      .membership-box {
+        grid-template-columns:1fr;
+      }
+
+      .department-grid,
+      .board-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+      }
+
+      .membership-action {
+        justify-content:flex-start;
+      }
+    }
+
+    @media(max-width:650px) {
+      .club-hero {
+        padding:55px 0 65px;
+      }
+
+      .club-section {
+        padding:55px 0;
+      }
+
+      .department-grid,
+      .board-grid {
+        grid-template-columns:1fr;
+      }
+
+      .about-grid,
+      .ground-grid {
+        gap:30px;
+      }
+
+      .membership-box {
+        padding:30px;
+      }
+
+      .about-visual {
+        min-height:260px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="top">
+
+    <a class="brand" href="index.html">
+      <img
+        class="brand-logo"
+        src="VfB_Voigtstedt_Wappen.png"
+        alt="Vereinswappen VfB Blau-Weiß Voigtstedt">
+
+      <span>
+        VfB BLAU-WEISS
+        <small>VOIGTSTEDT</small>
+      </span>
+    </a>
+
+    <button
+      class="menu"
+      aria-label="Menü öffnen"
+      aria-expanded="false">
+      ☰
+    </button>
+
+    <nav id="nav" aria-label="Hauptnavigation">
+      <a href="index.html">Startseite</a>
+      <a href="fussball.html">Fußball</a>
+      <a href="kegeln.html">Kegeln</a>
+      <a href="freizeitsport.html">Freizeitsport</a>
+      <a class="active" href="verein.html">Verein</a>
+      <a href="sponsoren.html">Sponsoren</a>
+
+      <a
+        href="https://fcroeder.de/vfb-blau-weiss-voigtstedt-teamshop"
+        target="_blank"
+        rel="noopener noreferrer">
+        Vereinsshop
+      </a>
+
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- TITELBEREICH -->
+    <section class="club-hero">
+      <div class="wrap">
+
+        <div class="eyebrow">
+          VfB BLAU-WEISS VOIGTSTEDT / UNSER VEREIN
+        </div>
+
+        <h1>
+          UNSER<br>
+          <em>VEREIN.</em>
+        </h1>
+
+        <p>
+          Sport, Gemeinschaft und Heimat.
+          Der VfB Blau-Weiß Voigtstedt steht für
+          Zusammenhalt, Leidenschaft und
+          ein lebendiges Vereinsleben.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ÜBER UNS -->
+    <section class="club-section">
+      <div class="wrap">
+
+        <div class="about-grid">
+
+          <div>
+            <span class="kicker">WER WIR SIND</span>
+
+            <h2>
+              ÜBER UNS<span class="dot">.</span>
+            </h2>
+
+            <p class="club-intro">
+              Der VfB Blau-Weiß Voigtstedt ist ein
+              Sportverein, in dem Gemeinschaft und
+              sportliche Leidenschaft im Mittelpunkt stehen.
+            </p>
+
+            <p class="club-intro">
+              Ob auf dem Fußballplatz, beim Kegeln
+              oder im Freizeitsport – bei uns kommen
+              Menschen zusammen, die Freude an
+              Bewegung und am Vereinsleben haben.
+            </p>
+
+            <p class="club-intro">
+              Wir möchten unsere Tradition bewahren
+              und gleichzeitig die Zukunft unseres
+              Vereins aktiv gestalten.
+            </p>
+          </div>
+
+          <div class="about-visual">
+            <img
+              src="VfB_Voigtstedt_Wappen.png"
+              alt="Vereinswappen VfB Blau-Weiß Voigtstedt">
+
+            <strong>
+              VfB BLAU-WEISS VOIGTSTEDT
+            </strong>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABTEILUNGEN -->
+    <section class="club-section alt">
+      <div class="wrap">
+
+        <span class="kicker">SPORT BEIM VfB</span>
+
+        <h2>
+          UNSERE ABTEILUNGEN<span class="dot">.</span>
+        </h2>
+
+        <p class="club-intro">
+          Unser Verein bietet verschiedene Möglichkeiten,
+          gemeinsam Sport zu treiben und Teil unserer
+          Gemeinschaft zu werden.
+        </p>
+
+        <div class="department-grid">
+
+          <a class="department-card" href="fussball.html">
+            <span class="department-number">01 / SPORT</span>
+
+            <h3>FUSSBALL</h3>
+
+            <p>
+              Von unseren Nachwuchsmannschaften
+              bis zu den Männern – Fußball ist
+              ein wichtiger Bestandteil unseres Vereins.
+            </p>
+
+            <span class="department-link">
+              MEHR ERFAHREN ↗
+            </span>
+          </a>
+
+          <a class="department-card" href="kegeln.html">
+            <span class="department-number">02 / SPORT</span>
+
+            <h3>KEGELN</h3>
+
+            <p>
+              Konzentration, Präzision und Gemeinschaft
+              stehen bei unserer Kegelabteilung
+              im Mittelpunkt.
+            </p>
+
+            <span class="department-link">
+              MEHR ERFAHREN ↗
+            </span>
+          </a>
+
+          <a class="department-card" href="freizeitsport.html">
+            <span class="department-number">03 / SPORT</span>
+
+            <h3>FREIZEITSPORT</h3>
+
+            <p>
+              Gemeinsam aktiv bleiben, sich bewegen
+              und Freude am Sport haben.
+            </p>
+
+            <span class="department-link">
+              MEHR ERFAHREN ↗
+            </span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VORSTAND -->
+    <section class="club-section">
+      <div class="wrap">
+
+        <span class="kicker">DIE MENSCHEN DAHINTER</span>
+
+        <h2>
+          UNSER VORSTAND<span class="dot">.</span>
+        </h2>
+
+        <p class="club-intro">
+          Unser Vorstand kümmert sich um die
+          Organisation und Weiterentwicklung
+          des Vereins. Die Ansprechpartner
+          stellen wir hier in Kürze vor.
+        </p>
+
+        <div class="board-grid">
+
+          <!-- VORSITZENDER -->
+          <div class="board-card">
+            <div class="board-photo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
+              </svg>
+            </div>
+
+            <div class="board-info">
+              <h3>Name folgt</h3>
+              <p>VORSITZENDER</p>
+            </div>
+          </div>
+
+          <!-- STELLVERTRETER -->
+          <div class="board-card">
+            <div class="board-photo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
+              </svg>
+            </div>
+
+            <div class="board-info">
+              <h3>Name folgt</h3>
+              <p>STELLV. VORSITZENDER</p>
+            </div>
+          </div>
+
+          <!-- SCHATZMEISTER -->
+          <div class="board-card">
+            <div class="board-photo" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
+              </svg>
+            </div>
+
+            <div class="board-info">
+              <h3>Name folgt</h3>
+              <p>SCHATZMEISTER</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SPORTGELÄNDE -->
+    <section class="club-section alt">
+      <div class="wrap">
+
+        <div class="ground-grid">
+
+          <div class="ground-visual">
+            <span>
+              UNSERE HEIMAT.<br>
+              UNSER SPORTPLATZ.
+            </span>
+          </div>
+
+          <div class="ground-text">
+
+            <span class="kicker">UNSER ZUHAUSE</span>
+
+            <h2>
+              UNSER SPORTGELÄNDE<span class="dot">.</span>
+            </h2>
+
+            <p>
+              Unsere Sportanlage in Voigtstedt
+              ist das Zuhause unseres Vereins.
+              Hier wird trainiert, gespielt,
+              gemeinsam gefeiert und Vereinsleben gelebt.
+            </p>
+
+            <p>
+              Der Sportplatz befindet sich im Eigentum
+              des VfB Blau-Weiß Voigtstedt.
+              Damit tragen wir selbst Verantwortung
+              für die Pflege und Weiterentwicklung
+              unserer Sportstätte.
+            </p>
+
+            <p>
+              Mit der geplanten Verbesserung unserer
+              Rasenflächen und weiteren Maßnahmen
+              möchten wir unsere Sportanlage
+              langfristig erhalten und modernisieren.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MITGLIED WERDEN -->
+    <section class="club-section">
+      <div class="wrap">
+
+        <div class="membership-box">
+
+          <div>
+            <span class="kicker">WERDE TEIL DES VfB</span>
+
+            <h2>
+              MITGLIED WERDEN<span class="dot">.</span>
+            </h2>
+
+            <p>
+              Du möchtest selbst Sport treiben,
+              dich ehrenamtlich engagieren
+              oder unseren Verein unterstützen?
+              Dann werde Teil unserer Gemeinschaft.
+              Wir freuen uns auf dich!
+            </p>
+          </div>
+
+          <div class="membership-action">
+            <a class="btn primary" href="kontakt.html">
+              JETZT KONTAKT AUFNEHMEN ↗
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap footer-inner">
+
+      <div>
+        <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
+        <small>Sport. Gemeinschaft. Heimat.</small>
+      </div>
+
+      <div>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+
+        <span>
+          © <span id="year"></span> VfB Voigtstedt
+        </span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- WEBSITE-JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
+

@@ -1,5 +1,10 @@
 
-/* VfB Blau-Weiß Voigtstedt – Website */
+/* =========================================
+   VfB Blau-Weiß Voigtstedt
+   Website – JavaScript
+========================================= */
+
+/* HTML-Zeichen sicher darstellen */
 
 const esc = s => String(s ?? '').replace(
   /[&<>"']/g,
@@ -12,9 +17,17 @@ const esc = s => String(s ?? '').replace(
   }[c])
 );
 
+
+/* Bildpfade aus Pages CMS prüfen */
+
 const safeImg = s =>
   typeof s === 'string' &&
-  /^\/uploads\/[\w.\-/]+$/.test(s) ? s : '';
+  /^\/(?:media|uploads)\/[\w.\-/]+$/.test(s)
+    ? s
+    : '';
+
+
+/* Daten laden */
 
 async function load() {
 
@@ -29,11 +42,10 @@ async function load() {
 
   try {
 
-    /* DATEN AUS PAGES CMS LADEN */
-
     const [settings, news, sponsors] = await Promise.all(
       ['settings.json', 'news.json', 'sponsors.json']
         .map(async url => {
+
           const response = await fetch(url);
 
           if (!response.ok) {
@@ -41,6 +53,7 @@ async function load() {
           }
 
           return response.json();
+
         })
     );
 
@@ -59,7 +72,7 @@ async function load() {
     }
 
 
-    /* AKTUELLE NACHRICHTEN */
+    /* VEREINSNEWS */
 
     if (newsBox) {
 
@@ -96,27 +109,45 @@ async function load() {
     }
 
 
-    /* AUTOMATISCH DURCHLAUFENDE SPONSOREN */
+    /* SPONSOREN – ENDLOS DURCHLAUFENDE LOGOS */
 
     if (sponsorBox) {
 
       const items = sponsors.items || [];
 
-      const sponsorHTML = items.map(s => `
-        <div class="sponsor">
+      const sponsorHTML = items.map(s => {
 
-          ${safeImg(s.logo)
-            ? `<img
-                 src="${esc(safeImg(s.logo))}"
-                 alt="${esc(s.name)}">`
-            : esc(s.name)}
+        const logo = safeImg(s.logo);
 
-        </div>
-      `).join('');
+        const content = logo
+          ? `<img src="${esc(logo)}"
+                  alt="${esc(s.name)}">`
+          : esc(s.name);
+
+        const url = typeof s.url === 'string' &&
+          /^https?:\/\/[^<>"'\s]+$/i.test(s.url)
+            ? s.url
+            : '';
+
+        return `
+          <div class="sponsor">
+            ${url
+              ? `<a href="${esc(url)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="${esc(s.name)}">
+                    ${content}
+                 </a>`
+              : content}
+          </div>
+        `;
+
+      }).join('');
+
 
       if (items.length) {
 
-        /* Logos zweimal hintereinander anzeigen */
+        /* Sponsoren für die Endlosschleife wiederholen */
 
         sponsorBox.innerHTML = `
           <div class="sponsor-group">
@@ -128,7 +159,7 @@ async function load() {
           </div>
         `;
 
-        /* Animation aktivieren */
+        /* Laufanimation starten */
 
         sponsorBox.classList.add('is-running');
 
@@ -140,6 +171,8 @@ async function load() {
         );
 
       } else {
+
+        sponsorBox.classList.remove('is-running');
 
         sponsorBox.innerHTML = `
           <div class="sponsor">
@@ -162,11 +195,16 @@ async function load() {
         '<p>Die Beiträge konnten nicht geladen werden.</p>';
     }
 
+    if (sponsorBox) {
+      sponsorBox.innerHTML =
+        '<p>Die Sponsoren konnten nicht geladen werden.</p>';
+    }
+
   }
 }
 
 
-/* AUTOMATISCHE JAHRESZAHL */
+/* JAHRESZAHL IM FOOTER */
 
 const year = document.querySelector('#year');
 
@@ -211,6 +249,6 @@ if (menu && nav) {
 }
 
 
-/* WEBSITE-DATEN LADEN */
+/* WEBSITE STARTEN */
 
 load();

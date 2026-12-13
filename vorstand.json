@@ -1,65 +1,52 @@
-
 {
   "gesamtvorstand": [
     {
       "name": "Name folgt",
-      "funktion": "Funktion folgt",
-      "foto": ""
+      "funktion": "Funktion folgt"
     },
     {
       "name": "Name folgt",
-      "funktion": "Funktion folgt",
-      "foto": ""
+      "funktion": "Funktion folgt"
     },
     {
       "name": "Name folgt",
-      "funktion": "Funktion folgt",
-      "foto": ""
+      "funktion": "Funktion folgt"
     },
     {
       "name": "Name folgt",
-      "funktion": "Funktion folgt",
-      "foto": ""
+      "funktion": "Funktion folgt"
     },
     {
       "name": "Name folgt",
-      "funktion": "Funktion folgt",
-      "foto": ""
+      "funktion": "Funktion folgt"
     }
   ],
   "fussball": [
     {
-      "name": "Name folgt",
-      "funktion": "Funktion folgt",
-      "foto": ""
+      "name": "Kevin Finke",
+      "funktion": "Sektionsleiter"
     },
     {
       "name": "Name folgt",
-      "funktion": "Funktion folgt",
-      "foto": ""
+      "funktion": "Funktion folgt"
     },
     {
       "name": "Name folgt",
-      "funktion": "Funktion folgt",
-      "foto": ""
+      "funktion": "Funktion folgt"
     }
   ],
   "kegeln": [
     {
       "name": "Name folgt",
-      "funktion": "Funktion folgt",
-      "foto": ""
+      "funktion": "Funktion folgt"
     },
     {
       "name": "Name folgt",
-      "funktion": "Funktion folgt",
-      "foto": ""
+      "funktion": "Funktion folgt"
     },
     {
       "name": "Name folgt",
-      "funktion": "Funktion folgt",
-      "foto": ""
+      "funktion": "Funktion folgt"
     }
   ]
 }
-

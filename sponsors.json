@@ -3,12 +3,12 @@
   "items": [
     {
       "name": "Galabau Killat",
-      "logo": "",
+      "logo": "/media/Galabau_Killat_Logo.png",
       "url": "https://galabau-killat.de/"
     },
     {
       "name": "Sonderpreis Baumarkt Bad Frankenhausen",
-      "logo": "",
+      "logo": "/media/Sonderpreis_Baumarkt_Logo.png",
       "url": "https://markt.sonderpreis-baumarkt.de/thuringen/bad-frankenhausen/am-tischplatt-30"
     }
   ]

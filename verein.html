@@ -656,7 +656,7 @@
       </div>
     </section>
 
-    <!-- HISTORIE: JETZT NACH DEM VORSTAND -->
+    <!-- HISTORIE -->
     <section class="club-section alt" id="historie">
       <div class="wrap">
 
@@ -856,6 +856,8 @@
           if (
             typeof item.image === 'string' &&
             (
+              item.image.startsWith('/uploads/') ||
+              item.image.startsWith('uploads/') ||
               item.image.startsWith('/media/') ||
               item.image.startsWith('media/')
             )
@@ -922,6 +924,8 @@
           if (
             typeof member.foto === 'string' &&
             (
+              member.foto.startsWith('/uploads/') ||
+              member.foto.startsWith('uploads/') ||
               member.foto.startsWith('/media/') ||
               member.foto.startsWith('media/')
             )
@@ -930,6 +934,9 @@
             image.src = member.foto;
             image.alt = member.name || 'Vorstandsmitglied';
             image.loading = 'lazy';
+            image.onerror = function() {
+              photo.innerHTML = placeholderSVG;
+            };
             photo.appendChild(image);
           } else {
             photo.innerHTML = placeholderSVG;

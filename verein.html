@@ -6,421 +6,445 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-    content="Der VfB Blau-Weiß Voigtstedt: Vereinsgeschichte seit 1929, Abteilungen, Vorstand, Sportanlage und Mitgliedschaft.">
+    content="VfB Blau-Weiß Voigtstedt – unser Verein, unsere Geschichte, Abteilungen, Vorstand, Sportanlage und Mitgliedschaft.">
 
   <title>Verein | VfB Blau-Weiß Voigtstedt</title>
   <link rel="stylesheet" href="style.css">
 
   <style>
-    .club-hero {
-      background:linear-gradient(125deg,#08172e,#123b75);
-      color:#fff;
-      padding:85px 0 90px;
-    }
-
-    .club-hero .eyebrow {
-      color:#8dbaff;
-      font-size:12px;
-      font-weight:800;
-      letter-spacing:2px;
-    }
-
-    .club-hero h1 {
-      font-size:clamp(48px,8vw,95px);
-      font-weight:900;
-      line-height:1;
-      margin:22px 0;
-    }
-
-    .club-hero h1 em {
-      color:#86baff;
-      font-style:normal;
-    }
-
-    .club-hero p {
-      max-width:680px;
-      color:#d3e2f5;
-      font-size:17px;
-      line-height:1.7;
-    }
+    /* ALLGEMEINES */
 
     .club-section {
-      padding:80px 0;
+      padding: 80px 0;
     }
 
     .club-section.alt {
-      background:#f5f7fb;
+      background: #f5f7fb;
     }
 
     .club-section h2 {
-      color:#08172e;
-      font-size:clamp(28px,4vw,43px);
-      font-weight:900;
-      margin:12px 0 25px;
-      text-transform:uppercase;
+      color: #08172e;
+      font-size: clamp(28px,4vw,43px);
+      font-weight: 900;
+      margin: 12px 0 25px;
+      text-transform: uppercase;
     }
 
     .club-intro {
-      color:#5b6778;
-      line-height:1.9;
-      font-size:16px;
-      max-width:850px;
+      color: #5b6778;
+      line-height: 1.9;
+      font-size: 16px;
+      max-width: 850px;
+    }
+
+    /* HERO */
+
+    .club-hero {
+      background: linear-gradient(125deg,#08172e,#123b75);
+      color: #fff;
+      padding: 85px 0 90px;
+    }
+
+    .club-hero .eyebrow {
+      color: #8dbaff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .club-hero h1 {
+      font-size: clamp(48px,8vw,95px);
+      font-weight: 900;
+      line-height: 1;
+      margin: 22px 0;
+    }
+
+    .club-hero h1 em {
+      color: #86baff;
+      font-style: normal;
+    }
+
+    .club-hero p {
+      max-width: 680px;
+      color: #d3e2f5;
+      font-size: 17px;
+      line-height: 1.7;
     }
 
     /* ÜBER UNS */
 
     .about-grid {
-      display:grid;
-      grid-template-columns:1.3fr 1fr;
-      gap:55px;
-      align-items:center;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 55px;
+      align-items: center;
     }
 
     .about-visual {
-      background:linear-gradient(135deg,#102c55,#2265b1);
-      border-radius:8px;
-      padding:45px;
-      min-height:320px;
-      display:flex;
-      flex-direction:column;
-      align-items:center;
-      justify-content:center;
-      text-align:center;
-      gap:20px;
-      color:#fff;
+      background: linear-gradient(135deg,#102c55,#2265b1);
+      border-radius: 8px;
+      padding: 45px;
+      min-height: 320px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 20px;
+      color: #fff;
     }
 
     .about-visual img {
-      width:135px;
-      height:160px;
-      object-fit:contain;
+      width: 135px;
+      height: 160px;
+      object-fit: contain;
     }
 
     .about-visual strong {
-      font-size:19px;
-      letter-spacing:1px;
+      font-size: 19px;
+      letter-spacing: 1px;
     }
 
     /* HISTORIE */
 
     .history-lead {
-      max-width:760px;
-      color:#5b6778;
-      line-height:1.8;
-      margin-bottom:45px;
+      max-width: 760px;
+      color: #5b6778;
+      line-height: 1.8;
+      margin-bottom: 45px;
     }
 
     .history-timeline {
-      position:relative;
-      max-width:950px;
+      position: relative;
+      max-width: 950px;
     }
 
     .history-timeline::before {
-      content:"";
-      position:absolute;
-      top:12px;
-      bottom:12px;
-      left:100px;
-      width:2px;
-      background:#cbdcf1;
+      content: "";
+      position: absolute;
+      top: 12px;
+      bottom: 12px;
+      left: 100px;
+      width: 2px;
+      background: #cbdcf1;
     }
 
     .history-item {
-      display:grid;
-      grid-template-columns:80px 1fr;
-      gap:42px;
-      position:relative;
-      margin-bottom:25px;
-      align-items:start;
+      display: grid;
+      grid-template-columns: 80px 1fr;
+      gap: 42px;
+      position: relative;
+      margin-bottom: 25px;
+      align-items: start;
     }
 
     .history-year {
-      font-size:24px;
-      font-weight:900;
-      color:#1456a3;
-      padding-top:25px;
-      text-align:right;
-      overflow-wrap:anywhere;
+      font-size: 24px;
+      font-weight: 900;
+      color: #1456a3;
+      padding-top: 25px;
+      text-align: right;
+      overflow-wrap: anywhere;
     }
 
     .history-card {
-      background:#fff;
-      border:1px solid #e4eaf3;
-      border-radius:8px;
-      padding:30px;
-      position:relative;
-      box-shadow:0 6px 20px rgba(8,23,46,.025);
+      background: #fff;
+      border: 1px solid #e4eaf3;
+      border-radius: 8px;
+      padding: 30px;
+      position: relative;
+      box-shadow: 0 6px 20px rgba(8,23,46,.025);
     }
 
     .history-card::before {
-      content:"";
-      position:absolute;
-      left:-28px;
-      top:33px;
-      width:13px;
-      height:13px;
-      border-radius:50%;
-      background:#1456a3;
-      border:3px solid #fff;
-      box-shadow:0 0 0 2px #cbdcf1;
+      content: "";
+      position: absolute;
+      left: -28px;
+      top: 33px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: #1456a3;
+      border: 3px solid #fff;
+      box-shadow: 0 0 0 2px #cbdcf1;
     }
 
     .history-card h3 {
-      color:#08172e;
-      font-size:22px;
-      font-weight:900;
-      margin:0 0 12px;
+      color: #08172e;
+      font-size: 22px;
+      font-weight: 900;
+      margin: 0 0 12px;
     }
 
     .history-card p {
-      color:#5b6778;
-      line-height:1.8;
-      margin:0;
+      color: #5b6778;
+      line-height: 1.8;
+      margin: 0;
     }
 
     .history-card img {
-      width:100%;
-      max-height:350px;
-      object-fit:contain;
-      border-radius:6px;
-      margin-top:20px;
-      background:#f5f7fb;
+      width: 100%;
+      max-height: 350px;
+      object-fit: contain;
+      border-radius: 6px;
+      margin-top: 20px;
+      background: #f5f7fb;
     }
 
     .history-note {
-      font-size:14px;
-      color:#66768b;
-      margin-top:30px;
-      line-height:1.7;
+      font-size: 14px;
+      color: #66768b;
+      margin: 30px 0 22px;
+      line-height: 1.7;
     }
 
     /* ABTEILUNGEN */
 
     .department-grid {
-      display:grid;
-      grid-template-columns:repeat(3,minmax(0,1fr));
-      gap:22px;
-      margin-top:35px;
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 22px;
+      margin-top: 35px;
     }
 
     .department-card {
-      background:#fff;
-      border:1px solid #e4eaf3;
-      border-radius:8px;
-      padding:32px;
-      text-decoration:none;
-      display:flex;
-      flex-direction:column;
-      min-height:250px;
-      transition:transform .2s,box-shadow .2s;
+      background: #fff;
+      border: 1px solid #e4eaf3;
+      border-radius: 8px;
+      padding: 32px;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      min-height: 250px;
+      transition: transform .2s,box-shadow .2s;
     }
 
     .department-card:hover {
-      transform:translateY(-5px);
-      box-shadow:0 12px 28px rgba(8,23,46,.08);
+      transform: translateY(-5px);
+      box-shadow: 0 12px 28px rgba(8,23,46,.08);
     }
 
     .department-number {
-      color:#2265b1;
-      font-weight:900;
-      font-size:13px;
-      letter-spacing:2px;
+      color: #2265b1;
+      font-weight: 900;
+      font-size: 13px;
+      letter-spacing: 2px;
     }
 
     .department-card h3 {
-      color:#08172e;
-      font-size:26px;
-      font-weight:900;
-      margin:22px 0 12px;
+      color: #08172e;
+      font-size: 26px;
+      font-weight: 900;
+      margin: 22px 0 12px;
     }
 
     .department-card p {
-      color:#5b6778;
-      line-height:1.7;
-      margin:0 0 25px;
-      flex:1;
+      color: #5b6778;
+      line-height: 1.7;
+      margin: 0 0 25px;
+      flex: 1;
     }
 
     .department-link {
-      color:#1456a3;
-      font-size:13px;
-      font-weight:800;
+      color: #1456a3;
+      font-size: 13px;
+      font-weight: 800;
     }
 
     /* VORSTAND */
 
-    .board-grid {
-      display:grid;
-      grid-template-columns:repeat(3,minmax(0,1fr));
-      gap:22px;
-      margin-top:35px;
+    .leadership-group + .leadership-group {
+      margin-top: 65px;
     }
 
-    .board-card {
-      background:#fff;
-      border:1px solid #e4eaf3;
-      border-radius:8px;
-      overflow:hidden;
+    .leadership-group h3 {
+      color: #08172e;
+      font-size: clamp(23px,3vw,31px);
+      font-weight: 900;
+      margin: 0 0 22px;
     }
 
-    .board-photo {
-      height:190px;
-      background:linear-gradient(135deg,#e6edf7,#cbdcf1);
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      color:#58769c;
+    .leadership-grid {
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 22px;
+      margin-top: 30px;
     }
 
-    .board-photo svg {
-      width:65px;
-      height:65px;
+    .leadership-card {
+      background: #fff;
+      border: 1px solid #e4eaf3;
+      border-radius: 8px;
+      overflow: hidden;
     }
 
-    .board-info {
-      padding:25px;
+    .leadership-photo {
+      height: 190px;
+      background: linear-gradient(135deg,#e6edf7,#cbdcf1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #58769c;
     }
 
-    .board-info h3 {
-      color:#08172e;
-      font-size:20px;
-      margin:0 0 8px;
+    .leadership-photo svg {
+      width: 65px;
+      height: 65px;
     }
 
-    .board-info p {
-      color:#1456a3;
-      font-weight:700;
-      font-size:13px;
-      margin:0;
+    .leadership-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .leadership-info {
+      padding: 25px;
+    }
+
+    .leadership-info h4 {
+      font-size: 20px;
+      color: #08172e;
+      margin: 0 0 8px;
+    }
+
+    .leadership-info p {
+      color: #1456a3;
+      font-weight: 700;
+      font-size: 13px;
+      margin: 0;
+      text-transform: uppercase;
     }
 
     /* SPORTGELÄNDE */
 
     .ground-grid {
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      gap:50px;
-      align-items:center;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
     }
 
     .ground-visual {
-      min-height:300px;
-      background:linear-gradient(135deg,#102c55,#2265b1);
-      border-radius:8px;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      padding:35px;
-      color:#fff;
-      text-align:center;
+      min-height: 300px;
+      background: linear-gradient(135deg,#102c55,#2265b1);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 35px;
+      color: #fff;
+      text-align: center;
     }
 
     .ground-visual span {
-      font-size:30px;
-      font-weight:900;
-      line-height:1.2;
+      font-size: 30px;
+      font-weight: 900;
+      line-height: 1.2;
     }
 
     .ground-text p {
-      color:#5b6778;
-      line-height:1.9;
+      color: #5b6778;
+      line-height: 1.9;
     }
 
     /* MITGLIED WERDEN */
 
     .membership-box {
-      background:#08172e;
-      color:#fff;
-      border-radius:8px;
-      padding:55px;
-      display:grid;
-      grid-template-columns:1.3fr 1fr;
-      gap:40px;
-      align-items:center;
+      background: #08172e;
+      color: #fff;
+      border-radius: 8px;
+      padding: 55px;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 40px;
+      align-items: center;
     }
 
     .membership-box h2 {
-      color:#fff;
-      margin:0 0 20px;
+      color: #fff;
+      margin: 0 0 20px;
     }
 
     .membership-box p {
-      color:#d3e2f5;
-      line-height:1.8;
-      margin:0;
+      color: #d3e2f5;
+      line-height: 1.8;
+      margin: 0;
     }
 
     .membership-action {
-      display:flex;
-      justify-content:flex-end;
+      display: flex;
+      justify-content: flex-end;
     }
+
+    /* RESPONSIVE */
 
     @media(max-width:900px) {
       .about-grid,
       .ground-grid,
       .membership-box {
-        grid-template-columns:1fr;
+        grid-template-columns: 1fr;
       }
 
       .department-grid,
-      .board-grid {
-        grid-template-columns:repeat(2,minmax(0,1fr));
+      .leadership-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
       }
 
       .membership-action {
-        justify-content:flex-start;
+        justify-content: flex-start;
       }
     }
 
     @media(max-width:650px) {
       .club-hero {
-        padding:55px 0 65px;
+        padding: 55px 0 65px;
       }
 
       .club-section {
-        padding:55px 0;
+        padding: 55px 0;
       }
 
       .department-grid,
-      .board-grid {
-        grid-template-columns:1fr;
+      .leadership-grid {
+        grid-template-columns: 1fr;
       }
 
       .about-grid,
       .ground-grid {
-        gap:30px;
+        gap: 30px;
       }
 
       .membership-box {
-        padding:30px;
+        padding: 30px;
       }
 
       .about-visual {
-        min-height:260px;
+        min-height: 260px;
       }
 
       .history-timeline::before {
-        left:13px;
+        left: 13px;
       }
 
       .history-item {
-        grid-template-columns:1fr;
-        gap:12px;
-        padding-left:38px;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding-left: 38px;
       }
 
       .history-year {
-        text-align:left;
-        padding-top:0;
+        text-align: left;
+        padding-top: 0;
       }
 
       .history-card {
-        padding:22px;
+        padding: 22px;
       }
 
       .history-card::before {
-        left:-34px;
-        top:-37px;
+        left: -34px;
+        top: -37px;
       }
     }
   </style>
@@ -428,10 +452,10 @@
 
 <body>
 
+  <!-- NAVIGATION -->
   <header class="top">
     <a class="brand" href="index.html">
-      <img
-        class="brand-logo"
+      <img class="brand-logo"
         src="VfB_Voigtstedt_Wappen.png"
         alt="Vereinswappen VfB Blau-Weiß Voigtstedt">
 
@@ -466,7 +490,7 @@
 
   <main>
 
-    <!-- TITEL -->
+    <!-- HERO -->
     <section class="club-hero">
       <div class="wrap">
         <div class="eyebrow">
@@ -488,6 +512,7 @@
     <section class="club-section">
       <div class="wrap">
         <div class="about-grid">
+
           <div>
             <span class="kicker">WER WIR SIND</span>
             <h2>ÜBER UNS<span class="dot">.</span></h2>
@@ -513,23 +538,21 @@
           </div>
 
           <div class="about-visual">
-            <img
-              src="VfB_Voigtstedt_Wappen.png"
+            <img src="VfB_Voigtstedt_Wappen.png"
               alt="Vereinswappen VfB Blau-Weiß Voigtstedt">
 
             <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- VEREINSHISTORIE -->
+    <!-- HISTORIE -->
     <section class="club-section alt" id="historie">
       <div class="wrap">
 
-        <span class="kicker">
-          SEIT 1929
-        </span>
+        <span class="kicker">SEIT 1929</span>
 
         <h2>
           UNSERE HISTORIE<span class="dot">.</span>
@@ -539,15 +562,12 @@
           Die Geschichte unseres Vereins.
         </p>
 
-        <div
-          class="history-timeline"
-          id="history-timeline"
-          aria-live="polite">
-
+        <div class="history-timeline"
+             id="history-timeline"
+             aria-live="polite">
           <p class="club-intro">
             Unsere Vereinsgeschichte wird geladen ...
           </p>
-
         </div>
 
         <p class="history-note">
@@ -624,74 +644,54 @@
       </div>
     </section>
 
-    <!-- VORSTAND -->
-    <section class="club-section alt">
+    <!-- GESAMTVORSTAND UND SEKTIONEN -->
+    <section class="club-section alt" id="vorstand">
       <div class="wrap">
 
-        <span class="kicker">DIE MENSCHEN DAHINTER</span>
+        <div class="leadership-group">
 
-        <h2>
-          UNSER VORSTAND<span class="dot">.</span>
-        </h2>
+          <span class="kicker">VEREINSFÜHRUNG</span>
 
-        <p class="club-intro">
-          Unser Vorstand kümmert sich um die
-          Organisation und Weiterentwicklung des Vereins.
-          Die Ansprechpartner stellen wir hier
-          in Kürze vor.
-        </p>
+          <h2>
+            UNSER GESAMTVORSTAND<span class="dot">.</span>
+          </h2>
 
-        <div class="board-grid">
+          <p class="club-intro">
+            Die Menschen, die unseren Verein organisieren,
+            vertreten und gemeinsam weiterentwickeln.
+          </p>
 
-          <div class="board-card">
-            <div class="board-photo" aria-hidden="true">
-              <svg viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.5">
-                <circle cx="12" cy="8" r="4"/>
-                <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
-              </svg>
-            </div>
-
-            <div class="board-info">
-              <h3>Name folgt</h3>
-              <p>VORSITZENDER</p>
-            </div>
+          <div class="leadership-grid"
+               id="gesamtvorstand-list">
           </div>
-
-          <div class="board-card">
-            <div class="board-photo" aria-hidden="true">
-              <svg viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.5">
-                <circle cx="12" cy="8" r="4"/>
-                <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
-              </svg>
-            </div>
-
-            <div class="board-info">
-              <h3>Name folgt</h3>
-              <p>STELLV. VORSITZENDER</p>
-            </div>
-          </div>
-
-          <div class="board-card">
-            <div class="board-photo" aria-hidden="true">
-              <svg viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.5">
-                <circle cx="12" cy="8" r="4"/>
-                <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
-              </svg>
-            </div>
-
-            <div class="board-info">
-              <h3>Name folgt</h3>
-              <p>SCHATZMEISTER</p>
-            </div>
-          </div>
-
         </div>
+
+        <div class="leadership-group">
+
+          <span class="kicker">SEKTION 01</span>
+
+          <h3>
+            VORSTAND FUSSBALL<span class="dot">.</span>
+          </h3>
+
+          <div class="leadership-grid"
+               id="fussball-vorstand-list">
+          </div>
+        </div>
+
+        <div class="leadership-group">
+
+          <span class="kicker">SEKTION 02</span>
+
+          <h3>
+            VORSTAND KEGELN<span class="dot">.</span>
+          </h3>
+
+          <div class="leadership-grid"
+               id="kegeln-vorstand-list">
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -708,6 +708,7 @@
           </div>
 
           <div class="ground-text">
+
             <span class="kicker">UNSER ZUHAUSE</span>
 
             <h2>
@@ -735,6 +736,7 @@
               möchten wir unsere Sportanlage
               langfristig erhalten und modernisieren.
             </p>
+
           </div>
 
         </div>
@@ -746,6 +748,7 @@
       <div class="wrap">
 
         <div class="membership-box">
+
           <div>
             <span class="kicker">WERDE TEIL DES VfB</span>
 
@@ -767,6 +770,7 @@
               JETZT KONTAKT AUFNEHMEN ↗
             </a>
           </div>
+
         </div>
 
       </div>
@@ -777,6 +781,7 @@
   <!-- FOOTER -->
   <footer>
     <div class="wrap footer-inner">
+
       <div>
         <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
         <small>Sport. Gemeinschaft. Heimat.</small>
@@ -787,6 +792,7 @@
         <a href="datenschutz.html">Datenschutz</a>
         <span>© <span id="year"></span> VfB Voigtstedt</span>
       </div>
+
     </div>
   </footer>
 
@@ -795,6 +801,7 @@
   <!-- HISTORIE AUTOMATISCH LADEN -->
   <script>
     (async function () {
+
       const timeline =
         document.getElementById('history-timeline');
 
@@ -833,7 +840,7 @@
           return;
         }
 
-        items.forEach(function (item) {
+        items.forEach(function(item) {
           if (!item.title) return;
 
           const entry = document.createElement('article');
@@ -874,7 +881,7 @@
           timeline.appendChild(entry);
         });
 
-      } catch (error) {
+      } catch(error) {
         console.error('Historie:', error);
 
         timeline.replaceChildren();
@@ -886,6 +893,135 @@
 
         timeline.appendChild(message);
       }
+
+    })();
+  </script>
+
+  <!-- VORSTAND AUTOMATISCH LADEN -->
+  <script>
+    (function () {
+
+      const placeholderSVG = `
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5"
+             aria-hidden="true">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
+        </svg>
+      `;
+
+      function renderBoard(containerId, members) {
+        const container =
+          document.getElementById(containerId);
+
+        if (!container) return;
+
+        container.replaceChildren();
+
+        members.forEach(function(member) {
+
+          const card = document.createElement('article');
+          card.className = 'leadership-card';
+
+          const photo = document.createElement('div');
+          photo.className = 'leadership-photo';
+
+          if (
+            typeof member.foto === 'string' &&
+            (
+              member.foto.startsWith('/media/') ||
+              member.foto.startsWith('media/')
+            )
+          ) {
+            const image = document.createElement('img');
+            image.src = member.foto;
+            image.alt = member.name || 'Vorstandsmitglied';
+            image.loading = 'lazy';
+            photo.appendChild(image);
+          } else {
+            photo.innerHTML = placeholderSVG;
+          }
+
+          const info = document.createElement('div');
+          info.className = 'leadership-info';
+
+          const name = document.createElement('h4');
+          name.textContent = member.name || 'Name folgt';
+
+          const role = document.createElement('p');
+          role.textContent =
+            member.funktion || 'Funktion folgt';
+
+          info.appendChild(name);
+          info.appendChild(role);
+
+          card.appendChild(photo);
+          card.appendChild(info);
+
+          container.appendChild(card);
+        });
+      }
+
+      async function loadBoard() {
+        try {
+          const response = await fetch('vorstand.json', {
+            cache: 'no-store'
+          });
+
+          if (!response.ok) {
+            throw new Error('Vorstand konnte nicht geladen werden');
+          }
+
+          const data = await response.json();
+
+          renderBoard(
+            'gesamtvorstand-list',
+            Array.isArray(data.gesamtvorstand)
+              ? data.gesamtvorstand : []
+          );
+
+          renderBoard(
+            'fussball-vorstand-list',
+            Array.isArray(data.fussball)
+              ? data.fussball : []
+          );
+
+          renderBoard(
+            'kegeln-vorstand-list',
+            Array.isArray(data.kegeln)
+              ? data.kegeln : []
+          );
+
+        } catch(error) {
+          console.error(
+            'Fehler beim Laden des Vorstands:',
+            error
+          );
+
+          [
+            'gesamtvorstand-list',
+            'fussball-vorstand-list',
+            'kegeln-vorstand-list'
+          ].forEach(function(id) {
+
+            const container =
+              document.getElementById(id);
+
+            if (!container) return;
+
+            const message = document.createElement('p');
+            message.textContent =
+              'Die Vorstandsübersicht konnte nicht geladen werden.';
+
+            container.replaceChildren(message);
+          });
+        }
+      }
+
+      loadBoard();
+
     })();
   </script>
 

@@ -4,6 +4,7 @@
    Website – JavaScript
 ========================================= */
 
+
 /* HTML-Zeichen sicher darstellen */
 
 const esc = s => String(s ?? '').replace(
@@ -18,13 +19,33 @@ const esc = s => String(s ?? '').replace(
 );
 
 
-/* Bildpfade aus Pages CMS prüfen */
+/* Bildpfade aus Pages CMS prüfen
+   Unterstützt auch Leerzeichen und Umlaute.
+   Nur lokale Bilder aus media/uploads erlaubt.
+*/
 
-const safeImg = s =>
-  typeof s === 'string' &&
-  /^\/(?:media|uploads)\/[\w.\-/]+$/.test(s)
-    ? s
-    : '';
+const safeImg = s => {
+
+  if (typeof s !== 'string') {
+    return '';
+  }
+
+  const path = s.trim();
+
+  if (!/^\/(?:media|uploads)\//i.test(path)) {
+    return '';
+  }
+
+  if (
+    path.includes('..') ||
+    path.includes('\\') ||
+    /[<>"'?#\u0000-\u001f]/.test(path)
+  ) {
+    return '';
+  }
+
+  return path;
+};
 
 
 /* Daten laden */
@@ -46,7 +67,9 @@ async function load() {
       ['settings.json', 'news.json', 'sponsors.json']
         .map(async url => {
 
-          const response = await fetch(url);
+          const response = await fetch(url, {
+            cache: 'no-store'
+          });
 
           if (!response.ok) {
             throw new Error(url);
@@ -65,10 +88,12 @@ async function load() {
     }
 
     if (mail && settings.email) {
+
       mail.href =
         'mailto:' + encodeURIComponent(settings.email);
 
       mail.textContent = 'E-MAIL SCHREIBEN ↗';
+
     }
 
 
@@ -77,35 +102,57 @@ async function load() {
     if (newsBox) {
 
       const entries = (news.items || [])
-        .filter(n => n.published)
+        .filter(n => n.published === true)
         .sort((a, b) =>
-          String(b.date).localeCompare(String(a.date))
-        );
+          String(b.date || '').localeCompare(
+            String(a.date || '')
+          )
+        )
+        .slice(0, 3);
 
       newsBox.innerHTML = entries.length
-        ? entries.map(n => `
-          <article class="news-card">
+        ? entries.map(n => {
 
-            ${safeImg(n.image)
-              ? `<img
-                   src="${esc(safeImg(n.image))}"
-                   alt="">`
-              : ''}
+          const image = safeImg(n.image);
 
-            <div class="news-content">
+          return `
+            <article class="news-card">
 
-              <time>${esc(n.date)}</time>
+              ${image
+                ? `<img
+                     class="news-image"
+                     src="${esc(image)}"
+                     alt="${esc(n.title || 'Vereinsnews')}"
+                     loading="lazy"
+                     style="
+                       width:100%;
+                       height:240px;
+                       object-fit:cover;
+                       display:block;
+                     ">`
+                : ''}
 
-              <h3>${esc(n.title)}</h3>
+              <div class="news-content">
 
-              <p>${esc(n.summary)}</p>
+                ${n.date
+                  ? `<time>${esc(n.date)}</time>`
+                  : ''}
 
-            </div>
+                <h3>${esc(n.title)}</h3>
 
-          </article>
-        `).join('')
+                ${n.summary
+                  ? `<p>${esc(n.summary)}</p>`
+                  : ''}
+
+              </div>
+
+            </article>
+          `;
+
+        }).join('')
 
         : '<p>Hier erscheinen bald unsere Vereinsneuigkeiten.</p>';
+
     }
 
 
@@ -131,6 +178,7 @@ async function load() {
 
         return `
           <div class="sponsor">
+
             ${url
               ? `<a href="${esc(url)}"
                     target="_blank"
@@ -139,6 +187,7 @@ async function load() {
                     ${content}
                  </a>`
               : content}
+
           </div>
         `;
 
@@ -181,6 +230,7 @@ async function load() {
         `;
 
       }
+
     }
 
   } catch (error) {
@@ -201,6 +251,7 @@ async function load() {
     }
 
   }
+
 }
 
 

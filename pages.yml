@@ -1,7 +1,10 @@
+
 media:
   input: uploads
   output: /uploads
+
 content:
+  # NEUIGKEITEN
   - name: news
     label: Neuigkeiten
     type: file
@@ -12,11 +15,24 @@ content:
         type: object
         list: true
         fields:
-          - { name: title, label: Überschrift, type: string, required: true }
-          - { name: date, label: Datum, type: date }
-          - { name: summary, label: Kurztext, type: text }
-          - { name: image, label: Foto, type: image }
-          - { name: published, label: Veröffentlicht, type: boolean }
+          - name: title
+            label: Überschrift
+            type: string
+            required: true
+          - name: date
+            label: Datum
+            type: date
+          - name: summary
+            label: Kurztext
+            type: text
+          - name: image
+            label: Foto
+            type: image
+          - name: published
+            label: Veröffentlicht
+            type: boolean
+
+  # SPONSOREN
   - name: sponsors
     label: Sponsoren
     type: file
@@ -27,12 +43,80 @@ content:
         type: object
         list: true
         fields:
-          - { name: name, label: Name, type: string }
-          - { name: logo, label: Logo, type: image }
+          - name: name
+            label: Name
+            type: string
+          - name: logo
+            label: Logo
+            type: image
+
+  # VEREIN UND KONTAKT
   - name: settings
     label: Verein und Kontakt
     type: file
     path: data/settings.json
     fields:
-      - { name: about, label: Verein vorstellen, type: text }
-      - { name: email, label: Kontakt E-Mail, type: string }
+      - name: about
+        label: Verein vorstellen
+        type: text
+      - name: email
+        label: Kontakt E-Mail
+        type: string
+
+  # VORSTAND
+  - name: vorstand
+    label: Vorstand
+    type: file
+    path: vorstand.json
+    fields:
+
+      # GESAMTVORSTAND
+      - name: gesamtvorstand
+        label: Gesamtvorstand
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: funktion
+            label: Funktion im Verein
+            type: string
+          - name: foto
+            label: Foto
+            type: image
+
+      # SEKTION FUSSBALL
+      - name: fussball
+        label: Sektion Fußball
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: funktion
+            label: Funktion
+            type: string
+          - name: foto
+            label: Foto
+            type: image
+
+      # SEKTION KEGELN
+      - name: kegeln
+        label: Sektion Kegeln
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: funktion
+            label: Funktion
+            type: string
+          - name: foto
+            label: Foto
+            type: image

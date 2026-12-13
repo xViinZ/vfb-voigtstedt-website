@@ -1,0 +1,38 @@
+media:
+  input: uploads
+  output: /uploads
+content:
+  - name: news
+    label: Neuigkeiten
+    type: file
+    path: data/news.json
+    fields:
+      - name: items
+        label: Beiträge
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Überschrift, type: string, required: true }
+          - { name: date, label: Datum, type: date }
+          - { name: summary, label: Kurztext, type: text }
+          - { name: image, label: Foto, type: image }
+          - { name: published, label: Veröffentlicht, type: boolean }
+  - name: sponsors
+    label: Sponsoren
+    type: file
+    path: data/sponsors.json
+    fields:
+      - name: items
+        label: Partner
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: logo, label: Logo, type: image }
+  - name: settings
+    label: Verein und Kontakt
+    type: file
+    path: data/settings.json
+    fields:
+      - { name: about, label: Verein vorstellen, type: text }
+      - { name: email, label: Kontakt E-Mail, type: string }

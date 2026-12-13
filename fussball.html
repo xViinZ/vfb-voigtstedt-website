@@ -6,19 +6,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-        content="Fußball beim VfB Blau-Weiß Voigtstedt – unsere Männer, D-Jugend und E-Jugend.">
+        content="Fußball beim VfB Blau-Weiß Voigtstedt. Entdecke unsere Männermannschaft, D-Jugend und E-Jugend.">
 
   <title>Fußball | VfB Blau-Weiß Voigtstedt</title>
 
   <link rel="stylesheet" href="style.css">
 
   <style>
-    /* FUSSBALL-UNTERSEITE */
+    /* TITELBEREICH */
 
     .football-hero {
-      background: linear-gradient(125deg, #08172e, #123b75);
+      background: linear-gradient(125deg,#08172e,#123b75);
       color: #fff;
-      padding: 95px 0 90px;
+      padding: 90px 0 100px;
     }
 
     .football-hero .eyebrow {
@@ -30,10 +30,10 @@
     }
 
     .football-hero h1 {
-      font-size: clamp(42px, 7vw, 82px);
+      font-size: clamp(48px,8vw,95px);
       font-weight: 900;
-      line-height: 1.05;
-      margin: 18px 0;
+      line-height: 1;
+      margin: 22px 0;
       text-transform: uppercase;
     }
 
@@ -52,191 +52,96 @@
     /* MANNSCHAFTEN */
 
     .football-teams {
-      padding: 75px 0 80px;
-      background: #f5f7fb;
+      padding: 85px 0 100px;
     }
 
-    .football-teams h2,
-    .football-contacts h2 {
+    .football-teams h2 {
       color: #08172e;
-      font-size: clamp(28px, 4vw, 43px);
+      font-size: clamp(30px,4vw,46px);
       font-weight: 900;
-      text-transform: uppercase;
       margin: 12px 0 35px;
+      text-transform: uppercase;
     }
 
-    .football-grid {
+    .football-team-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 24px;
     }
 
-    .football-card {
+    .football-team-card {
       display: flex;
       flex-direction: column;
-      background: #fff;
-      border: 1px solid #e4eaf3;
-      border-radius: 8px;
-      overflow: hidden;
+      min-height: 310px;
+      padding: 34px;
+      background: #f5f7fb;
+      border: 1px solid #e3eaf3;
+      border-radius: 10px;
       text-decoration: none;
-      transition: transform .2s, box-shadow .2s;
+      color: #08172e;
+      transition: transform .2s ease, box-shadow .2s ease;
     }
 
-    .football-card:hover {
+    .football-team-card:hover {
       transform: translateY(-5px);
-      box-shadow: 0 15px 35px rgba(8,23,46,.12);
+      box-shadow: 0 16px 35px rgba(8,23,46,.10);
     }
 
-    .football-card-top {
-      min-height: 190px;
-      padding: 25px;
-      background: linear-gradient(135deg, #102c55, #2265b1);
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-    }
-
-    .football-card-top span {
-      color: #b9d7ff;
+    .football-team-card .team-category {
+      color: #2867b2;
       font-size: 12px;
       font-weight: 800;
-      letter-spacing: 1px;
-    }
-
-    .football-card-top img {
-      width: 92px;
-      height: 110px;
-      object-fit: contain;
-    }
-
-    .football-card-content {
-      padding: 27px;
-      flex: 1;
-    }
-
-    .football-card-content h3 {
-      font-size: 28px;
-      font-weight: 900;
-      color: #08172e;
-      margin: 0 0 10px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
     }
 
-    .football-card-content p {
-      color: #5b6778;
-      line-height: 1.6;
+    .football-team-card h3 {
+      font-size: clamp(28px,3vw,37px);
+      font-weight: 900;
+      line-height: 1.1;
+      margin: 25px 0 15px;
+      text-transform: uppercase;
+    }
+
+    .football-team-card p {
+      color: #526071;
+      font-size: 15px;
+      line-height: 1.7;
       margin: 0 0 25px;
     }
 
-    .football-card-link {
+    .football-team-card .team-link {
+      margin-top: auto;
       color: #1456a3;
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 900;
-      text-transform: uppercase;
       letter-spacing: .5px;
-    }
-
-    /* ANSPRECHPARTNER */
-
-    .football-contacts {
-      background: #fff;
-      padding: 75px 0 90px;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .person-card {
-      background: #fff;
-      border: 1px solid #e0e7f0;
-      border-radius: 10px;
-      overflow: hidden;
-      box-shadow: 0 8px 24px rgba(8,23,46,.04);
-    }
-
-    .person-card-header {
-      background: linear-gradient(135deg, #102c55, #2265b1);
-      padding: 20px 25px;
-    }
-
-    .person-card-header h3 {
-      color: #fff;
-      font-size: 21px;
-      font-weight: 900;
-      margin: 0;
-      text-transform: uppercase;
-    }
-
-    .person-card-body {
-      padding: 28px 25px 32px;
-    }
-
-    .person-label {
-      display: block;
-      color: #4776ad;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-
-    .person-name {
-      color: #08172e;
-      font-size: 23px;
-      font-weight: 900;
-      margin: 0 0 22px;
-    }
-
-    .person-detail {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      color: #526071;
-      font-size: 15px;
-      margin-top: 15px;
-      overflow-wrap: anywhere;
-    }
-
-    .person-detail svg {
-      width: 19px;
-      height: 19px;
-      flex-shrink: 0;
-      stroke: #2265b1;
-      fill: none;
-      stroke-width: 1.8;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .person-detail a {
-      color: #1456a3;
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .person-detail a:hover {
-      text-decoration: underline;
     }
 
     /* RESPONSIVE */
 
-    @media (max-width: 850px) {
-      .football-grid,
-      .contact-grid {
+    @media(max-width:900px) {
+      .football-team-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+      }
+    }
+
+    @media(max-width:650px) {
+      .football-hero {
+        padding: 60px 0 70px;
+      }
+
+      .football-teams {
+        padding: 55px 0 65px;
+      }
+
+      .football-team-grid {
         grid-template-columns: 1fr;
       }
 
-      .football-hero {
-        padding: 65px 0;
-      }
-
-      .football-teams,
-      .football-contacts {
-        padding: 55px 0;
+      .football-team-card {
+        min-height: 260px;
+        padding: 28px;
       }
     }
   </style>
@@ -268,7 +173,7 @@
 
     <nav id="nav" aria-label="Hauptnavigation">
       <a href="index.html">Startseite</a>
-      <a class="active" aria-current="page" href="fussball.html">Fußball</a>
+      <a class="active" href="fussball.html">Fußball</a>
       <a href="kegeln.html">Kegeln</a>
       <a href="freizeitsport.html">Freizeitsport</a>
       <a href="verein.html">Verein</a>
@@ -288,13 +193,13 @@
 
   <main>
 
-    <!-- HERO -->
+    <!-- TITELBEREICH -->
     <section class="football-hero">
       <div class="wrap">
 
-        <div class="eyebrow">
-          VfB BLAU-WEISS VOIGTSTEDT / FUSSBALL
-        </div>
+        <span class="eyebrow">
+          VfB BLAU-WEISS VOIGTSTEDT / SEKTION FUSSBALL
+        </span>
 
         <h1>
           UNSERE<br>
@@ -302,9 +207,10 @@
         </h1>
 
         <p>
-          Ob Männerfußball oder Nachwuchsarbeit:
-          Gemeinsam stehen wir für Leidenschaft,
-          Teamgeist und Fußball in Voigtstedt.
+          Ob Männer- oder Nachwuchsfußball:
+          Bei uns stehen Teamgeist, Leidenschaft
+          und die Freude am Fußball im Mittelpunkt.
+          Entdecke unsere Mannschaften.
         </p>
 
       </div>
@@ -315,115 +221,85 @@
       <div class="wrap">
 
         <span class="kicker">
-          AUF DEM PLATZ ZU HAUSE
+          FUSSBALL BEIM VfB
         </span>
 
         <h2>
           ENTDECKE UNSERE TEAMS<span class="dot">.</span>
         </h2>
 
-        <div class="football-grid">
+        <div class="football-team-grid">
 
           <!-- MÄNNER -->
-          <a class="football-card" href="maenner.html">
+          <a class="football-team-card" href="maenner.html">
 
-            <div class="football-card-top">
-              <span>HERRENBEREICH</span>
+            <span class="team-category">
+              HERRENBEREICH
+            </span>
 
-              <img
-                src="VfB_Voigtstedt_Wappen.png"
-                alt="VfB Voigtstedt">
-            </div>
+            <h3>
+              MÄNNER
+            </h3>
 
-            <div class="football-card-content">
-              <h3>MÄNNER</h3>
+            <p>
+              Einsatz, Zusammenhalt und Leidenschaft
+              für unsere Vereinsfarben.
+              Alle Informationen rund um
+              unsere Männermannschaft.
+            </p>
 
-              <p>
-                Unsere Herrenmannschaft.
-                Alle Informationen zu Spielen,
-                Ergebnissen und dem Team.
-              </p>
-
-              <span class="football-card-link">
-                MANNSCHAFT ENTDECKEN ↗
-              </span>
-            </div>
+            <span class="team-link">
+              MANNSCHAFT ANSEHEN ↗
+            </span>
 
           </a>
 
           <!-- D-JUGEND -->
-          <a class="football-card" href="d-jugend.html">
+          <a class="football-team-card" href="d-jugend.html">
 
-            <div class="football-card-top">
-              <span>NACHWUCHS D-JUGEND</span>
+            <span class="team-category">
+              NACHWUCHS
+            </span>
 
-              <img
-                src="VfB_Voigtstedt_Wappen.png"
-                alt="VfB Voigtstedt">
-            </div>
+            <h3>
+              D-JUGEND
+            </h3>
 
-            <div class="football-card-content">
-              <h3>D-JUGEND</h3>
+            <p>
+              Gemeinsam lernen, spielen und
+              sich weiterentwickeln.
+              Entdecke unsere D-Jugend.
+            </p>
 
-              <p>
-                Unsere D-Junioren.
-                Alles über Mannschaft,
-                Trainer und Spielbetrieb.
-              </p>
-
-              <span class="football-card-link">
-                MANNSCHAFT ENTDECKEN ↗
-              </span>
-            </div>
+            <span class="team-link">
+              MANNSCHAFT ANSEHEN ↗
+            </span>
 
           </a>
 
           <!-- E-JUGEND -->
-          <a class="football-card" href="e-jugend.html">
+          <a class="football-team-card" href="e-jugend.html">
 
-            <div class="football-card-top">
-              <span>NACHWUCHS E-JUGEND</span>
+            <span class="team-category">
+              NACHWUCHS
+            </span>
 
-              <img
-                src="VfB_Voigtstedt_Wappen.png"
-                alt="VfB Voigtstedt">
-            </div>
+            <h3>
+              E-JUGEND
+            </h3>
 
-            <div class="football-card-content">
-              <h3>E-JUGEND</h3>
+            <p>
+              Fußball mit Freude, Bewegung
+              und Teamgeist.
+              Alle Informationen zu unserer
+              E-Jugend.
+            </p>
 
-              <p>
-                Unsere E-Junioren.
-                Hier findest du künftig
-                Neuigkeiten und Mannschaftsinformationen.
-              </p>
-
-              <span class="football-card-link">
-                MANNSCHAFT ENTDECKEN ↗
-              </span>
-            </div>
+            <span class="team-link">
+              MANNSCHAFT ANSEHEN ↗
+            </span>
 
           </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ANSPRECHPARTNER -->
-    <section class="football-contacts">
-      <div class="wrap">
-
-        <span class="kicker">
-          WIR HELFEN DIR WEITER
-        </span>
-
-        <h2>
-          DEINE ANSPRECHPARTNER<span class="dot">.</span>
-        </h2>
-
-        <div class="contact-grid" id="football-contact-list">
-
-          <p>Ansprechpartner werden geladen …</p>
 
         </div>
 
@@ -432,12 +308,11 @@
 
     <!-- MITMACHEN -->
     <section class="section contact">
-
       <div class="wrap split">
 
         <div>
           <span class="kicker">
-            WERDE TEIL UNSERES TEAMS
+            WERDE TEIL UNSERES VEREINS
           </span>
 
           <h2>
@@ -448,11 +323,10 @@
 
         <div>
           <p>
-            Du interessierst dich für Fußball
-            beim VfB Blau-Weiß Voigtstedt?
-
-            Wir freuen uns über neue Spieler
-            und Nachwuchskicker.
+            Du möchtest selbst Fußball spielen
+            oder dein Kind für eine unserer
+            Nachwuchsmannschaften anmelden?
+            Wir freuen uns auf deine Nachricht.
           </p>
 
           <a class="btn primary" href="kontakt.html">
@@ -483,119 +357,8 @@
     </div>
   </footer>
 
+  <!-- WEBSITE-JAVASCRIPT -->
   <script src="script.js"></script>
-
-  <!-- ANSPRECHPARTNER AUS JSON LADEN -->
-  <script>
-    async function loadFootballContacts() {
-      const container = document.getElementById("football-contact-list");
-      if (!container) return;
-
-      const teams = [
-        { key: "maenner", title: "MÄNNER" },
-        { key: "d_jugend", title: "D-JUGEND" },
-        { key: "e_jugend", title: "E-JUGEND" }
-      ];
-
-      const phoneIcon = `
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M22 16.9v3a2 2 0 0 1-2.2 2
-            19.8 19.8 0 0 1-8.6-3.1
-            19.5 19.5 0 0 1-6-6
-            19.8 19.8 0 0 1-3.1-8.7
-            A2 2 0 0 1 4.1 2h3
-            a2 2 0 0 1 2 1.7
-            c.1 1 .3 2 .7 2.9
-            a2 2 0 0 1-.5 2.1L8 10
-            a16 16 0 0 0 6 6l1.3-1.3
-            a2 2 0 0 1 2.1-.5
-            c.9.4 1.9.6 2.9.7
-            a2 2 0 0 1 1.7 2z"/>
-        </svg>`;
-
-      const mailIcon = `
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <rect x="2" y="4" width="20" height="16" rx="2"/>
-          <path d="m22 7-10 6L2 7"/>
-        </svg>`;
-
-      try {
-        const response = await fetch("fussball-kontakte.json", {
-          cache: "no-store"
-        });
-
-        if (!response.ok) throw new Error("Datei nicht gefunden");
-
-        const data = await response.json();
-
-        container.replaceChildren();
-
-        teams.forEach(team => {
-          const person = data[team.key] || {};
-
-          const card = document.createElement("article");
-          card.className = "person-card";
-
-          const header = document.createElement("div");
-          header.className = "person-card-header";
-
-          const title = document.createElement("h3");
-          title.textContent = team.title;
-          header.appendChild(title);
-
-          const body = document.createElement("div");
-          body.className = "person-card-body";
-
-          const label = document.createElement("span");
-          label.className = "person-label";
-          label.textContent = "ANSPRECHPARTNER";
-
-          const name = document.createElement("h4");
-          name.className = "person-name";
-          name.textContent = person.name || "Name folgt";
-
-          body.append(label, name);
-
-          if (person.telefon) {
-            const row = document.createElement("div");
-            row.className = "person-detail";
-            row.innerHTML = phoneIcon;
-
-            const link = document.createElement("a");
-            link.href = "tel:" + person.telefon.replace(/[^\d+]/g, "");
-            link.textContent = person.telefon;
-
-            row.appendChild(link);
-            body.appendChild(row);
-          }
-
-          if (person.email) {
-            const row = document.createElement("div");
-            row.className = "person-detail";
-            row.innerHTML = mailIcon;
-
-            const link = document.createElement("a");
-            link.href = "mailto:" + person.email;
-            link.textContent = person.email;
-
-            row.appendChild(link);
-            body.appendChild(row);
-          }
-
-          card.append(header, body);
-          container.appendChild(card);
-        });
-
-      } catch (error) {
-        console.error("Ansprechpartner konnten nicht geladen werden:", error);
-
-        container.textContent =
-          "Die Ansprechpartner konnten nicht geladen werden.";
-      }
-    }
-
-    loadFootballContacts();
-  </script>
 
 </body>
 </html>

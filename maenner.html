@@ -6,13 +6,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-        content="Die Männermannschaft des VfB Blau-Weiß Voigtstedt – Mannschaft, Trainer, Trainingszeiten, Spielplan und Ergebnisse.">
+        content="Die Männermannschaft des VfB Blau-Weiß Voigtstedt – Trainer, Trainingszeiten, Spielplan, Ergebnisse und Tabelle.">
 
   <title>Männer | VfB Blau-Weiß Voigtstedt</title>
 
   <link rel="stylesheet" href="style.css">
 
+  <!-- FUSSBALL.DE WIDGET -->
+  <script src="https://www.fussball.de/widgets.js"></script>
+
   <style>
+    /* MÄNNERMANNSCHAFT */
+
     .team-hero {
       background: linear-gradient(125deg,#08172e,#123b75);
       color:#fff;
@@ -110,6 +115,14 @@
       line-height:1.7;
     }
 
+    .team-widget-container {
+      background:#fff;
+      border:1px solid #e4eaf3;
+      border-radius:8px;
+      padding:20px;
+      overflow:hidden;
+    }
+
     .team-widget-placeholder {
       padding:35px;
       background:#fff;
@@ -162,6 +175,10 @@
 
       .team-photo {
         min-height:250px;
+      }
+
+      .team-widget-container {
+        padding:10px;
       }
     }
   </style>
@@ -322,24 +339,15 @@
           SPIELPLAN & ERGEBNISSE<span class="dot">.</span>
         </h2>
 
-        <div class="team-widget-placeholder">
+        <div class="team-widget-container">
 
-          <!-- Hier wird später das offizielle
-               FUSSBALL.DE-Spielplanwidget eingefügt. -->
-
-          <p>
-            Alle Spieltermine und Ergebnisse unserer
-            Männermannschaft findest du aktuell
-            direkt auf FUSSBALL.DE.
-          </p>
-
-          <a
-            class="team-external-link"
-            href="https://www.fussball.de/mannschaft/vfb-blau-weiss-voigtstedt-vfb-blau-weiss-voigtstedt-thueringen/-/saison/2627/team-id/02PINSN05K000000VS5489B1VUI2QQ8R"
-            target="_blank"
-            rel="noopener noreferrer">
-            SPIELPLAN ANSEHEN ↗
-          </a>
+          <!-- OFFIZIELLES FUSSBALL.DE-WIDGET -->
+          <div
+            class="fussballde_widget"
+            data-id="f69d9144-d95b-4f6e-a7ae-4e6e818ba455"
+            data-type="team-matches"
+            style="width:100%">
+          </div>
 
         </div>
 
@@ -360,13 +368,10 @@
 
         <div class="team-widget-placeholder">
 
-          <!-- Hier wird später das offizielle
-               FUSSBALL.DE-Tabellenwidget eingefügt. -->
-
           <p>
-            Die aktuelle Tabelle findest du
-            über unsere offizielle Mannschaftsseite
-            auf FUSSBALL.DE.
+            Die aktuelle Tabelle unserer
+            Männermannschaft wird hier
+            in Kürze automatisch angezeigt.
           </p>
 
           <a
@@ -374,7 +379,7 @@
             href="https://www.fussball.de/mannschaft/vfb-blau-weiss-voigtstedt-vfb-blau-weiss-voigtstedt-thueringen/-/saison/2627/team-id/02PINSN05K000000VS5489B1VUI2QQ8R"
             target="_blank"
             rel="noopener noreferrer">
-            ZUR MANNSCHAFTSSEITE ↗
+            ZUR TABELLE AUF FUSSBALL.DE ↗
           </a>
 
         </div>
@@ -444,4 +449,3 @@
 
 </body>
 </html>
-

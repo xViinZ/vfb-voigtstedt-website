@@ -131,3 +131,33 @@ content:
           - name: foto
             label: Foto
             type: image
+
+  # VEREINSHISTORIE
+  - name: historie
+    label: Vereinshistorie
+    type: file
+    path: historie.json
+    format: json
+    fields:
+      - name: intro
+        label: Einleitung zur Historie
+        type: text
+      - name: items
+        label: Historische Ereignisse
+        type: object
+        list: true
+        fields:
+          - name: year
+            label: Jahr
+            type: string
+            required: true
+          - name: title
+            label: Überschrift
+            type: string
+            required: true
+          - name: description
+            label: Beschreibung
+            type: text
+          - name: image
+            label: Historisches Foto
+            type: image

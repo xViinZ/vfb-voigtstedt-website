@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-        content="Die Männermannschaft des VfB Blau-Weiß Voigtstedt – Trainer, Trainingszeiten, Spielplan, Ergebnisse und Tabelle.">
+        content="Die Männermannschaft des VfB Blau-Weiß Voigtstedt – Kader, Trainer, Spielplan, Ergebnisse und Tabelle.">
 
   <title>Männer | VfB Blau-Weiß Voigtstedt</title>
 
@@ -16,7 +16,9 @@
   <script src="https://www.fussball.de/widgets.js"></script>
 
   <style>
-    /* MÄNNERMANNSCHAFT */
+    /* ==================================
+       MÄNNERMANNSCHAFT
+    ================================== */
 
     .team-hero {
       background: linear-gradient(125deg,#08172e,#123b75);
@@ -91,11 +93,7 @@
       margin:0;
     }
 
-    .team-info-grid {
-      display:grid;
-      grid-template-columns:repeat(2,minmax(0,1fr));
-      gap:22px;
-    }
+    /* TRAINER */
 
     .team-info-card {
       background:#fff;
@@ -115,6 +113,63 @@
       line-height:1.7;
     }
 
+    /* FUPA-KADER */
+
+    .fupa-container {
+      background:#fff;
+      border:1px solid #e4eaf3;
+      border-radius:8px;
+      padding:25px;
+      min-height:160px;
+    }
+
+    .fupa-consent {
+      text-align:center;
+      padding:35px 20px;
+    }
+
+    .fupa-consent h3 {
+      color:#08172e;
+      font-size:24px;
+      margin:0 0 15px;
+    }
+
+    .fupa-consent p {
+      color:#5b6778;
+      line-height:1.7;
+      max-width:650px;
+      margin:0 auto 25px;
+    }
+
+    .fupa-button {
+      display:inline-block;
+      background:#1456a3;
+      color:#fff;
+      border:0;
+      border-radius:5px;
+      padding:16px 25px;
+      font-size:13px;
+      font-weight:800;
+      cursor:pointer;
+      transition:background .2s;
+    }
+
+    .fupa-button:hover {
+      background:#0b3970;
+    }
+
+    .fupa-button:disabled {
+      opacity:.65;
+      cursor:wait;
+    }
+
+    .fupa-content {
+      width:100%;
+      overflow-x:auto;
+    }
+
+    /* FUSSBALL.DE */
+
     .team-widget-container {
       background:#fff;
       border:1px solid #e4eaf3;
@@ -133,10 +188,6 @@
     }
 
     @media(max-width:750px) {
-      .team-info-grid {
-        grid-template-columns:1fr;
-      }
-
       .team-hero {
         padding:55px 0 65px;
       }
@@ -149,8 +200,13 @@
         min-height:250px;
       }
 
-      .team-widget-container {
-        padding:10px;
+      .team-widget-container,
+      .fupa-container {
+        padding:12px;
+      }
+
+      .team-info-card {
+        padding:22px;
       }
     }
   </style>
@@ -260,38 +316,50 @@
       </div>
     </section>
 
-    <!-- TRAINER UND TRAININGSZEITEN -->
+    <!-- FUPA-KADER -->
     <section class="team-section alt">
       <div class="wrap">
 
         <span class="kicker">
-          RUND UM DIE MANNSCHAFT
+          UNSERE SPIELER
         </span>
 
         <h2>
-          TEAMINFOS<span class="dot">.</span>
+          UNSER KADER<span class="dot">.</span>
         </h2>
 
-        <div class="team-info-grid">
+        <div class="fupa-container">
 
-          <div class="team-info-card">
-            <h3>TRAINER & BETREUER</h3>
+          <!-- EINWILLIGUNG -->
+          <div class="fupa-consent" id="fupa-consent">
+
+            <h3>KADER VON FUPA ANZEIGEN</h3>
 
             <p>
-              Die Ansprechpartner unserer
-              Männermannschaft werden hier
-              in Kürze vorgestellt.
+              Der Spielerkader wird von FuPa bereitgestellt.
+              Beim Laden werden Inhalte von FuPa abgerufen.
+              Dabei können Daten wie deine IP-Adresse
+              an FuPa übertragen werden.
+
+              Mit einem Klick auf den Button
+              stimmst du dem Laden des externen
+              FuPa-Widgets zu.
             </p>
+
+            <button
+              class="fupa-button"
+              id="load-fupa"
+              type="button">
+              FUPA-KADER LADEN ↗
+            </button>
+
           </div>
 
-          <div class="team-info-card">
-            <h3>TRAININGSZEITEN</h3>
-
-            <p>
-              Die aktuellen Trainingstage und
-              Trainingszeiten werden hier
-              ergänzt.
-            </p>
+          <!-- WIDGET WIRD ERST NACH KLICK EINGEFÜGT -->
+          <div
+            class="fupa-content"
+            id="fupa-content"
+            hidden>
           </div>
 
         </div>
@@ -299,8 +367,35 @@
       </div>
     </section>
 
-    <!-- SPIELPLAN UND ERGEBNISSE -->
+    <!-- TRAINER & BETREUER -->
     <section class="team-section">
+      <div class="wrap">
+
+        <span class="kicker">
+          ANSPRECHPARTNER
+        </span>
+
+        <h2>
+          TRAINER & BETREUER<span class="dot">.</span>
+        </h2>
+
+        <div class="team-info-card">
+
+          <h3>UNSER TRAINERTEAM</h3>
+
+          <p>
+            Die Ansprechpartner unserer
+            Männermannschaft werden hier
+            in Kürze vorgestellt.
+          </p>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SPIELPLAN UND ERGEBNISSE -->
+    <section class="team-section alt">
       <div class="wrap">
 
         <span class="kicker">
@@ -313,7 +408,7 @@
 
         <div class="team-widget-container">
 
-          <!-- OFFIZIELLES SPIELPLAN-WIDGET -->
+          <!-- OFFIZIELLES FUSSBALL.DE-SPIELPLAN-WIDGET -->
           <div
             class="fussballde_widget"
             data-id="f69d9144-d95b-4f6e-a7ae-4e6e818ba455"
@@ -327,11 +422,11 @@
     </section>
 
     <!-- TABELLE -->
-    <section class="team-section alt">
+    <section class="team-section">
       <div class="wrap">
 
         <span class="kicker">
-          UNSERE LIGA
+          KREISKLASSE STAFFEL 1
         </span>
 
         <h2>
@@ -340,7 +435,7 @@
 
         <div class="team-widget-container">
 
-          <!-- OFFIZIELLES TABELLEN-WIDGET -->
+          <!-- OFFIZIELLES FUSSBALL.DE-TABELLENWIDGET -->
           <div
             class="fussballde_widget"
             data-id="3ff36dcd-b8ae-4e94-b189-1fbad88fa89b"
@@ -411,7 +506,55 @@
     </div>
   </footer>
 
+  <!-- VORHANDENES WEBSITE-JAVASCRIPT -->
   <script src="script.js"></script>
+
+  <!-- FUPA ERST NACH EINWILLIGUNG LADEN -->
+  <script>
+    (function () {
+      const button = document.getElementById('load-fupa');
+      const consent = document.getElementById('fupa-consent');
+      const content = document.getElementById('fupa-content');
+
+      if (!button || !consent || !content) return;
+
+      button.addEventListener('click', function () {
+        button.disabled = true;
+        button.textContent = 'KADER WIRD GELADEN ...';
+
+        content.innerHTML = `
+          <div id="fp-widget_root-3NQJaG4sd51Wjnj2ZgPqgdhz4r6">
+            <a
+              href="https://www.fupa.net/club/vfb-blau-weiss-voigtstedt"
+              target="_blank"
+              rel="noopener noreferrer">
+              VfB Blau-Weiß Voigtstedt auf FuPa
+            </a>
+          </div>
+        `;
+
+        content.hidden = false;
+
+        const script = document.createElement('script');
+        script.src = 'https://widget-api.fupa.net/vendor/widget.js?v1';
+        script.async = true;
+
+        script.onload = function () {
+          consent.hidden = true;
+        };
+
+        script.onerror = function () {
+          button.disabled = false;
+          button.textContent = 'ERNEUT VERSUCHEN';
+          content.hidden = true;
+          content.innerHTML = '';
+          alert('Der FuPa-Kader konnte nicht geladen werden.');
+        };
+
+        document.body.appendChild(script);
+      });
+    })();
+  </script>
 
 </body>
 </html>

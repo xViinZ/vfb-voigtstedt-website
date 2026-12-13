@@ -1,1 +1,22 @@
-{"items":[{"title":"Willkommen auf unserer neuen Website","date":"2026-12-13","summary":"Hier entsteht der neue digitale Auftritt des VfB Blau-Weiß Voigtstedt. Bald findet ihr hier Spielberichte, Termine und Neuigkeiten.","image":"","published":true},{"title":"Gemeinsam für unseren Sportplatz","date":"2026-12-12","summary":"Wir möchten unsere Sportanlage Schritt für Schritt weiterentwickeln. Informationen zum Projekt folgen.","image":"","published":true}]}
+{
+  "items": [
+    {
+      "title": "Willkommen auf unserer neuen Website",
+      "date": "2026-12-13",
+      "summary": "Hier entsteht der neue digitale Auftritt des VfB Blau-Weiß Voigtstedt. Bald findet ihr hier Spielberichte, Termine und Neuigkeiten.",
+      "published": true
+    },
+    {
+      "title": "Gemeinsam für unseren Sportplatz",
+      "date": "2026-12-12",
+      "summary": "Wir möchten unsere Sportanlage Schritt für Schritt weiterentwickeln. Informationen zum Projekt folgen.",
+      "published": true
+    },
+    {
+      "title": "Tischtennisturnier Dorfmeisterschaften 16.01.2027",
+      "date": "2026-12-13",
+      "image": "/media/WhatsApp Image 2026-11-09 at 11.12.07.jpeg",
+      "published": true
+    }
+  ]
+}

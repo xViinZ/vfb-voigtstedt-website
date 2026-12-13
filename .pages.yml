@@ -1,18 +1,63 @@
-media: media
+
+media:
+  input: media
+  output: /media
 
 content:
+
+  # VEREINSNEWS
   - name: vereinsnews
     label: Vereinsnews
     type: file
     path: news.json
     format: json
+    fields:
+      - name: items
+        label: Beiträge
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Überschrift
+            type: string
+            required: true
+          - name: date
+            label: Datum
+            type: date
+          - name: summary
+            label: Kurztext
+            type: text
+          - name: image
+            label: Foto
+            type: image
+          - name: published
+            label: Veröffentlicht
+            type: boolean
 
+  # SPONSOREN
   - name: sponsoren
     label: Sponsoren
     type: file
     path: sponsors.json
     format: json
+    fields:
+      - name: items
+        label: Partner
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: logo
+            label: Logo
+            type: image
+          - name: url
+            label: Website
+            type: string
 
+  # VEREINSINFORMATIONEN
   - name: vereinsinformationen
     label: Vereinsinformationen
     type: file
@@ -27,3 +72,62 @@ content:
       - name: email
         label: Kontakt-E-Mail
         type: string
+
+  # VORSTAND
+  - name: vorstand
+    label: Vorstand
+    type: file
+    path: vorstand.json
+    format: json
+    fields:
+
+      # GESAMTVORSTAND
+      - name: gesamtvorstand
+        label: Gesamtvorstand
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: funktion
+            label: Funktion im Verein
+            type: string
+          - name: foto
+            label: Foto
+            type: image
+
+      # SEKTION FUSSBALL
+      - name: fussball
+        label: Sektion Fußball
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: funktion
+            label: Funktion
+            type: string
+          - name: foto
+            label: Foto
+            type: image
+
+      # SEKTION KEGELN
+      - name: kegeln
+        label: Sektion Kegeln
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: funktion
+            label: Funktion
+            type: string
+          - name: foto
+            label: Foto
+            type: image

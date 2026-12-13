@@ -1,1 +1,485 @@
 
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Unsere Sponsoren und Partner des VfB Blau-Weiß Voigtstedt. Gemeinsam unterstützen wir den Sport und das Vereinsleben.">
+
+  <title>Sponsoren | VfB Blau-Weiß Voigtstedt</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* TITELBEREICH */
+
+    .sponsor-hero {
+      background:linear-gradient(125deg,#08172e,#123b75);
+      color:#fff;
+      padding:85px 0 90px;
+    }
+
+    .sponsor-hero .eyebrow {
+      color:#8dbaff;
+      font-size:12px;
+      font-weight:800;
+      letter-spacing:2px;
+    }
+
+    .sponsor-hero h1 {
+      font-size:clamp(48px,8vw,95px);
+      font-weight:900;
+      line-height:1;
+      margin:22px 0;
+    }
+
+    .sponsor-hero h1 em {
+      color:#86baff;
+      font-style:normal;
+    }
+
+    .sponsor-hero p {
+      max-width:680px;
+      color:#d3e2f5;
+      font-size:17px;
+      line-height:1.7;
+    }
+
+    /* SPONSORENBEREICH */
+
+    .sponsor-section {
+      padding:80px 0;
+    }
+
+    .sponsor-section h2 {
+      color:#08172e;
+      font-size:clamp(28px,4vw,43px);
+      font-weight:900;
+      margin:12px 0 20px;
+      text-transform:uppercase;
+    }
+
+    .sponsor-intro {
+      color:#5b6778;
+      line-height:1.8;
+      max-width:760px;
+      margin-bottom:40px;
+    }
+
+    .sponsor-grid {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:22px;
+    }
+
+    .sponsor-card {
+      background:#fff;
+      border:1px solid #e4eaf3;
+      border-radius:8px;
+      padding:28px;
+      min-height:230px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      gap:22px;
+      text-decoration:none;
+      transition:transform .2s,border-color .2s,box-shadow .2s;
+    }
+
+    .sponsor-card:hover {
+      transform:translateY(-5px);
+      border-color:#92b8e9;
+      box-shadow:0 12px 28px rgba(8,23,46,.08);
+    }
+
+    .sponsor-card img {
+      display:block;
+      width:100%;
+      max-width:240px;
+      height:115px;
+      object-fit:contain;
+    }
+
+    .sponsor-card .sponsor-name {
+      color:#08172e;
+      font-size:15px;
+      font-weight:800;
+      text-align:center;
+      line-height:1.5;
+    }
+
+    .sponsor-empty {
+      grid-column:1/-1;
+      color:#5b6778;
+      padding:30px;
+      background:#f5f7fb;
+      border-radius:8px;
+    }
+
+    /* PARTNER WERDEN */
+
+    .partner-section {
+      padding:80px 0;
+      background:#f5f7fb;
+    }
+
+    .partner-section h2 {
+      color:#08172e;
+      font-size:clamp(28px,4vw,43px);
+      font-weight:900;
+      margin:12px 0 20px;
+      text-transform:uppercase;
+    }
+
+    .partner-section p {
+      color:#5b6778;
+      line-height:1.8;
+      max-width:800px;
+    }
+
+    .partner-options {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:20px;
+      margin-top:35px;
+    }
+
+    .partner-option {
+      background:#fff;
+      padding:28px;
+      border:1px solid #e4eaf3;
+      border-radius:8px;
+    }
+
+    .partner-option h3 {
+      color:#08172e;
+      font-size:20px;
+      font-weight:900;
+      margin:0 0 14px;
+    }
+
+    .partner-option p {
+      margin:0;
+      font-size:15px;
+    }
+
+    .partner-cta {
+      margin-top:35px;
+    }
+
+    @media(max-width:900px) {
+      .sponsor-grid,
+      .partner-options {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+      }
+    }
+
+    @media(max-width:650px) {
+      .sponsor-hero {
+        padding:55px 0 65px;
+      }
+
+      .sponsor-section,
+      .partner-section {
+        padding:55px 0;
+      }
+
+      .sponsor-grid,
+      .partner-options {
+        grid-template-columns:1fr;
+      }
+
+      .sponsor-card {
+        min-height:190px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="top">
+
+    <a class="brand" href="index.html">
+      <img
+        class="brand-logo"
+        src="VfB_Voigtstedt_Wappen.png"
+        alt="Vereinswappen VfB Blau-Weiß Voigtstedt">
+
+      <span>
+        VfB BLAU-WEISS
+        <small>VOIGTSTEDT</small>
+      </span>
+    </a>
+
+    <button
+      class="menu"
+      aria-label="Menü öffnen"
+      aria-expanded="false">
+      ☰
+    </button>
+
+    <nav id="nav" aria-label="Hauptnavigation">
+      <a href="index.html">Startseite</a>
+      <a href="fussball.html">Fußball</a>
+      <a href="kegeln.html">Kegeln</a>
+      <a href="freizeitsport.html">Freizeitsport</a>
+      <a href="verein.html">Verein</a>
+      <a class="active" href="sponsoren.html">Sponsoren</a>
+
+      <a
+        href="https://fcroeder.de/vfb-blau-weiss-voigtstedt-teamshop"
+        target="_blank"
+        rel="noopener noreferrer">
+        Vereinsshop
+      </a>
+
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- TITELBEREICH -->
+    <section class="sponsor-hero">
+      <div class="wrap">
+
+        <div class="eyebrow">
+          VfB BLAU-WEISS VOIGTSTEDT / PARTNER
+        </div>
+
+        <h1>
+          GEMEINSAM<br>
+          <em>STARK.</em>
+        </h1>
+
+        <p>
+          Hinter einem starken Verein stehen starke Partner.
+          Unsere Sponsoren unterstützen den VfB Blau-Weiß
+          Voigtstedt und leisten damit einen wichtigen Beitrag
+          zum Sport und zum Vereinsleben in unserer Heimat.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- UNSERE SPONSOREN -->
+    <section class="sponsor-section">
+      <div class="wrap">
+
+        <span class="kicker">UNSERE UNTERSTÜTZER</span>
+
+        <h2>
+          UNSERE PARTNER<span class="dot">.</span>
+        </h2>
+
+        <p class="sponsor-intro">
+          Wir bedanken uns herzlich bei allen Unternehmen
+          und Unterstützern, die unseren Verein begleiten.
+          Gemeinsam schaffen wir Perspektiven für unseren
+          Sport und unsere Gemeinschaft.
+        </p>
+
+        <!-- WIRD AUTOMATISCH AUS sponsors.json GEFÜLLT -->
+        <div class="sponsor-grid" id="sponsor-grid">
+          <p class="sponsor-empty">
+            Sponsoren werden geladen ...
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SPONSOR WERDEN -->
+    <section class="partner-section">
+      <div class="wrap">
+
+        <span class="kicker">WERDE TEIL UNSERES VEREINS</span>
+
+        <h2>
+          PARTNER WERDEN<span class="dot">.</span>
+        </h2>
+
+        <p>
+          Du möchtest mit deinem Unternehmen den regionalen
+          Sport unterstützen und gleichzeitig deine Marke
+          präsentieren? Wir bieten verschiedene Möglichkeiten
+          für eine Partnerschaft mit dem VfB Blau-Weiß Voigtstedt.
+        </p>
+
+        <div class="partner-options">
+
+          <div class="partner-option">
+            <h3>BANDENWERBUNG</h3>
+            <p>
+              Präsentiere dein Unternehmen direkt
+              auf unserem Sportgelände.
+            </p>
+          </div>
+
+          <div class="partner-option">
+            <h3>TRIKOTSPONSORING</h3>
+            <p>
+              Unterstütze unsere Mannschaften
+              mit neuer Spiel- oder Trainingsbekleidung.
+            </p>
+          </div>
+
+          <div class="partner-option">
+            <h3>VEREINSPROJEKTE</h3>
+            <p>
+              Hilf uns bei der Weiterentwicklung
+              unseres Vereins und der Sanierung
+              unserer Sportanlage.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="partner-cta">
+          <a class="btn primary" href="kontakt.html">
+            JETZT PARTNER WERDEN ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="section contact">
+      <div class="wrap split">
+
+        <div>
+          <span class="kicker">GEMEINSAM MEHR ERREICHEN</span>
+          <h2>
+            DEIN ENGAGEMENT.<br>
+            UNSERE ZUKUNFT.
+          </h2>
+        </div>
+
+        <div>
+          <p>
+            Du hast Fragen zu einer möglichen Partnerschaft
+            oder möchtest unseren Verein unterstützen?
+            Wir freuen uns über deine Nachricht.
+          </p>
+
+          <a class="btn primary" href="kontakt.html">
+            KONTAKT AUFNEHMEN ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap footer-inner">
+
+      <div>
+        <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
+        <small>Sport. Gemeinschaft. Heimat.</small>
+      </div>
+
+      <div>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <span>© <span id="year"></span> VfB Voigtstedt</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- WEBSITE-JAVASCRIPT -->
+  <script src="script.js"></script>
+
+  <!-- SPONSOREN AUS DEM CMS LADEN -->
+  <script>
+    (async function () {
+      const grid = document.getElementById('sponsor-grid');
+
+      if (!grid) return;
+
+      try {
+        const response = await fetch('sponsors.json', {
+          cache: 'no-store'
+        });
+
+        if (!response.ok) {
+          throw new Error('Sponsoren konnten nicht geladen werden');
+        }
+
+        const data = await response.json();
+
+        const sponsors = Array.isArray(data.items)
+          ? data.items
+          : [];
+
+        grid.replaceChildren();
+
+        if (sponsors.length === 0) {
+          const message = document.createElement('p');
+          message.className = 'sponsor-empty';
+          message.textContent =
+            'Aktuell sind noch keine Sponsoren eingetragen.';
+          grid.appendChild(message);
+          return;
+        }
+
+        sponsors.forEach(function (sponsor) {
+          if (!sponsor.name) return;
+
+          const card = document.createElement('a');
+          card.className = 'sponsor-card';
+
+          const url = String(sponsor.url || '').trim();
+
+          if (/^https?:\/\//i.test(url)) {
+            card.href = url;
+            card.target = '_blank';
+            card.rel = 'noopener noreferrer';
+          } else {
+            card.removeAttribute('href');
+          }
+
+          if (sponsor.logo) {
+            const img = document.createElement('img');
+            img.src = sponsor.logo;
+            img.alt = 'Logo ' + sponsor.name;
+            img.loading = 'lazy';
+            card.appendChild(img);
+          }
+
+          const name = document.createElement('span');
+          name.className = 'sponsor-name';
+          name.textContent = sponsor.name;
+
+          card.appendChild(name);
+          grid.appendChild(card);
+        });
+
+      } catch (error) {
+        console.error('Fehler beim Laden der Sponsoren:', error);
+
+        grid.replaceChildren();
+
+        const message = document.createElement('p');
+        message.className = 'sponsor-empty';
+        message.textContent =
+          'Die Sponsoren konnten gerade nicht geladen werden.';
+
+        grid.appendChild(message);
+      }
+    })();
+  </script>
+
+</body>
+</html>
+

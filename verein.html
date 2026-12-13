@@ -6,15 +6,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-        content="Entdecke den VfB Blau-Weiß Voigtstedt: unseren Verein, unsere Abteilungen, den Vorstand, unsere Sportanlage und die Mitgliedschaft.">
+    content="Der VfB Blau-Weiß Voigtstedt: Vereinsgeschichte seit 1929, Abteilungen, Vorstand, Sportanlage und Mitgliedschaft.">
 
   <title>Verein | VfB Blau-Weiß Voigtstedt</title>
-
   <link rel="stylesheet" href="style.css">
 
   <style>
-    /* TITELBEREICH */
-
     .club-hero {
       background:linear-gradient(125deg,#08172e,#123b75);
       color:#fff;
@@ -46,8 +43,6 @@
       font-size:17px;
       line-height:1.7;
     }
-
-    /* ALLGEMEINE BEREICHE */
 
     .club-section {
       padding:80px 0;
@@ -104,6 +99,99 @@
     .about-visual strong {
       font-size:19px;
       letter-spacing:1px;
+    }
+
+    /* HISTORIE */
+
+    .history-lead {
+      max-width:760px;
+      color:#5b6778;
+      line-height:1.8;
+      margin-bottom:45px;
+    }
+
+    .history-timeline {
+      position:relative;
+      max-width:950px;
+    }
+
+    .history-timeline::before {
+      content:"";
+      position:absolute;
+      top:12px;
+      bottom:12px;
+      left:100px;
+      width:2px;
+      background:#cbdcf1;
+    }
+
+    .history-item {
+      display:grid;
+      grid-template-columns:80px 1fr;
+      gap:42px;
+      position:relative;
+      margin-bottom:25px;
+      align-items:start;
+    }
+
+    .history-year {
+      font-size:24px;
+      font-weight:900;
+      color:#1456a3;
+      padding-top:25px;
+      text-align:right;
+      overflow-wrap:anywhere;
+    }
+
+    .history-card {
+      background:#fff;
+      border:1px solid #e4eaf3;
+      border-radius:8px;
+      padding:30px;
+      position:relative;
+      box-shadow:0 6px 20px rgba(8,23,46,.025);
+    }
+
+    .history-card::before {
+      content:"";
+      position:absolute;
+      left:-28px;
+      top:33px;
+      width:13px;
+      height:13px;
+      border-radius:50%;
+      background:#1456a3;
+      border:3px solid #fff;
+      box-shadow:0 0 0 2px #cbdcf1;
+    }
+
+    .history-card h3 {
+      color:#08172e;
+      font-size:22px;
+      font-weight:900;
+      margin:0 0 12px;
+    }
+
+    .history-card p {
+      color:#5b6778;
+      line-height:1.8;
+      margin:0;
+    }
+
+    .history-card img {
+      width:100%;
+      max-height:350px;
+      object-fit:contain;
+      border-radius:6px;
+      margin-top:20px;
+      background:#f5f7fb;
+    }
+
+    .history-note {
+      font-size:14px;
+      color:#66768b;
+      margin-top:30px;
+      line-height:1.7;
     }
 
     /* ABTEILUNGEN */
@@ -267,8 +355,6 @@
       justify-content:flex-end;
     }
 
-    /* RESPONSIVE */
-
     @media(max-width:900px) {
       .about-grid,
       .ground-grid,
@@ -312,15 +398,37 @@
       .about-visual {
         min-height:260px;
       }
+
+      .history-timeline::before {
+        left:13px;
+      }
+
+      .history-item {
+        grid-template-columns:1fr;
+        gap:12px;
+        padding-left:38px;
+      }
+
+      .history-year {
+        text-align:left;
+        padding-top:0;
+      }
+
+      .history-card {
+        padding:22px;
+      }
+
+      .history-card::before {
+        left:-34px;
+        top:-37px;
+      }
     }
   </style>
 </head>
 
 <body>
 
-  <!-- NAVIGATION -->
   <header class="top">
-
     <a class="brand" href="index.html">
       <img
         class="brand-logo"
@@ -333,12 +441,9 @@
       </span>
     </a>
 
-    <button
-      class="menu"
+    <button class="menu"
       aria-label="Menü öffnen"
-      aria-expanded="false">
-      ☰
-    </button>
+      aria-expanded="false">☰</button>
 
     <nav id="nav" aria-label="Hauptnavigation">
       <a href="index.html">Startseite</a>
@@ -357,46 +462,35 @@
 
       <a href="kontakt.html">Kontakt</a>
     </nav>
-
   </header>
 
   <main>
 
-    <!-- TITELBEREICH -->
+    <!-- TITEL -->
     <section class="club-hero">
       <div class="wrap">
-
         <div class="eyebrow">
           VfB BLAU-WEISS VOIGTSTEDT / UNSER VEREIN
         </div>
 
-        <h1>
-          UNSER<br>
-          <em>VEREIN.</em>
-        </h1>
+        <h1>UNSER<br><em>VEREIN.</em></h1>
 
         <p>
           Sport, Gemeinschaft und Heimat.
-          Der VfB Blau-Weiß Voigtstedt steht für
+          Seit 1929 steht unser Verein für
           Zusammenhalt, Leidenschaft und
           ein lebendiges Vereinsleben.
         </p>
-
       </div>
     </section>
 
     <!-- ÜBER UNS -->
     <section class="club-section">
       <div class="wrap">
-
         <div class="about-grid">
-
           <div>
             <span class="kicker">WER WIR SIND</span>
-
-            <h2>
-              ÜBER UNS<span class="dot">.</span>
-            </h2>
+            <h2>ÜBER UNS<span class="dot">.</span></h2>
 
             <p class="club-intro">
               Der VfB Blau-Weiß Voigtstedt ist ein
@@ -423,18 +517,55 @@
               src="VfB_Voigtstedt_Wappen.png"
               alt="Vereinswappen VfB Blau-Weiß Voigtstedt">
 
-            <strong>
-              VfB BLAU-WEISS VOIGTSTEDT
-            </strong>
+            <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VEREINSHISTORIE -->
+    <section class="club-section alt" id="historie">
+      <div class="wrap">
+
+        <span class="kicker">
+          SEIT 1929
+        </span>
+
+        <h2>
+          UNSERE HISTORIE<span class="dot">.</span>
+        </h2>
+
+        <p class="history-lead" id="history-intro">
+          Die Geschichte unseres Vereins.
+        </p>
+
+        <div
+          class="history-timeline"
+          id="history-timeline"
+          aria-live="polite">
+
+          <p class="club-intro">
+            Unsere Vereinsgeschichte wird geladen ...
+          </p>
 
         </div>
+
+        <p class="history-note">
+          Unsere Vereinschronik wird fortlaufend ergänzt.
+          Du hast alte Mannschaftsfotos, Dokumente
+          oder Erinnerungen an besondere Ereignisse?
+          Dann freuen wir uns über deine Nachricht.
+        </p>
+
+        <a class="btn primary" href="kontakt.html">
+          HISTORISCHE INFORMATIONEN TEILEN ↗
+        </a>
 
       </div>
     </section>
 
     <!-- ABTEILUNGEN -->
-    <section class="club-section alt">
+    <section class="club-section">
       <div class="wrap">
 
         <span class="kicker">SPORT BEIM VfB</span>
@@ -453,7 +584,6 @@
 
           <a class="department-card" href="fussball.html">
             <span class="department-number">01 / SPORT</span>
-
             <h3>FUSSBALL</h3>
 
             <p>
@@ -462,14 +592,11 @@
               ein wichtiger Bestandteil unseres Vereins.
             </p>
 
-            <span class="department-link">
-              MEHR ERFAHREN ↗
-            </span>
+            <span class="department-link">MEHR ERFAHREN ↗</span>
           </a>
 
           <a class="department-card" href="kegeln.html">
             <span class="department-number">02 / SPORT</span>
-
             <h3>KEGELN</h3>
 
             <p>
@@ -478,14 +605,11 @@
               im Mittelpunkt.
             </p>
 
-            <span class="department-link">
-              MEHR ERFAHREN ↗
-            </span>
+            <span class="department-link">MEHR ERFAHREN ↗</span>
           </a>
 
           <a class="department-card" href="freizeitsport.html">
             <span class="department-number">03 / SPORT</span>
-
             <h3>FREIZEITSPORT</h3>
 
             <p>
@@ -493,18 +617,15 @@
               und Freude am Sport haben.
             </p>
 
-            <span class="department-link">
-              MEHR ERFAHREN ↗
-            </span>
+            <span class="department-link">MEHR ERFAHREN ↗</span>
           </a>
 
         </div>
-
       </div>
     </section>
 
     <!-- VORSTAND -->
-    <section class="club-section">
+    <section class="club-section alt">
       <div class="wrap">
 
         <span class="kicker">DIE MENSCHEN DAHINTER</span>
@@ -515,18 +636,18 @@
 
         <p class="club-intro">
           Unser Vorstand kümmert sich um die
-          Organisation und Weiterentwicklung
-          des Vereins. Die Ansprechpartner
-          stellen wir hier in Kürze vor.
+          Organisation und Weiterentwicklung des Vereins.
+          Die Ansprechpartner stellen wir hier
+          in Kürze vor.
         </p>
 
         <div class="board-grid">
 
-          <!-- VORSITZENDER -->
           <div class="board-card">
             <div class="board-photo" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"
-                   stroke="currentColor" stroke-width="1.5">
+              <svg viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="1.5">
                 <circle cx="12" cy="8" r="4"/>
                 <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
               </svg>
@@ -538,11 +659,11 @@
             </div>
           </div>
 
-          <!-- STELLVERTRETER -->
           <div class="board-card">
             <div class="board-photo" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"
-                   stroke="currentColor" stroke-width="1.5">
+              <svg viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="1.5">
                 <circle cx="12" cy="8" r="4"/>
                 <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
               </svg>
@@ -554,11 +675,11 @@
             </div>
           </div>
 
-          <!-- SCHATZMEISTER -->
           <div class="board-card">
             <div class="board-photo" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"
-                   stroke="currentColor" stroke-width="1.5">
+              <svg viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="1.5">
                 <circle cx="12" cy="8" r="4"/>
                 <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
               </svg>
@@ -571,14 +692,12 @@
           </div>
 
         </div>
-
       </div>
     </section>
 
     <!-- SPORTGELÄNDE -->
-    <section class="club-section alt">
+    <section class="club-section">
       <div class="wrap">
-
         <div class="ground-grid">
 
           <div class="ground-visual">
@@ -589,7 +708,6 @@
           </div>
 
           <div class="ground-text">
-
             <span class="kicker">UNSER ZUHAUSE</span>
 
             <h2>
@@ -597,8 +715,8 @@
             </h2>
 
             <p>
-              Unsere Sportanlage in Voigtstedt
-              ist das Zuhause unseres Vereins.
+              Unsere Sportanlage in Voigtstedt ist
+              das Zuhause unseres Vereins.
               Hier wird trainiert, gespielt,
               gemeinsam gefeiert und Vereinsleben gelebt.
             </p>
@@ -617,11 +735,9 @@
               möchten wir unsere Sportanlage
               langfristig erhalten und modernisieren.
             </p>
-
           </div>
 
         </div>
-
       </div>
     </section>
 
@@ -630,7 +746,6 @@
       <div class="wrap">
 
         <div class="membership-box">
-
           <div>
             <span class="kicker">WERDE TEIL DES VfB</span>
 
@@ -652,7 +767,6 @@
               JETZT KONTAKT AUFNEHMEN ↗
             </a>
           </div>
-
         </div>
 
       </div>
@@ -663,7 +777,6 @@
   <!-- FOOTER -->
   <footer>
     <div class="wrap footer-inner">
-
       <div>
         <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
         <small>Sport. Gemeinschaft. Heimat.</small>
@@ -672,18 +785,109 @@
       <div>
         <a href="impressum.html">Impressum</a>
         <a href="datenschutz.html">Datenschutz</a>
-
-        <span>
-          © <span id="year"></span> VfB Voigtstedt
-        </span>
+        <span>© <span id="year"></span> VfB Voigtstedt</span>
       </div>
-
     </div>
   </footer>
 
-  <!-- WEBSITE-JAVASCRIPT -->
   <script src="script.js"></script>
+
+  <!-- HISTORIE AUTOMATISCH LADEN -->
+  <script>
+    (async function () {
+      const timeline =
+        document.getElementById('history-timeline');
+
+      const intro =
+        document.getElementById('history-intro');
+
+      if (!timeline || !intro) return;
+
+      try {
+        const response = await fetch('historie.json', {
+          cache: 'no-store'
+        });
+
+        if (!response.ok) {
+          throw new Error('Historie konnte nicht geladen werden');
+        }
+
+        const data = await response.json();
+
+        if (typeof data.intro === 'string') {
+          intro.textContent = data.intro;
+        }
+
+        const items = Array.isArray(data.items)
+          ? data.items
+          : [];
+
+        timeline.replaceChildren();
+
+        if (items.length === 0) {
+          const message = document.createElement('p');
+          message.className = 'club-intro';
+          message.textContent =
+            'Unsere Vereinschronik wird vorbereitet.';
+          timeline.appendChild(message);
+          return;
+        }
+
+        items.forEach(function (item) {
+          if (!item.title) return;
+
+          const entry = document.createElement('article');
+          entry.className = 'history-item';
+
+          const year = document.createElement('div');
+          year.className = 'history-year';
+          year.textContent = item.year || '';
+
+          const card = document.createElement('div');
+          card.className = 'history-card';
+
+          const heading = document.createElement('h3');
+          heading.textContent = item.title;
+
+          const description = document.createElement('p');
+          description.textContent = item.description || '';
+
+          card.appendChild(heading);
+          card.appendChild(description);
+
+          if (
+            typeof item.image === 'string' &&
+            (
+              item.image.startsWith('/media/') ||
+              item.image.startsWith('media/')
+            )
+          ) {
+            const img = document.createElement('img');
+            img.src = item.image;
+            img.alt = item.title;
+            img.loading = 'lazy';
+            card.appendChild(img);
+          }
+
+          entry.appendChild(year);
+          entry.appendChild(card);
+          timeline.appendChild(entry);
+        });
+
+      } catch (error) {
+        console.error('Historie:', error);
+
+        timeline.replaceChildren();
+
+        const message = document.createElement('p');
+        message.className = 'club-intro';
+        message.textContent =
+          'Die Vereinschronik konnte nicht geladen werden.';
+
+        timeline.appendChild(message);
+      }
+    })();
+  </script>
 
 </body>
 </html>
-

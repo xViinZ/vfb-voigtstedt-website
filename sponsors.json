@@ -1,4 +1,3 @@
-
 {
   "items": [
     {
@@ -10,7 +9,14 @@
       "name": "Sonderpreis Baumarkt Bad Frankenhausen",
       "logo": "/media/Sonderpreis_Baumarkt_Logo.png",
       "url": "https://markt.sonderpreis-baumarkt.de/thuringen/bad-frankenhausen/am-tischplatt-30"
+    },
+    {
+      "name": "Bauleistungen Dennis Klug",
+      "logo": "/media/images (4).jpg"
+    },
+    {
+      "name": "Wetreu",
+      "url": "https://www.wetreu.de/"
     }
   ]
 }
-

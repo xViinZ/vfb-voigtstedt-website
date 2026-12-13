@@ -1,0 +1,21 @@
+
+media: media
+
+content:
+  - name: vereinsnews
+    label: Vereinsnews
+    type: file
+    path: news.json
+    format: json
+
+  - name: sponsoren
+    label: Sponsoren
+    type: file
+    path: sponsors.json
+    format: json
+
+  - name: vereinsinformationen
+    label: Vereinsinformationen
+    type: file
+    path: settings.json
+    format: json

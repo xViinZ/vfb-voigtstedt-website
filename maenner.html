@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-        content="Die Männermannschaft des VfB Blau-Weiß Voigtstedt – Kader, Trainer, Spielplan, Ergebnisse und Tabelle.">
+        content="Die Männermannschaft des VfB Blau-Weiß Voigtstedt – Kader, Spielplan, Ergebnisse und Tabelle.">
 
   <title>Männer | VfB Blau-Weiß Voigtstedt</title>
 
@@ -16,12 +16,8 @@
   <script src="https://www.fussball.de/widgets.js"></script>
 
   <style>
-    /* ==================================
-       MÄNNERMANNSCHAFT
-    ================================== */
-
     .team-hero {
-      background: linear-gradient(125deg,#08172e,#123b75);
+      background:linear-gradient(125deg,#08172e,#123b75);
       color:#fff;
       padding:85px 0 90px;
     }
@@ -52,6 +48,15 @@
       line-height:1.7;
     }
 
+    .team-back {
+      display:inline-block;
+      margin-bottom:30px;
+      color:#b9d7ff;
+      text-decoration:none;
+      font-size:13px;
+      font-weight:700;
+    }
+
     .team-section {
       padding:75px 0;
     }
@@ -68,85 +73,22 @@
       text-transform:uppercase;
     }
 
-    /* MANNSCHAFTSFOTO */
-
-    .team-photo {
-      min-height:300px;
-      background:linear-gradient(135deg,#102c55,#2265b1);
-      border-radius:8px;
-      display:flex;
-      flex-direction:column;
-      align-items:center;
-      justify-content:center;
-      padding:35px;
-      text-align:center;
-      color:#fff;
-      gap:20px;
-    }
-
-    .team-photo img {
-      width:110px;
-      height:140px;
-      object-fit:contain;
-    }
-
-    .team-photo p {
-      color:#d3e2f5;
-      margin:0;
-    }
-
-    /* FUPA-KADER */
-
-    .fupa-container {
+    .fupa-container,
+    .team-widget-container {
       background:#fff;
       border:1px solid #e4eaf3;
       border-radius:8px;
       padding:25px;
+      overflow:hidden;
+    }
+
+    .fupa-container {
       min-height:160px;
     }
 
     .fupa-content {
       width:100%;
       overflow-x:auto;
-    }
-
-    /* TRAINER */
-
-    .team-info-card {
-      background:#fff;
-      border:1px solid #e4eaf3;
-      border-radius:8px;
-      padding:30px;
-    }
-
-    .team-info-card h3 {
-      color:#08172e;
-      font-size:22px;
-      margin:0 0 15px;
-    }
-
-    .team-info-card p {
-      color:#5b6778;
-      line-height:1.7;
-    }
-
-    /* FUSSBALL.DE */
-
-    .team-widget-container {
-      background:#fff;
-      border:1px solid #e4eaf3;
-      border-radius:8px;
-      padding:20px;
-      overflow:hidden;
-    }
-
-    .team-back {
-      display:inline-block;
-      margin-bottom:30px;
-      color:#b9d7ff;
-      text-decoration:none;
-      font-size:13px;
-      font-weight:700;
     }
 
     @media(max-width:750px) {
@@ -158,17 +100,9 @@
         padding:50px 0;
       }
 
-      .team-photo {
-        min-height:250px;
-      }
-
-      .team-widget-container,
-      .fupa-container {
+      .fupa-container,
+      .team-widget-container {
         padding:12px;
-      }
-
-      .team-info-card {
-        padding:22px;
       }
     }
   </style>
@@ -183,8 +117,7 @@
       <img
         class="brand-logo"
         src="VfB_Voigtstedt_Wappen.png"
-        alt="Vereinswappen VfB Blau-Weiß Voigtstedt"
-      >
+        alt="Vereinswappen VfB Blau-Weiß Voigtstedt">
 
       <span>
         VfB BLAU-WEISS
@@ -248,38 +181,8 @@
       </div>
     </section>
 
-    <!-- MANNSCHAFTSFOTO -->
-    <section class="team-section">
-      <div class="wrap">
-
-        <span class="kicker">
-          DAS TEAM
-        </span>
-
-        <h2>
-          UNSERE MANNSCHAFT<span class="dot">.</span>
-        </h2>
-
-        <div class="team-photo">
-
-          <img
-            src="VfB_Voigtstedt_Wappen.png"
-            alt="Vereinswappen VfB Blau-Weiß Voigtstedt"
-          >
-
-          <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
-
-          <p>
-            Hier erscheint künftig unser Mannschaftsfoto.
-          </p>
-
-        </div>
-
-      </div>
-    </section>
-
     <!-- FUPA-KADER -->
-    <section class="team-section alt">
+    <section class="team-section">
       <div class="wrap">
 
         <span class="kicker">
@@ -293,7 +196,6 @@
         <div class="fupa-container">
           <div class="fupa-content">
 
-            <!-- OFFIZIELLES FUPA-WIDGET -->
             <div id="fp-widget_root-3NQJaG4sd51Wjnj2ZgPqgdhz4r6">
               <a
                 href="https://www.fupa.net/club/vfb-blau-weiss-voigtstedt"
@@ -309,34 +211,7 @@
       </div>
     </section>
 
-    <!-- TRAINER & BETREUER -->
-    <section class="team-section">
-      <div class="wrap">
-
-        <span class="kicker">
-          ANSPRECHPARTNER
-        </span>
-
-        <h2>
-          TRAINER & BETREUER<span class="dot">.</span>
-        </h2>
-
-        <div class="team-info-card">
-
-          <h3>UNSER TRAINERTEAM</h3>
-
-          <p>
-            Die Ansprechpartner unserer
-            Männermannschaft werden hier
-            in Kürze vorgestellt.
-          </p>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SPIELPLAN UND ERGEBNISSE -->
+    <!-- SPIELPLAN & ERGEBNISSE -->
     <section class="team-section alt">
       <div class="wrap">
 
@@ -350,7 +225,6 @@
 
         <div class="team-widget-container">
 
-          <!-- OFFIZIELLES SPIELPLAN-WIDGET -->
           <div
             class="fussballde_widget"
             data-id="f69d9144-d95b-4f6e-a7ae-4e6e818ba455"
@@ -377,7 +251,6 @@
 
         <div class="team-widget-container">
 
-          <!-- OFFIZIELLES TABELLEN-WIDGET -->
           <div
             class="fussballde_widget"
             data-id="3ff36dcd-b8ae-4e94-b189-1fbad88fa89b"
@@ -427,22 +300,14 @@
     <div class="wrap footer-inner">
 
       <div>
-        <strong>
-          VfB BLAU-WEISS VOIGTSTEDT
-        </strong>
-
-        <small>
-          Sport. Gemeinschaft. Heimat.
-        </small>
+        <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
+        <small>Sport. Gemeinschaft. Heimat.</small>
       </div>
 
       <div>
         <a href="impressum.html">Impressum</a>
         <a href="datenschutz.html">Datenschutz</a>
-
-        <span>
-          © <span id="year"></span> VfB Voigtstedt
-        </span>
+        <span>© <span id="year"></span> VfB Voigtstedt</span>
       </div>
 
     </div>
@@ -451,7 +316,7 @@
   <!-- WEBSITE-JAVASCRIPT -->
   <script src="script.js"></script>
 
-  <!-- FUPA-KADER AUTOMATISCH LADEN -->
+  <!-- FUPA AUTOMATISCH LADEN -->
   <script src="https://widget-api.fupa.net/vendor/widget.js?v1"></script>
 
 </body>

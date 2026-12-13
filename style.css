@@ -62,5 +62,68 @@ nav a.active {
 
   nav.open {
     display: flex;
+    
+/* Abteilungen auf der Startseite */
+
+.department-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.department-card {
+  background: var(--navy);
+  color: white;
+  padding: 38px 30px;
+  min-height: 310px;
+  display: flex;
+  flex-direction: column;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.department-card:nth-child(2) {
+  background: #123b77;
+}
+
+.department-card:nth-child(3) {
+  background: #1754a7;
+}
+
+.department-card:hover {
+  background: var(--blue);
+  transform: translateY(-4px);
+}
+
+.department-card span {
+  color: #a8c9ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.department-card h3 {
+  font-size: clamp(36px, 4vw, 52px);
+  margin: 35px 0 10px;
+}
+
+.department-card p {
+  color: #d3e1f3;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.department-card strong {
+  margin-top: auto;
+  padding-top: 20px;
+  font-size: 12px;
+  color: #a8c9ff;
+}
+
+@media (max-width: 800px) {
+  .department-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
   }
 }

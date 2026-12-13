@@ -1,1 +1,19 @@
 
+{
+  "intro": "Unsere Vereinsgeschichte von den Anfängen bis heute.",
+  "items": [
+    {
+      "year": "1929",
+      "title": "Die Anfänge unseres Vereins",
+      "description": "1929 wird auf FUSSBALL.DE als Gründungsjahr des VfB Blau-Weiß Voigtstedt geführt.",
+      "image": ""
+    },
+    {
+      "year": "Heute",
+      "title": "Gemeinsam in die Zukunft",
+      "description": "Mit Fußball, Kegeln und Freizeitsport gestalten wir das Vereinsleben und entwickeln unsere Sportanlage weiter.",
+      "image": ""
+    }
+  ]
+}
+

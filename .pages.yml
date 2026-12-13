@@ -161,3 +161,50 @@ content:
           - name: image
             label: Historisches Foto
             type: image
+
+  - name: fussballkontakte
+    label: Ansprechpartner Fußball
+    type: file
+    path: fussball-kontakte.json
+    fields:
+      - name: maenner
+        label: Männer
+        type: object
+        fields:
+          - name: name
+            label: Name
+            type: string
+          - name: telefon
+            label: Telefonnummer
+            type: string
+          - name: email
+            label: E-Mail
+            type: string
+
+      - name: d_jugend
+        label: D-Jugend
+        type: object
+        fields:
+          - name: name
+            label: Name
+            type: string
+          - name: telefon
+            label: Telefonnummer
+            type: string
+          - name: email
+            label: E-Mail
+            type: string
+
+      - name: e_jugend
+        label: E-Jugend
+        type: object
+        fields:
+          - name: name
+            label: Name
+            type: string
+          - name: telefon
+            label: Telefonnummer
+            type: string
+          - name: email
+            label: E-Mail
+            type: string

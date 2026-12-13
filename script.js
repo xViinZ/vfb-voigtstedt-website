@@ -19,10 +19,7 @@ const esc = s => String(s ?? '').replace(
 );
 
 
-/* Bildpfade aus Pages CMS prüfen
-   Unterstützt auch Leerzeichen und Umlaute.
-   Nur lokale Bilder aus media/uploads erlaubt.
-*/
+/* Bildpfade aus Pages CMS prüfen */
 
 const safeImg = s => {
 
@@ -123,13 +120,7 @@ async function load() {
                      class="news-image"
                      src="${esc(image)}"
                      alt="${esc(n.title || 'Vereinsnews')}"
-                     loading="lazy"
-                     style="
-                       width:100%;
-                       height:240px;
-                       object-fit:cover;
-                       display:block;
-                     ">`
+                     loading="lazy">`
                 : ''}
 
               <div class="news-content">
@@ -211,8 +202,6 @@ async function load() {
         /* Laufanimation starten */
 
         sponsorBox.classList.add('is-running');
-
-        /* Geschwindigkeit an Anzahl anpassen */
 
         sponsorBox.style.setProperty(
           '--scroll-duration',

@@ -1,19 +1,13 @@
-
 {
   "maenner": {
-    "name": "Name folgt",
-    "telefon": "",
-    "email": ""
+    "name": "Vincent Oberreich",
+    "telefon": "0176 70893127",
+    "email": "vincent.oberreich@hotmail.com"
   },
   "d_jugend": {
-    "name": "Name folgt",
-    "telefon": "",
-    "email": ""
+    "name": "Name folgt"
   },
   "e_jugend": {
-    "name": "Name folgt",
-    "telefon": "",
-    "email": ""
+    "name": "Name folgt"
   }
 }
-

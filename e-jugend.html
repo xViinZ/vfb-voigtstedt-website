@@ -6,17 +6,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-        content="Die E-Jugend des VfB Blau-Weiß Voigtstedt – Spielplan, Ergebnisse und Tabelle.">
+        content="Die E-Jugend des VfB Blau-Weiß Voigtstedt – Spielplan, Ergebnisse, Tabelle und Ansprechpartner.">
 
   <title>E-Jugend | VfB Blau-Weiß Voigtstedt</title>
 
   <link rel="stylesheet" href="style.css">
-
-  <!-- FUSSBALL.DE -->
   <script src="https://www.fussball.de/widgets.js"></script>
 
   <style>
-    /* KOPFBEREICH */
+    html {
+      scroll-behavior: smooth;
+    }
 
     .team-hero {
       background: linear-gradient(125deg,#08172e,#123b75);
@@ -39,11 +39,10 @@
     }
 
     .team-hero h1 {
-      font-size: clamp(48px,7vw,95px);
+      font-size: clamp(48px,8vw,95px);
       font-weight: 900;
       line-height: 1;
       margin: 22px 0;
-      overflow-wrap: anywhere;
     }
 
     .team-hero h1 em {
@@ -67,72 +66,42 @@
       font-weight: 700;
     }
 
-    .team-back:hover {
-      color: #fff;
-    }
-
-    /* ANSPRECHPARTNER */
-
     .hero-contact {
       background: #fff;
       color: #08172e;
-      border-radius: 12px;
-      padding: 30px;
-      box-shadow: 0 15px 40px rgba(0,0,0,.13);
-      overflow-wrap: anywhere;
+      padding: 28px;
+      border-radius: 9px;
+      box-shadow: 0 15px 40px rgba(0,0,0,.12);
+      scroll-margin-top: 110px;
     }
 
-    .hero-contact-label {
-      display: block;
-      color: #4776ad;
-      font-size: 11px;
+    .hero-contact .contact-label {
+      color: #1456a3;
+      font-size: 12px;
       font-weight: 900;
-      letter-spacing: 1.5px;
-      margin-bottom: 18px;
+      letter-spacing: 1px;
       text-transform: uppercase;
     }
 
-    .hero-contact-name {
+    .hero-contact h2 {
+      margin: 12px 0 18px;
       font-size: 25px;
       font-weight: 900;
       line-height: 1.2;
-      margin: 0 0 22px;
-      color: #08172e;
-    }
-
-    .hero-contact-detail {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      margin-top: 15px;
-      color: #526071;
-      font-size: 14px;
-      line-height: 1.5;
-    }
-
-    .hero-contact-detail svg {
-      width: 19px;
-      height: 19px;
-      flex-shrink: 0;
-      stroke: #2265b1;
-      fill: none;
-      stroke-width: 1.8;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .hero-contact-detail a {
-      color: #1456a3;
-      font-weight: 700;
-      text-decoration: none;
       overflow-wrap: anywhere;
     }
 
-    .hero-contact-detail a:hover {
-      text-decoration: underline;
+    .hero-contact a {
+      display: block;
+      color: #1456a3;
+      text-decoration: none;
+      margin-top: 12px;
+      overflow-wrap: anywhere;
     }
 
-    /* INHALT */
+    .hero-contact a:hover {
+      text-decoration: underline;
+    }
 
     .team-section {
       padding: 75px 0;
@@ -158,34 +127,16 @@
       overflow: hidden;
     }
 
-    /* TABLET */
-
-    @media(max-width:1000px) {
-      .team-hero-layout {
-        grid-template-columns: minmax(0,1fr) 290px;
-        gap: 30px;
-      }
-
-      .hero-contact {
-        padding: 24px;
-      }
-    }
-
-    /* SMARTPHONE */
-
-    @media(max-width:750px) {
-      .team-hero {
-        padding: 55px 0 65px;
-      }
-
+    @media (max-width: 900px) {
       .team-hero-layout {
         grid-template-columns: 1fr;
         gap: 30px;
       }
+    }
 
-      .hero-contact {
-        width: 100%;
-        max-width: 450px;
+    @media (max-width: 750px) {
+      .team-hero {
+        padding: 55px 0 65px;
       }
 
       .team-section {
@@ -196,6 +147,12 @@
         padding: 12px;
       }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
   </style>
 </head>
 
@@ -203,7 +160,6 @@
 
   <!-- NAVIGATION -->
   <header class="top">
-
     <a class="brand" href="index.html">
       <img
         class="brand-logo"
@@ -216,12 +172,9 @@
       </span>
     </a>
 
-    <button
-      class="menu"
-      aria-label="Menü öffnen"
-      aria-expanded="false">
-      ☰
-    </button>
+    <button class="menu"
+            aria-label="Menü öffnen"
+            aria-expanded="false">☰</button>
 
     <nav id="nav" aria-label="Hauptnavigation">
       <a href="index.html">Startseite</a>
@@ -230,73 +183,59 @@
       <a href="freizeitsport.html">Freizeitsport</a>
       <a href="verein.html">Verein</a>
       <a href="sponsoren.html">Sponsoren</a>
-
-      <a
-        href="https://fcroeder.de/vfb-blau-weiss-voigtstedt-teamshop"
-        target="_blank"
-        rel="noopener noreferrer">
-        Vereinsshop
-      </a>
-
+      <a href="https://fcroeder.de/vfb-blau-weiss-voigtstedt-teamshop"
+         target="_blank" rel="noopener noreferrer">Vereinsshop</a>
       <a href="kontakt.html">Kontakt</a>
     </nav>
-
   </header>
 
   <main>
 
-    <!-- TITELBEREICH -->
+    <!-- KOPFBEREICH -->
     <section class="team-hero">
-      <div class="wrap">
+      <div class="wrap team-hero-layout">
 
-        <div class="team-hero-layout">
+        <div>
+          <a class="team-back" href="fussball.html">
+            ← ZURÜCK ZU ALLEN MANNSCHAFTEN
+          </a>
 
-          <!-- LINKE SEITE -->
-          <div>
-
-            <a class="team-back" href="fussball.html">
-              ← ZURÜCK ZU ALLEN MANNSCHAFTEN
-            </a>
-
-            <div class="eyebrow">
-              VfB BLAU-WEISS VOIGTSTEDT / JUGENDBEREICH
-            </div>
-
-            <h1>
-              UNSERE<br>
-              <em>E-JUGEND.</em>
-            </h1>
-
-            <p>
-              Leidenschaft, Zusammenhalt und Freude
-              am Fußball von klein auf.
-              Hier findest du alles rund um unsere
-              E-Jugend.
-            </p>
-
+          <div class="eyebrow">
+            VfB BLAU-WEISS VOIGTSTEDT / NACHWUCHS
           </div>
 
-          <!-- RECHTE SEITE: ANSPRECHPARTNER -->
-          <aside class="hero-contact" aria-label="Ansprechpartner E-Jugend">
+          <h1>
+            UNSERE<br>
+            <em>E-JUGEND.</em>
+          </h1>
 
-            <span class="hero-contact-label">
-              DEIN ANSPRECHPARTNER
-            </span>
-
-            <h2 class="hero-contact-name" id="contact-name">
-              Name folgt
-            </h2>
-
-            <div id="contact-details"></div>
-
-          </aside>
-
+          <p>
+            Fußball entdecken, gemeinsam lernen
+            und als Team zusammenwachsen.
+            Bei unserer E-Jugend stehen Spaß,
+            Bewegung und Teamgeist im Mittelpunkt.
+          </p>
         </div>
+
+        <!-- ANSPRECHPARTNER -->
+        <aside class="hero-contact" id="ansprechpartner">
+
+          <span class="contact-label">
+            DEIN ANSPRECHPARTNER
+          </span>
+
+          <h2 id="contact-name">Wird ergänzt</h2>
+
+          <div id="contact-details">
+            Kontaktdaten folgen.
+          </div>
+
+        </aside>
 
       </div>
     </section>
 
-    <!-- SPIELPLAN & ERGEBNISSE -->
+    <!-- SPIELPLAN -->
     <section class="team-section alt">
       <div class="wrap">
 
@@ -309,14 +248,12 @@
         </h2>
 
         <div class="team-widget-container">
-
           <div
             class="fussballde_widget"
             data-id="205c73a3-12c7-4c7e-b989-dbde91c78e02"
             data-type="team-matches"
             style="width:100%">
           </div>
-
         </div>
 
       </div>
@@ -327,7 +264,7 @@
       <div class="wrap">
 
         <span class="kicker">
-          SAISON 2026/27
+          UNSERE LIGA
         </span>
 
         <h2>
@@ -335,14 +272,12 @@
         </h2>
 
         <div class="team-widget-container">
-
           <div
             class="fussballde_widget"
             data-id="0c444cda-36df-47fd-a517-c19d55a1da9e"
             data-type="table"
             style="width:100%">
           </div>
-
         </div>
 
       </div>
@@ -365,12 +300,13 @@
 
         <div>
           <p>
-            Du möchtest Teil unserer
-            E-Jugend werden?
-            Dann melde dich bei uns.
+            Du möchtest bei unserer E-Jugend
+            mitspielen oder hast Fragen zum
+            Training? Dann wende dich direkt
+            an unseren Ansprechpartner.
           </p>
 
-          <a class="btn primary" href="kontakt.html">
+          <a class="btn primary" href="#ansprechpartner">
             KONTAKT AUFNEHMEN ↗
           </a>
         </div>
@@ -383,7 +319,6 @@
   <!-- FOOTER -->
   <footer>
     <div class="wrap footer-inner">
-
       <div>
         <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
         <small>Sport. Gemeinschaft. Heimat.</small>
@@ -394,92 +329,61 @@
         <a href="datenschutz.html">Datenschutz</a>
         <span>© <span id="year"></span> VfB Voigtstedt</span>
       </div>
-
     </div>
   </footer>
 
-  <!-- WEBSITE-JAVASCRIPT -->
   <script src="script.js"></script>
 
   <!-- ANSPRECHPARTNER AUS PAGES CMS -->
   <script>
-    async function loadTeamContact() {
-      const nameElement = document.getElementById("contact-name");
-      const detailsElement = document.getElementById("contact-details");
-
-      const phoneIcon = `
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M22 16.9v3a2 2 0 0 1-2.2 2
-            19.8 19.8 0 0 1-8.6-3.1
-            19.5 19.5 0 0 1-6-6
-            19.8 19.8 0 0 1-3.1-8.7
-            A2 2 0 0 1 4.1 2h3
-            a2 2 0 0 1 2 1.7
-            c.1 1 .3 2 .7 2.9
-            a2 2 0 0 1-.5 2.1L8 10
-            a16 16 0 0 0 6 6l1.3-1.3
-            a2 2 0 0 1 2.1-.5
-            c.9.4 1.9.6 2.9.7
-            a2 2 0 0 1 1.7 2z"/>
-        </svg>`;
-
-      const mailIcon = `
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <rect x="2" y="4" width="20" height="16" rx="2"/>
-          <path d="m22 7-10 6L2 7"/>
-        </svg>`;
+    async function loadFootballContact() {
+      const nameElement = document.getElementById('contact-name');
+      const detailsElement = document.getElementById('contact-details');
 
       try {
-        const response = await fetch("fussball-kontakte.json", {
-          cache: "no-store"
+        const response = await fetch('fussball-kontakte.json', {
+          cache: 'no-store'
         });
 
         if (!response.ok) {
-          throw new Error("Kontaktdaten nicht gefunden");
+          throw new Error('Kontaktdaten nicht gefunden');
         }
 
         const data = await response.json();
+        const contact = data.e_jugend || {};
 
-        // E-JUGEND AUSWÄHLEN
-        const person = data.e_jugend || {};
+        nameElement.textContent =
+          contact.name || 'Wird ergänzt';
 
-        nameElement.textContent = person.name || "Name folgt";
         detailsElement.replaceChildren();
 
-        // TELEFON
-        if (person.telefon) {
-          const row = document.createElement("div");
-          row.className = "hero-contact-detail";
-          row.innerHTML = phoneIcon;
-
-          const link = document.createElement("a");
-          link.href = "tel:" + person.telefon.replace(/[^\d+]/g, "");
-          link.textContent = person.telefon;
-
-          row.appendChild(link);
-          detailsElement.appendChild(row);
+        if (contact.telefon) {
+          const phone = document.createElement('a');
+          phone.href = 'tel:' +
+            String(contact.telefon).replace(/[^\d+]/g, '');
+          phone.textContent = '☎ ' + contact.telefon;
+          detailsElement.appendChild(phone);
         }
 
-        // E-MAIL
-        if (person.email) {
-          const row = document.createElement("div");
-          row.className = "hero-contact-detail";
-          row.innerHTML = mailIcon;
+        if (contact.email) {
+          const email = document.createElement('a');
+          email.href = 'mailto:' + contact.email;
+          email.textContent = '✉ ' + contact.email;
+          detailsElement.appendChild(email);
+        }
 
-          const link = document.createElement("a");
-          link.href = "mailto:" + person.email;
-          link.textContent = person.email;
-
-          row.appendChild(link);
-          detailsElement.appendChild(row);
+        if (!contact.telefon && !contact.email) {
+          detailsElement.textContent = 'Kontaktdaten folgen.';
         }
 
       } catch (error) {
-        console.error("Ansprechpartner konnte nicht geladen werden:", error);
+        console.error('Fehler beim Laden der Kontaktdaten:', error);
+        nameElement.textContent = 'Wird ergänzt';
+        detailsElement.textContent = 'Kontaktdaten folgen.';
       }
     }
 
-    loadTeamContact();
+    loadFootballContact();
   </script>
 
 </body>

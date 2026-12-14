@@ -208,3 +208,89 @@ content:
           - name: email
             label: E-Mail
             type: string
+
+# SEKTION KEGELN
+      - name: kegeln
+        label: Sektion Kegeln
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: funktion
+            label: Funktion
+            type: string
+          - name: foto
+            label: Foto
+            type: image
+
+  - name: kegelspieler
+    label: Kegeln – Mannschaften & Spieler
+    type: file
+    path: kegeln-spieler.json
+    fields:
+      - name: mannschaft1
+        label: 1. Mannschaft
+        type: object
+        fields:
+          - name: ansprechpartner
+            label: Ansprechpartner
+            type: object
+            fields:
+              - name: name
+                label: Name
+                type: string
+              - name: telefon
+                label: Telefonnummer
+                type: string
+              - name: email
+                label: E-Mail
+                type: string
+          - name: spieler
+            label: Spieler
+            type: object
+            list: true
+            fields:
+              - name: name
+                label: Spielername
+                type: string
+              - name: funktion
+                label: Funktion (optional)
+                type: string
+              - name: foto
+                label: Spielerfoto
+                type: image
+
+      - name: mannschaft2
+        label: 2. Mannschaft
+        type: object
+        fields:
+          - name: ansprechpartner
+            label: Ansprechpartner
+            type: object
+            fields:
+              - name: name
+                label: Name
+                type: string
+              - name: telefon
+                label: Telefonnummer
+                type: string
+              - name: email
+                label: E-Mail
+                type: string
+          - name: spieler
+            label: Spieler
+            type: object
+            list: true
+            fields:
+              - name: name
+                label: Spielername
+                type: string
+              - name: funktion
+                label: Funktion (optional)
+                type: string
+              - name: foto
+                label: Spielerfoto
+                type: image

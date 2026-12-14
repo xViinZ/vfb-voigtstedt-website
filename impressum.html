@@ -1,1 +1,265 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Impressum – VfB Blau-Weiß Voigtstedt</title><link rel="stylesheet" href="style.css"></head><body><header class="top"><a class="brand" href="index.html">← VfB BLAU-WEISS VOIGTSTEDT</a></header><main class="legal"><h1>Impressum</h1><div class="notice"><strong>Vor Veröffentlichung ergänzen!</strong><p>Hier müssen die rechtlich erforderlichen Angaben des Vereins und die geprüften rechtlichen Texte ergänzt werden. Diese Platzhalterseite ist nicht für die öffentliche Freischaltung geeignet.</p></div></main></body></html>
+
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>Impressum – VfB Blau-Weiß Voigtstedt</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .impressum-block {
+      margin: 30px 0;
+    }
+
+    .impressum-block h2 {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .impressum-block p {
+      line-height: 1.8;
+      white-space: pre-line;
+      overflow-wrap: anywhere;
+    }
+
+    .impressum-block a {
+      color: var(--blue);
+      text-decoration: underline;
+    }
+
+    .impressum-block[hidden],
+    .notice[hidden] {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="top">
+    <a class="brand" href="index.html">
+      ← VfB BLAU-WEISS VOIGTSTEDT
+    </a>
+  </header>
+
+  <main class="legal">
+
+    <span class="kicker">RECHTLICHES</span>
+    <h1>Impressum<span class="dot">.</span></h1>
+
+    <div class="notice" id="impressum-hinweis">
+      <strong>Impressum noch nicht vollständig</strong>
+      <p>
+        Die erforderlichen Vereinsangaben müssen
+        zunächst über das Pages CMS eingetragen
+        und geprüft werden.
+      </p>
+    </div>
+
+    <div id="impressum-inhalt" hidden>
+
+      <section class="impressum-block">
+        <h2>Angaben gemäß § 5 DDG</h2>
+
+        <p>
+          <strong id="vereinsname"></strong>
+        </p>
+
+        <p id="anschrift"></p>
+      </section>
+
+      <section class="impressum-block">
+        <h2>Vertretungsberechtigter Vorstand</h2>
+        <p id="vorstand"></p>
+      </section>
+
+      <section class="impressum-block">
+        <h2>Kontakt</h2>
+
+        <p>
+          E-Mail:
+          <a id="email-link" href="#"></a>
+        </p>
+
+        <p id="telefon-zeile" hidden>
+          Telefon:
+          <a id="telefon-link" href="#"></a>
+        </p>
+      </section>
+
+      <section class="impressum-block"
+               id="register-block" hidden>
+        <h2>Vereinsregister</h2>
+
+        <p>
+          Registergericht:
+          <span id="registergericht"></span>
+        </p>
+
+        <p>
+          Registernummer:
+          <span id="registernummer"></span>
+        </p>
+      </section>
+
+      <section class="impressum-block"
+               id="steuer-block" hidden>
+        <h2>Steuerliche Angaben</h2>
+        <p id="steuer_id"></p>
+      </section>
+
+      <section class="impressum-block"
+               id="redaktion-block" hidden>
+        <h2>Verantwortlich für redaktionelle Inhalte</h2>
+        <p id="redaktion_verantwortlich"></p>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div>
+        <strong>VfB Blau-Weiß Voigtstedt</strong>
+        <small>Gemeinsam für unseren Verein.</small>
+      </div>
+
+      <div>
+        <a href="index.html">Startseite</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="impressum.html">Impressum</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    async function ladeImpressum() {
+      const hinweis = document.getElementById(
+        "impressum-hinweis"
+      );
+
+      const inhalt = document.getElementById(
+        "impressum-inhalt"
+      );
+
+      const text = value =>
+        typeof value === "string" ? value.trim() : "";
+
+      const setzen = (id, value) => {
+        document.getElementById(id).textContent = text(value);
+      };
+
+      try {
+        const response = await fetch(
+          "impressum-daten.json",
+          { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+          throw new Error("Datei nicht gefunden");
+        }
+
+        const daten = await response.json();
+
+        const pflichtfelder = [
+          "vereinsname",
+          "anschrift",
+          "vorstand",
+          "email"
+        ];
+
+        const grunddatenVorhanden = pflichtfelder.every(
+          feld => text(daten[feld]).length > 0
+        );
+
+        setzen("vereinsname", daten.vereinsname);
+        setzen("anschrift", daten.anschrift);
+        setzen("vorstand", daten.vorstand);
+
+        const email = text(daten.email);
+        const emailLink = document.getElementById(
+          "email-link"
+        );
+
+        if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          emailLink.textContent = email;
+          emailLink.href = "mailto:" + email;
+        } else {
+          emailLink.textContent = email;
+          emailLink.removeAttribute("href");
+        }
+
+        const telefon = text(daten.telefon);
+
+        if (telefon) {
+          const telefonLink = document.getElementById(
+            "telefon-link"
+          );
+
+          telefonLink.textContent = telefon;
+          telefonLink.href = "tel:" +
+            telefon.replace(/[^+\d]/g, "");
+
+          document.getElementById(
+            "telefon-zeile"
+          ).hidden = false;
+        }
+
+        const registergericht = text(
+          daten.registergericht
+        );
+
+        const registernummer = text(
+          daten.registernummer
+        );
+
+        if (registergericht || registernummer) {
+          setzen("registergericht", registergericht);
+          setzen("registernummer", registernummer);
+
+          document.getElementById(
+            "register-block"
+          ).hidden = false;
+        }
+
+        if (text(daten.steuer_id)) {
+          setzen("steuer_id", daten.steuer_id);
+
+          document.getElementById(
+            "steuer-block"
+          ).hidden = false;
+        }
+
+        if (text(daten.redaktion_verantwortlich)) {
+          setzen(
+            "redaktion_verantwortlich",
+            daten.redaktion_verantwortlich
+          );
+
+          document.getElementById(
+            "redaktion-block"
+          ).hidden = false;
+        }
+
+        if (grunddatenVorhanden) {
+          inhalt.hidden = false;
+          hinweis.hidden = true;
+        }
+
+      } catch (error) {
+        console.error(
+          "Impressum konnte nicht geladen werden:",
+          error
+        );
+      }
+    }
+
+    ladeImpressum();
+  </script>
+
+</body>
+</html>

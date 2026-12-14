@@ -73,6 +73,33 @@ content:
         label: Kontakt-E-Mail
         type: string
 
+  # ALLGEMEINER VEREINSKONTAKT
+  - name: vereinskontakt
+    label: Kontakt - Allgemeiner Vereinskontakt
+    type: file
+    path: kontakt-daten.json
+    format: json
+    fields:
+      - name: vereinsname
+        label: Vereinsname
+        type: string
+
+      - name: name
+        label: Name des Ansprechpartners
+        type: string
+
+      - name: beschreibung
+        label: Beschreibung
+        type: string
+
+      - name: email
+        label: E-Mail-Adresse
+        type: string
+
+      - name: telefon
+        label: Telefonnummer
+        type: string
+
   # VORSTAND
   - name: vorstand
     label: Vorstand
@@ -162,11 +189,13 @@ content:
             label: Historisches Foto
             type: image
 
+  # ANSPRECHPARTNER FUSSBALL
   - name: fussballkontakte
     label: Ansprechpartner Fußball
     type: file
     path: fussball-kontakte.json
     fields:
+
       - name: maenner
         label: Männer
         type: object
@@ -209,28 +238,13 @@ content:
             label: E-Mail
             type: string
 
-# SEKTION KEGELN
-      - name: kegeln
-        label: Sektion Kegeln
-        type: object
-        list: true
-        fields:
-          - name: name
-            label: Name
-            type: string
-            required: true
-          - name: funktion
-            label: Funktion
-            type: string
-          - name: foto
-            label: Foto
-            type: image
-
+  # KEGELN - MANNSCHAFTEN UND SPIELER
   - name: kegelspieler
     label: Kegeln – Mannschaften & Spieler
     type: file
     path: kegeln-spieler.json
     fields:
+
       - name: mannschaft1
         label: 1. Mannschaft
         type: object
@@ -248,6 +262,7 @@ content:
               - name: email
                 label: E-Mail
                 type: string
+
           - name: spieler
             label: Spieler
             type: object
@@ -280,6 +295,7 @@ content:
               - name: email
                 label: E-Mail
                 type: string
+
           - name: spieler
             label: Spieler
             type: object
@@ -295,36 +311,80 @@ content:
                 label: Spielerfoto
                 type: image
 
+  # FREIZEITSPORT
   - name: freizeitsport
     label: Freizeitsport
     type: file
     path: freizeitsport.json
     fields:
+
       - name: angebote
         label: Sportangebote
         type: object
         list: true
         fields:
-          - { name: id, label: Kennung (z.B. tischtennis), type: string, required: true }
-          - { name: name, label: Sportart, type: string, required: true }
-          - { name: untertitel, label: Untertitel, type: string }
-          - { name: beschreibung, label: Beschreibung, type: text }
-          - { name: bild, label: Titelbild, type: image }
+          - name: id
+            label: Kennung (z.B. tischtennis)
+            type: string
+            required: true
+
+          - name: name
+            label: Sportart
+            type: string
+            required: true
+
+          - name: untertitel
+            label: Untertitel
+            type: string
+
+          - name: beschreibung
+            label: Beschreibung
+            type: text
+
+          - name: bild
+            label: Titelbild
+            type: image
+
           - name: galerie
             label: Bildergalerie
             type: object
             list: true
             fields:
-              - { name: bild, label: Foto, type: image, required: true }
-              - { name: beschreibung, label: Bildbeschreibung, type: string }
-          - { name: trainingszeiten, label: Trainingszeiten, type: text }
-          - { name: trainingsort, label: Trainingsort, type: string }
-          - { name: zielgruppe, label: Zielgruppe, type: string }
+              - name: bild
+                label: Foto
+                type: image
+                required: true
+              - name: beschreibung
+                label: Bildbeschreibung
+                type: string
+
+          - name: trainingszeiten
+            label: Trainingszeiten
+            type: text
+
+          - name: trainingsort
+            label: Trainingsort
+            type: string
+
+          - name: zielgruppe
+            label: Zielgruppe
+            type: string
+
           - name: ansprechpartner
             label: Ansprechpartner
             type: object
             fields:
-              - { name: name, label: Name, type: string }
-              - { name: telefon, label: Telefon, type: string }
-              - { name: email, label: E-Mail, type: string }
-          - { name: aktiv, label: Auf Website anzeigen, type: boolean, default: true }
+              - name: name
+                label: Name
+                type: string
+              - name: telefon
+                label: Telefon
+                type: string
+              - name: email
+                label: E-Mail
+                type: string
+
+          - name: aktiv
+            label: Auf Website anzeigen
+            type: boolean
+            default: true

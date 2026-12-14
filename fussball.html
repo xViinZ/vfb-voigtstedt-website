@@ -6,22 +6,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-        content="Fußball beim VfB Blau-Weiß Voigtstedt – unsere Männer, D-Jugend und E-Jugend.">
+        content="Entdecke die Fußballmannschaften des VfB Blau-Weiß Voigtstedt und finde die passenden Ansprechpartner.">
 
   <title>Fußball | VfB Blau-Weiß Voigtstedt</title>
 
   <link rel="stylesheet" href="style.css">
 
   <style>
-    /* FUSSBALL-UNTERSEITE */
+    /* FUSSBALL-KOPFBEREICH */
     .football-hero {
       background: linear-gradient(125deg, #08172e, #123b75);
       color: #fff;
-      padding: 95px 0 90px;
+      padding: 90px 0;
     }
 
     .football-hero .eyebrow {
-      color: #8dbaff;
+      color: #86baff;
       font-size: 12px;
       font-weight: 800;
       letter-spacing: 2px;
@@ -29,7 +29,7 @@
     }
 
     .football-hero h1 {
-      font-size: clamp(42px, 7vw, 82px);
+      font-size: clamp(42px, 7vw, 75px);
       font-weight: 900;
       line-height: 1.05;
       margin: 18px 0;
@@ -50,116 +50,134 @@
 
     /* MANNSCHAFTEN */
     .football-teams {
-      padding: 75px 0 80px;
       background: #f5f7fb;
+      padding: 75px 0;
+      scroll-margin-top: 30px;
     }
 
-    .football-teams h2 {
+    .football-teams .section-title {
       color: #08172e;
       font-size: clamp(28px, 4vw, 43px);
       font-weight: 900;
       text-transform: uppercase;
-      margin: 12px 0 35px;
+      margin: 12px 0;
     }
 
     .football-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
+      gap: 24px;
+      margin-top: 35px;
     }
 
     .football-card {
-      display: flex;
-      flex-direction: column;
+      display: block;
       background: #fff;
       border: 1px solid #e4eaf3;
-      border-radius: 8px;
+      border-radius: 9px;
       overflow: hidden;
       text-decoration: none;
-      transition: transform .2s, box-shadow .2s;
+      transition: transform .2s ease, box-shadow .2s ease;
     }
 
     .football-card:hover {
       transform: translateY(-5px);
-      box-shadow: 0 15px 35px rgba(8,23,46,.12);
+      box-shadow: 0 15px 35px rgba(8, 23, 46, .12);
     }
 
     .football-card-top {
-      min-height: 190px;
+      min-height: 185px;
       padding: 25px;
-      background: linear-gradient(135deg, #102c55, #2265b1);
+      background: linear-gradient(125deg, #102c55, #2265b1);
       display: flex;
-      justify-content: space-between;
       align-items: flex-start;
+      justify-content: space-between;
+      gap: 15px;
     }
 
     .football-card-top span {
       color: #b9d7ff;
       font-size: 12px;
       font-weight: 800;
-      letter-spacing: 1px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
     }
 
     .football-card-top img {
-      width: 92px;
-      height: 110px;
+      width: 76px;
+      height: 76px;
       object-fit: contain;
+      flex-shrink: 0;
     }
 
     .football-card-content {
-      padding: 27px;
-      flex: 1;
+      padding: 28px;
     }
 
     .football-card-content h3 {
-      font-size: 28px;
-      font-weight: 900;
       color: #08172e;
-      margin: 0 0 10px;
+      font-size: 27px;
+      font-weight: 900;
+      margin: 0 0 15px;
       text-transform: uppercase;
     }
 
     .football-card-content p {
-      color: #5b6778;
-      line-height: 1.6;
+      color: #526071;
+      font-size: 15px;
+      line-height: 1.7;
       margin: 0 0 25px;
     }
 
     .football-card-link {
-      color: #1456a3;
+      color: #1761c9;
       font-size: 12px;
       font-weight: 900;
-      text-transform: uppercase;
       letter-spacing: .5px;
+      text-transform: uppercase;
     }
 
-    /* RESPONSIVE */
-    @media (max-width: 850px) {
-      .football-grid {
-        grid-template-columns: 1fr;
-      }
+    /* ANSPRECHPARTNER-HINWEIS */
+    .contact .split p {
+      line-height: 1.8;
+    }
 
+    @media (max-width: 900px) {
+      .football-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 650px) {
       .football-hero {
         padding: 65px 0;
       }
 
-      .football-teams {
-        padding: 55px 0;
+      .football-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .football-card-top {
+        min-height: 155px;
+      }
+
+      .football-card-content {
+        padding: 24px;
       }
     }
   </style>
 </head>
 
 <body>
+
   <!-- NAVIGATION -->
   <header class="top">
-
     <a class="brand" href="index.html">
       <img
         class="brand-logo"
         src="VfB_Voigtstedt_Wappen.png"
-        alt="Vereinswappen VfB Blau-Weiß Voigtstedt">
-
+        alt="Vereinswappen VfB Blau-Weiß Voigtstedt"
+      >
       <span>
         VfB BLAU-WEISS
         <small>VOIGTSTEDT</small>
@@ -169,39 +187,34 @@
     <button
       class="menu"
       aria-label="Menü öffnen"
-      aria-expanded="false">
-      ☰
-    </button>
+      aria-expanded="false"
+    >☰</button>
 
     <nav id="nav" aria-label="Hauptnavigation">
       <a href="index.html">Startseite</a>
-      <a class="active" aria-current="page" href="fussball.html">Fußball</a>
+      <a class="active" href="fussball.html">Fußball</a>
       <a href="kegeln.html">Kegeln</a>
       <a href="freizeitsport.html">Freizeitsport</a>
       <a href="verein.html">Verein</a>
       <a href="sponsoren.html">Sponsoren</a>
-
       <a
         href="https://fcroeder.de/vfb-blau-weiss-voigtstedt-teamshop"
         target="_blank"
-        rel="noopener noreferrer">
-        Vereinsshop
-      </a>
-
+        rel="noopener noreferrer"
+      >Vereinsshop</a>
       <a href="kontakt.html">Kontakt</a>
     </nav>
-
   </header>
 
   <main>
 
-    <!-- HERO -->
+    <!-- KOPFBEREICH -->
     <section class="football-hero">
       <div class="wrap">
 
-        <div class="eyebrow">
+        <span class="eyebrow">
           VfB BLAU-WEISS VOIGTSTEDT / FUSSBALL
-        </div>
+        </span>
 
         <h1>
           UNSERE<br>
@@ -209,139 +222,172 @@
         </h1>
 
         <p>
-          Ob Männerfußball oder Nachwuchsarbeit:
-          Gemeinsam stehen wir für Leidenschaft,
-          Teamgeist und Fußball in Voigtstedt.
+          Ob Männerfußball oder Nachwuchs:
+          Bei uns stehen Teamgeist, Leidenschaft
+          und die Freude am Fußball im Mittelpunkt.
+          Entdecke unsere Mannschaften und
+          erfahre mehr über den Spielbetrieb.
         </p>
 
       </div>
     </section>
 
     <!-- MANNSCHAFTEN -->
-    <section class="football-teams">
+    <section
+      class="football-teams"
+      id="mannschaften"
+    >
       <div class="wrap">
 
         <span class="kicker">
-          AUF DEM PLATZ ZU HAUSE
+          UNSERE FUSSBALLTEAMS
         </span>
 
-        <h2>
+        <h2 class="section-title">
           ENTDECKE UNSERE TEAMS<span class="dot">.</span>
         </h2>
 
         <div class="football-grid">
 
           <!-- MÄNNER -->
-          <a class="football-card" href="maenner.html">
-
+          <a
+            class="football-card"
+            href="maenner.html"
+          >
             <div class="football-card-top">
-              <span>HERRENBEREICH</span>
+              <span>
+                FUSSBALL / MÄNNER
+              </span>
 
               <img
                 src="VfB_Voigtstedt_Wappen.png"
-                alt="VfB Voigtstedt">
+                alt="Vereinswappen"
+                loading="lazy"
+              >
             </div>
 
             <div class="football-card-content">
               <h3>MÄNNER</h3>
 
               <p>
-                Unsere Herrenmannschaft.
-                Alle Informationen zu Spielen,
-                Ergebnissen und dem Team.
+                Unsere Männermannschaft steht
+                für Zusammenhalt, Einsatz und
+                Leidenschaft auf dem Fußballplatz.
+                Entdecke das Team, aktuelle Spiele
+                und Ergebnisse.
               </p>
 
               <span class="football-card-link">
                 MANNSCHAFT ENTDECKEN ↗
               </span>
             </div>
-
           </a>
 
           <!-- D-JUGEND -->
-          <a class="football-card" href="d-jugend.html">
-
+          <a
+            class="football-card"
+            href="d-jugend.html"
+          >
             <div class="football-card-top">
-              <span>NACHWUCHS D-JUGEND</span>
+              <span>
+                FUSSBALL / NACHWUCHS
+              </span>
 
               <img
                 src="VfB_Voigtstedt_Wappen.png"
-                alt="VfB Voigtstedt">
+                alt="Vereinswappen"
+                loading="lazy"
+              >
             </div>
 
             <div class="football-card-content">
               <h3>D-JUGEND</h3>
 
               <p>
-                Unsere D-Junioren.
-                Alles über Mannschaft,
-                Trainer und Spielbetrieb.
+                In unserer D-Jugend entwickeln
+                junge Fußballer ihre Fähigkeiten,
+                sammeln Spielerfahrung und
+                wachsen als Mannschaft zusammen.
               </p>
 
               <span class="football-card-link">
                 MANNSCHAFT ENTDECKEN ↗
               </span>
             </div>
-
           </a>
 
           <!-- E-JUGEND -->
-          <a class="football-card" href="e-jugend.html">
-
+          <a
+            class="football-card"
+            href="e-jugend.html"
+          >
             <div class="football-card-top">
-              <span>NACHWUCHS E-JUGEND</span>
+              <span>
+                FUSSBALL / NACHWUCHS
+              </span>
 
               <img
                 src="VfB_Voigtstedt_Wappen.png"
-                alt="VfB Voigtstedt">
+                alt="Vereinswappen"
+                loading="lazy"
+              >
             </div>
 
             <div class="football-card-content">
               <h3>E-JUGEND</h3>
 
               <p>
-                Unsere E-Junioren.
-                Hier findest du künftig
-                Neuigkeiten und Mannschaftsinformationen.
+                Spaß am Fußball, Bewegung
+                und gemeinsames Lernen stehen
+                bei unserer E-Jugend im Vordergrund.
+                Hier beginnt die Begeisterung
+                für unseren Verein.
               </p>
 
               <span class="football-card-link">
                 MANNSCHAFT ENTDECKEN ↗
               </span>
             </div>
-
           </a>
 
         </div>
+
       </div>
     </section>
 
-    <!-- MITMACHEN -->
+    <!-- HINWEIS AUF ANSPRECHPARTNER -->
     <section class="section contact">
-
       <div class="wrap split">
+
         <div>
           <span class="kicker">
-            WERDE TEIL UNSERES TEAMS
+            DEIN DIREKTER KONTAKT
           </span>
 
           <h2>
-            GEMEINSAM<br>
-            AUF DEM PLATZ.
+            DEINE<br>
+            ANSPRECHPARTNER.
           </h2>
         </div>
 
         <div>
           <p>
-            Du interessierst dich für Fußball
-            beim VfB Blau-Weiß Voigtstedt?
+            Du hast Fragen zu einer unserer
+            Fußballmannschaften oder möchtest
+            selbst mitspielen?
 
-            Wir freuen uns über neue Spieler
-            und Nachwuchskicker.
+            Wähle oben einfach die gewünschte
+            Mannschaft aus. Auf der jeweiligen
+            Mannschaftsseite findest du den
+            zuständigen Ansprechpartner und
+            seine Kontaktdaten.
           </p>
 
-          <a class="btn primary" href="kontakt.html">
-            KONTAKT AUFNEHMEN ↗
+          <a
+            class="btn primary"
+            href="#mannschaften"
+          >
+            MANNSCHAFT AUSWÄHLEN ↗
           </a>
         </div>
 
@@ -355,14 +401,22 @@
     <div class="wrap footer-inner">
 
       <div>
-        <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
-        <small>Sport. Gemeinschaft. Heimat.</small>
+        <strong>
+          VfB BLAU-WEISS VOIGTSTEDT
+        </strong>
+
+        <small>
+          Sport. Gemeinschaft. Heimat.
+        </small>
       </div>
 
       <div>
         <a href="impressum.html">Impressum</a>
         <a href="datenschutz.html">Datenschutz</a>
-        <span>© <span id="year"></span> VfB Voigtstedt</span>
+
+        <span>
+          © <span id="year"></span> VfB Voigtstedt
+        </span>
       </div>
 
     </div>

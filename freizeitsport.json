@@ -1,1 +1,91 @@
 
+{
+  "angebote": [
+    {
+      "id": "tischtennis",
+      "name": "Tischtennis",
+      "untertitel": "Gemeinsam an der Platte",
+      "beschreibung": "Tischtennis verbindet Bewegung, Geschicklichkeit und Freude am gemeinsamen Spiel.",
+      "bild": "",
+      "galerie": [],
+      "trainingszeiten": "",
+      "trainingsort": "",
+      "zielgruppe": "",
+      "ansprechpartner": {
+        "name": "",
+        "telefon": "",
+        "email": ""
+      },
+      "aktiv": true
+    },
+    {
+      "id": "kindersport",
+      "name": "Kindersport",
+      "untertitel": "Spielerisch in Bewegung",
+      "beschreibung": "Beim Kindersport stehen Bewegung, Spiele und gemeinsame Erlebnisse im Mittelpunkt.",
+      "bild": "",
+      "galerie": [],
+      "trainingszeiten": "",
+      "trainingsort": "",
+      "zielgruppe": "",
+      "ansprechpartner": {
+        "name": "",
+        "telefon": "",
+        "email": ""
+      },
+      "aktiv": true
+    },
+    {
+      "id": "kindertanzen",
+      "name": "Kindertanzen",
+      "untertitel": "Spaß an Musik und Bewegung",
+      "beschreibung": "Beim Kindertanzen entdecken Kinder die Freude an Musik, Rhythmus und Bewegung.",
+      "bild": "",
+      "galerie": [],
+      "trainingszeiten": "",
+      "trainingsort": "",
+      "zielgruppe": "",
+      "ansprechpartner": {
+        "name": "",
+        "telefon": "",
+        "email": ""
+      },
+      "aktiv": true
+    },
+    {
+      "id": "aerobic",
+      "name": "Aerobic",
+      "untertitel": "Aktiv im Rhythmus",
+      "beschreibung": "Aerobic verbindet Bewegung und Rhythmus in der Gruppe.",
+      "bild": "",
+      "galerie": [],
+      "trainingszeiten": "",
+      "trainingsort": "",
+      "zielgruppe": "",
+      "ansprechpartner": {
+        "name": "",
+        "telefon": "",
+        "email": ""
+      },
+      "aktiv": true
+    },
+    {
+      "id": "gymnastik",
+      "name": "Gymnastik",
+      "untertitel": "Beweglich und gemeinsam aktiv",
+      "beschreibung": "Bei der Gymnastik stehen abwechslungsreiche Bewegung und gemeinsames Training im Mittelpunkt.",
+      "bild": "",
+      "galerie": [],
+      "trainingszeiten": "",
+      "trainingsort": "",
+      "zielgruppe": "",
+      "ansprechpartner": {
+        "name": "",
+        "telefon": "",
+        "email": ""
+      },
+      "aktiv": true
+    }
+  ]
+}
+

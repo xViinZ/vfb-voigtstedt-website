@@ -83,22 +83,65 @@ content:
       - name: vereinsname
         label: Vereinsname
         type: string
-
       - name: name
         label: Name des Ansprechpartners
         type: string
-
       - name: beschreibung
         label: Beschreibung
         type: string
+      - name: email
+        label: E-Mail-Adresse
+        type: string
+      - name: telefon
+        label: Telefonnummer
+        type: string
+
+  # IMPRESSUM
+  - name: impressum
+    label: Impressum
+    type: file
+    path: impressum-daten.json
+    format: json
+    fields:
+      - name: vereinsname
+        label: Vollständiger Vereinsname
+        type: string
+        required: true
+
+      - name: anschrift
+        label: Vereinsanschrift
+        type: text
+        required: true
+
+      - name: vorstand
+        label: Vertretungsberechtigter Vorstand
+        type: text
+        required: true
 
       - name: email
         label: E-Mail-Adresse
         type: string
+        required: true
 
       - name: telefon
         label: Telefonnummer
         type: string
+
+      - name: registergericht
+        label: Registergericht
+        type: string
+
+      - name: registernummer
+        label: Vereinsregisternummer
+        type: string
+
+      - name: steuer_id
+        label: USt-ID oder Wirtschafts-ID
+        type: string
+
+      - name: redaktion_verantwortlich
+        label: Verantwortlich für redaktionelle Inhalte
+        type: text
 
   # VORSTAND
   - name: vorstand

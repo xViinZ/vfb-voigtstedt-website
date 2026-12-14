@@ -229,3 +229,472 @@ nav a.active {
     overflow-x: auto;
   }
 }
+
+/* =========================================
+   VfB BLAU-WEISS VOIGTSTEDT
+   MOBILE OPTIMIERUNG 2026
+   ========================================= */
+
+/* ALLGEMEINE GRUNDLAGEN */
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+iframe {
+  max-width: 100%;
+}
+
+main,
+section,
+.wrap {
+  min-width: 0;
+}
+
+.wrap {
+  width: 100%;
+}
+
+/* TASTATURBEDIENUNG */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #1763d4;
+  outline-offset: 3px;
+}
+
+/* NAVIGATION */
+
+.top {
+  width: 100%;
+}
+
+.brand {
+  min-width: 0;
+}
+
+.brand-logo {
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.menu {
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+@media (max-width: 1050px) {
+
+  .top {
+    height: 75px;
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .menu {
+    display: block;
+    font-size: 29px;
+    padding: 8px 10px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .top nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-height: calc(100dvh - 75px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: #fff;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 22px 22px;
+    box-shadow: 0 15px 25px rgba(0,0,0,.12);
+    z-index: 20;
+  }
+
+  .top nav.open {
+    display: flex;
+  }
+
+  .top nav a {
+    display: flex;
+    align-items: center;
+    min-height: 46px;
+    padding: 12px 4px;
+    font-size: 13px;
+    border-bottom: 1px solid #edf1f6;
+    white-space: normal;
+  }
+
+  .top nav a:last-child {
+    border-bottom: 0;
+  }
+
+  .top nav a.active {
+    color: var(--blue);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 800px) {
+
+  .wrap {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .section-head {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .section h2 {
+    font-size: clamp(38px, 7vw, 58px);
+    line-height: 1;
+  }
+
+  .hero-inner {
+    padding-top: 85px;
+    padding-bottom: 110px;
+  }
+
+  .hero h1 {
+    font-size: clamp(54px, 9vw, 85px);
+    overflow-wrap: normal;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .team-card {
+    padding: 30px;
+    min-height: 260px;
+  }
+
+  .team-card h3 {
+    font-size: 43px;
+  }
+
+  .department-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .department-card {
+    min-height: 240px;
+    padding: 30px;
+  }
+
+  .department-card h3 {
+    margin-top: 25px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  footer .footer-inner > div:last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 22px;
+  }
+}
+
+/* SMARTPHONES */
+
+@media (max-width: 520px) {
+
+  .wrap {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .top {
+    height: 68px;
+    padding-left: 15px;
+    padding-right: 15px;
+    gap: 10px;
+  }
+
+  .brand {
+    gap: 8px;
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+
+  .brand small {
+    font-size: 9px;
+    letter-spacing: .16em;
+  }
+
+  .brand-logo {
+    width: 45px;
+    height: 52px;
+  }
+
+  .top nav {
+    max-height: calc(100dvh - 68px);
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .hero {
+    min-height: 530px;
+  }
+
+  .hero-inner {
+    padding-top: 75px;
+    padding-bottom: 100px;
+  }
+
+  .hero h1 {
+    font-size: clamp(44px, 12vw, 60px);
+    line-height: .96;
+    margin: 22px 0;
+  }
+
+  .hero p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .hero:after {
+    right: -300px;
+    opacity: .2;
+  }
+
+  .hero-foot {
+    padding-left: 18px;
+    padding-right: 18px;
+    font-size: 9px;
+  }
+
+  .section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .section h2 {
+    font-size: clamp(36px, 10vw, 48px);
+  }
+
+  .section-head {
+    margin-bottom: 25px;
+  }
+
+  .eyebrow,
+  .kicker {
+    font-size: 10px;
+    letter-spacing: .12em;
+  }
+
+  .actions {
+    gap: 10px;
+  }
+
+  .btn {
+    padding: 15px 18px;
+    font-size: 11px;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .news-grid,
+  .team-grid,
+  .sponsor-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .news-card {
+    min-height: auto;
+  }
+
+  .news-content {
+    padding: 20px;
+  }
+
+  .news-content h3 {
+    font-size: 26px;
+  }
+
+  .team-card {
+    min-height: 235px;
+    padding: 26px;
+  }
+
+  .team-card h3 {
+    font-size: 42px;
+    margin-top: 28px;
+  }
+
+  .department-card {
+    min-height: 225px;
+    padding: 26px;
+  }
+
+  .department-card h3 {
+    font-size: 42px;
+  }
+
+  .split {
+    gap: 22px;
+  }
+
+  .lead {
+    font-size: 19px !important;
+  }
+
+  .project-art {
+    min-height: 260px;
+    padding: 25px;
+  }
+
+  .project-art strong {
+    font-size: 43px;
+  }
+
+  .project-art span {
+    font-size: 60px;
+  }
+
+  .sponsor-section {
+    padding-top: 24px;
+    padding-bottom: 26px;
+  }
+
+  .sponsor-heading {
+    gap: 10px;
+  }
+
+  .sponsor-track .sponsor {
+    width: 150px;
+    height: 85px;
+    min-height: 85px;
+    flex-basis: 150px;
+  }
+
+  footer {
+    padding: 30px 0;
+  }
+
+  footer .footer-inner > div:last-child {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+  }
+
+  .legal {
+    margin-top: 45px;
+    margin-bottom: 45px;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .legal h1 {
+    font-size: 43px;
+  }
+}
+
+/* SEHR KLEINE SMARTPHONES */
+
+@media (max-width: 360px) {
+
+  .brand {
+    font-size: 11px;
+  }
+
+  .brand-logo {
+    width: 40px;
+    height: 47px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .team-card h3,
+  .department-card h3 {
+    font-size: 37px;
+  }
+}
+
+/* BREITE TABELLEN UND EINBETTUNGEN */
+
+.table-responsive,
+.embed-responsive,
+.iframe-wrapper,
+.table-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-responsive iframe,
+.embed-responsive iframe,
+.iframe-wrapper iframe,
+.table-wrapper iframe {
+  display: block;
+}
+
+/* ANIMATIONEN REDUZIEREN */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .sponsor-track.is-running {
+    animation: none;
+  }
+
+  .team-card,
+  .department-card,
+  .news-card {
+    transition: none;
+  }
+}

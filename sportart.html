@@ -1,1 +1,92 @@
 
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Informationen zu den Freizeitsportangeboten des VfB Blau-Weiß Voigtstedt.">
+  <title>Sportangebot | VfB Blau-Weiß Voigtstedt</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    html{scroll-behavior:smooth}
+    .detail-hero{background:linear-gradient(125deg,#08172e,#123b75);color:#fff;padding:90px 0}
+    .detail-layout{display:grid;grid-template-columns:minmax(0,1fr)330px;gap:65px;align-items:center}
+    .detail-back{display:inline-block;margin-bottom:30px;color:#b9d7ff;text-decoration:none;font-size:13px;font-weight:700}
+    .detail-hero .eyebrow{color:#86baff;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    .detail-hero h1{font-size:clamp(42px,7vw,75px);font-weight:900;line-height:1.05;margin:18px 0;text-transform:uppercase;overflow-wrap:anywhere}
+    .detail-hero p{max-width:600px;color:#d3e2f5;font-size:17px;line-height:1.7}
+    .hero-contact{background:#fff;color:#08172e;padding:28px;border-radius:9px;box-shadow:0 15px 40px rgba(0,0,0,.12);scroll-margin-top:110px}
+    .hero-contact .contact-label{color:#1456a3;font-size:12px;font-weight:900;letter-spacing:1px;text-transform:uppercase}
+    .hero-contact h2{margin:12px 0 18px;font-size:25px;font-weight:900;overflow-wrap:anywhere}
+    .hero-contact a{display:block;color:#1456a3;text-decoration:none;margin-top:12px;overflow-wrap:anywhere}
+    .detail-info{padding:75px 0;background:#f5f7fb}
+    .detail-title{color:#08172e;font-size:clamp(28px,4vw,43px);font-weight:900;text-transform:uppercase;margin:12px 0}
+    .detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+    .info-card{background:#fff;border:1px solid #e4eaf3;border-radius:9px;padding:26px}
+    .info-card h3{color:#1456a3;font-size:12px;letter-spacing:1px;text-transform:uppercase;margin:0 0 12px}
+    .info-card p{color:#08172e;font-size:18px;font-weight:700;line-height:1.5;margin:0;white-space:pre-line;overflow-wrap:anywhere}
+    .detail-description{padding:75px 0;background:#fff}
+    .detail-description p{max-width:850px;color:#526071;font-size:16px;line-height:1.8;white-space:pre-line}
+    .detail-photo{display:block;width:100%;max-height:520px;object-fit:contain;margin-top:30px;border-radius:9px;background:#f5f7fb}
+    .gallery-section{padding:75px 0;background:#f5f7fb}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
+    .gallery-item{margin:0;background:white;border-radius:9px;overflow:hidden;border:1px solid #e4eaf3}
+    .gallery-item img{display:block;width:100%;height:230px;object-fit:cover}
+    .gallery-item figcaption{padding:12px 16px;color:#526071;font-size:13px}
+    @media(max-width:900px){.detail-layout{grid-template-columns:1fr;gap:30px}.detail-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:520px){.detail-hero{padding:65px 0}.detail-info,.detail-description,.gallery-section{padding:55px 0}.gallery-grid{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img class="brand-logo" src="VfB_Voigtstedt_Wappen.png" alt="Vereinswappen VfB Blau-Weiß Voigtstedt"><span>VfB BLAU-WEISS<small>VOIGTSTEDT</small></span></a>
+    <button class="menu" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="Hauptnavigation"><a href="index.html">Startseite</a><a href="fussball.html">Fußball</a><a href="kegeln.html">Kegeln</a><a class="active" href="freizeitsport.html">Freizeitsport</a><a href="verein.html">Verein</a><a href="sponsoren.html">Sponsoren</a><a href="https://fcroeder.de/vfb-blau-weiss-voigtstedt-teamshop" target="_blank" rel="noopener noreferrer">Vereinsshop</a><a href="kontakt.html">Kontakt</a></nav>
+  </header>
+  <main>
+    <section class="detail-hero"><div class="wrap detail-layout">
+      <div><a class="detail-back" href="freizeitsport.html">← ZURÜCK ZU ALLEN ANGEBOTEN</a><div class="eyebrow">VfB BLAU-WEISS VOIGTSTEDT / FREIZEITSPORT</div><h1 id="sport-name">SPORTANGEBOT.</h1><p id="sport-subtitle">Informationen werden geladen …</p></div>
+      <aside class="hero-contact" id="ansprechpartner"><span class="contact-label">DEIN ANSPRECHPARTNER</span><h2 id="contact-name">Wird ergänzt</h2><div id="contact-details">Kontaktdaten folgen.</div></aside>
+    </div></section>
+    <section class="detail-info"><div class="wrap"><span class="kicker">AUF EINEN BLICK</span><h2 class="detail-title">ALLE INFOS<span class="dot">.</span></h2><div class="detail-grid">
+      <article class="info-card"><h3>TRAININGSZEITEN</h3><p id="sport-times">Wird ergänzt</p></article>
+      <article class="info-card"><h3>TRAININGSORT</h3><p id="sport-place">Wird ergänzt</p></article>
+      <article class="info-card"><h3>FÜR WEN?</h3><p id="sport-audience">Wird ergänzt</p></article>
+    </div></div></section>
+    <section class="detail-description"><div class="wrap"><span class="kicker">UNSER ANGEBOT</span><h2 class="detail-title">MACH MIT<span class="dot">.</span></h2><p id="sport-description">Weitere Informationen folgen.</p><div id="sport-image-container"></div></div></section>
+    <section class="gallery-section" id="bildergalerie" hidden><div class="wrap"><span class="kicker">EINBLICKE IN UNSER ANGEBOT</span><h2 class="detail-title">BILDERGALERIE<span class="dot">.</span></h2><div class="gallery-grid" id="gallery-grid"></div></div></section>
+    <section class="section contact"><div class="wrap split"><div><span class="kicker">WERDE TEIL UNSERES VEREINS</span><h2>SEI<br>DABEI.</h2></div><div><p>Du hast Interesse an diesem Angebot oder möchtest mehr erfahren? Melde dich direkt bei unserem Ansprechpartner.</p><a class="btn primary" href="#ansprechpartner">KONTAKT AUFNEHMEN ↗</a></div></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><div><strong>VfB BLAU-WEISS VOIGTSTEDT</strong><small>Sport. Gemeinschaft. Heimat.</small></div><div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><span>© <span id="year"></span> VfB Voigtstedt</span></div></div></footer>
+  <script src="script.js"></script>
+  <script>
+    function validPhoto(value){const s=String(value||'').trim();return /^\/?(?:media|uploads)\/[\p{L}\p{N} _./()-]+\.(?:png|jpe?g|webp|gif)$/iu.test(s)&&!s.includes('..')?'/'+s.replace(/^\//,''):''}
+    async function loadSport(){const id=new URLSearchParams(location.search).get('id');const description=document.getElementById('sport-description');try{
+      if(!id||!(/^[a-z0-9]+(?:-[a-z0-9]+)*$/).test(id))throw Error('Ungültige Sportart');
+      const r=await fetch('freizeitsport.json',{cache:'no-store'});if(!r.ok)throw Error('Datei fehlt');const data=await r.json();const item=(Array.isArray(data.angebote)?data.angebote:[]).find(x=>x&&x.id===id&&x.aktiv===true);if(!item)throw Error('Sportart nicht gefunden');
+      document.title=(item.name||'Sportangebot')+' | VfB Blau-Weiß Voigtstedt';document.getElementById('sport-name').textContent=(item.name||'Sportangebot').toUpperCase()+'.';document.getElementById('sport-subtitle').textContent=item.untertitel||'Gemeinsam aktiv beim VfB Blau-Weiß Voigtstedt.';
+      document.getElementById('sport-times').textContent=item.trainingszeiten||'Wird ergänzt';document.getElementById('sport-place').textContent=item.trainingsort||'Wird ergänzt';document.getElementById('sport-audience').textContent=item.zielgruppe||'Wird ergänzt';description.textContent=item.beschreibung||'Weitere Informationen folgen.';
+      const photo=validPhoto(item.bild);if(photo){const img=document.createElement('img');img.className='detail-photo';img.src=photo;img.alt='Bild zum Angebot '+(item.name||'');img.loading='lazy';document.getElementById('sport-image-container').append(img)}
+      const gallery=Array.isArray(item.galerie)?item.galerie:[];
+      const galleryBox=document.getElementById('gallery-grid');
+      for(const entry of gallery){
+        const photo=validPhoto(entry&&entry.bild);
+        if(!photo)continue;
+        const figure=document.createElement('figure');figure.className='gallery-item';
+        const img=document.createElement('img');img.src=photo;img.loading='lazy';img.alt=(entry.beschreibung||'Foto aus dem Sportangebot '+(item.name||''));
+        figure.append(img);
+        if(entry.beschreibung){const caption=document.createElement('figcaption');caption.textContent=entry.beschreibung;figure.append(caption)}
+        galleryBox.append(figure);
+      }
+      if(galleryBox.children.length)document.getElementById('bildergalerie').hidden=false;
+      const contact=item.ansprechpartner||{};document.getElementById('contact-name').textContent=contact.name||'Wird ergänzt';const details=document.getElementById('contact-details');details.replaceChildren();
+      if(contact.telefon){const tel=String(contact.telefon);const a=document.createElement('a');a.href='tel:'+tel.replace(/[^\d+]/g,'');a.textContent='☎ '+tel;details.append(a)}
+      if(contact.email){const a=document.createElement('a');a.href='mailto:'+String(contact.email);a.textContent='✉ '+String(contact.email);details.append(a)}
+      if(!contact.telefon&&!contact.email)details.textContent='Kontaktdaten folgen.';
+    }catch(e){console.error(e);document.getElementById('sport-name').textContent='NICHT GEFUNDEN.';document.getElementById('sport-subtitle').textContent='Dieses Sportangebot ist derzeit nicht verfügbar.';description.textContent='Bitte wähle ein Angebot auf der Freizeitsport-Übersicht.'}}
+    loadSport();
+  </script>
+</body>
+</html>
+

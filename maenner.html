@@ -11,6 +11,7 @@
   <title>Männer | VfB Blau-Weiß Voigtstedt</title>
 
   <link rel="stylesheet" href="style.css">
+  <script src="https://www.fussball.de/widgets.js"></script>
 
   <style>
     html {
@@ -65,6 +66,7 @@
       font-weight: 700;
     }
 
+    /* ANSPRECHPARTNER */
     .hero-contact {
       background: #fff;
       color: #08172e;
@@ -102,6 +104,7 @@
       text-decoration: underline;
     }
 
+    /* INHALT */
     .team-section {
       padding: 75px 0;
     }
@@ -127,82 +130,13 @@
       overflow: hidden;
     }
 
+    .fupa-container {
+      min-height: 160px;
+    }
+
     .fupa-content {
       width: 100%;
       overflow-x: auto;
-    }
-
-    /* DATENSCHUTZ: EXTERNE WIDGETS */
-
-    .external-consent {
-      min-height: 210px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      gap: 15px;
-      padding: 28px 20px;
-      background: #f5f8fc;
-      border: 1px solid #e0e8f3;
-      border-radius: 7px;
-      text-align: center;
-    }
-
-    .external-consent h3 {
-      color: #08172e;
-      font-size: 27px;
-      margin: 0;
-    }
-
-    .external-consent p {
-      color: #52657e;
-      font-size: 14px;
-      line-height: 1.7;
-      max-width: 570px;
-      margin: 0;
-    }
-
-    .external-consent button {
-      background: #1763d4;
-      color: #fff;
-      border: 0;
-      border-radius: 4px;
-      padding: 15px 24px;
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 800;
-      cursor: pointer;
-    }
-
-    .external-consent button:hover {
-      background: #1252b4;
-    }
-
-    .external-consent button:disabled {
-      opacity: .65;
-      cursor: wait;
-    }
-
-    .external-consent a {
-      color: #1763d4;
-      text-decoration: underline;
-    }
-
-    .external-widget {
-      width: 100%;
-      min-width: 0;
-      overflow-x: auto;
-    }
-
-    .external-widget[hidden],
-    .external-consent[hidden] {
-      display: none;
-    }
-
-    .widget-error {
-      color: #9c2525;
-      font-size: 13px;
-      line-height: 1.6;
     }
 
     @media (max-width: 900px) {
@@ -336,33 +270,18 @@
         </h2>
 
         <div class="fupa-container">
+          <div class="fupa-content">
 
-          <div class="external-consent" id="consent-fupa">
-            <h3>FuPa-Kader anzeigen</h3>
+            <div id="fp-widget_root-3NQJaG4sd51Wjnj2ZgPqgdhz4r6">
+              <a
+                href="https://www.fupa.net/club/vfb-blau-weiss-voigtstedt"
+                target="_blank"
+                rel="noopener noreferrer">
+                VfB Blau-Weiß Voigtstedt auf FuPa
+              </a>
+            </div>
 
-            <p>
-              Der Kader wird von FuPa bereitgestellt.
-              Beim Laden können personenbezogene Daten,
-              insbesondere deine IP-Adresse, an FuPa
-              übermittelt werden.
-            </p>
-
-            <button type="button" data-load-widget="fupa">
-              FuPa-Kader laden
-            </button>
-
-            <p>
-              Weitere Informationen in unserer
-              <a href="datenschutz.html">Datenschutzerklärung</a>.
-            </p>
           </div>
-
-          <div
-            class="external-widget fupa-content"
-            id="widget-fupa"
-            hidden>
-          </div>
-
         </div>
 
       </div>
@@ -381,33 +300,12 @@
         </h2>
 
         <div class="team-widget-container">
-
-          <div class="external-consent" id="consent-matches">
-            <h3>Spielplan anzeigen</h3>
-
-            <p>
-              Der Spielplan wird von FUSSBALL.DE
-              bereitgestellt. Beim Laden können
-              personenbezogene Daten an diesen
-              Anbieter übertragen werden.
-            </p>
-
-            <button type="button" data-load-widget="matches">
-              Spielplan laden
-            </button>
-
-            <p>
-              Weitere Informationen in unserer
-              <a href="datenschutz.html">Datenschutzerklärung</a>.
-            </p>
-          </div>
-
           <div
-            class="external-widget"
-            id="widget-matches"
-            hidden>
+            class="fussballde_widget"
+            data-id="f69d9144-d95b-4f6e-a7ae-4e6e818ba455"
+            data-type="team-matches"
+            style="width:100%">
           </div>
-
         </div>
 
       </div>
@@ -426,33 +324,12 @@
         </h2>
 
         <div class="team-widget-container">
-
-          <div class="external-consent" id="consent-table">
-            <h3>Tabelle anzeigen</h3>
-
-            <p>
-              Die Tabelle wird von FUSSBALL.DE
-              bereitgestellt. Beim Laden können
-              personenbezogene Daten an diesen
-              Anbieter übertragen werden.
-            </p>
-
-            <button type="button" data-load-widget="table">
-              Tabelle laden
-            </button>
-
-            <p>
-              Weitere Informationen in unserer
-              <a href="datenschutz.html">Datenschutzerklärung</a>.
-            </p>
-          </div>
-
           <div
-            class="external-widget"
-            id="widget-table"
-            hidden>
+            class="fussballde_widget"
+            data-id="3ff36dcd-b8ae-4e94-b189-1fbad88fa89b"
+            data-type="table"
+            style="width:100%">
           </div>
-
         </div>
 
       </div>
@@ -481,6 +358,7 @@
             Ansprechpartner.
           </p>
 
+          <!-- SPRUNGLINK ZUM ANSPRECHPARTNER -->
           <a
             class="btn primary"
             href="#ansprechpartner">
@@ -514,154 +392,8 @@
   <!-- WEBSITE-JAVASCRIPT -->
   <script src="script.js"></script>
 
-  <!-- EXTERNE WIDGETS ERST NACH KLICK LADEN -->
-  <script>
-    const externalScripts = {};
-
-    function loadExternalScript(key, url) {
-      if (externalScripts[key]) {
-        return externalScripts[key];
-      }
-
-      externalScripts[key] = new Promise((resolve, reject) => {
-        const script = document.createElement('script');
-
-        script.src = url;
-        script.async = true;
-
-        script.onload = resolve;
-
-        script.onerror = () => {
-          delete externalScripts[key];
-          reject(new Error('Externes Skript konnte nicht geladen werden'));
-        };
-
-        document.body.appendChild(script);
-      });
-
-      return externalScripts[key];
-    }
-
-    const widgetSettings = {
-      fupa: {
-        consent: 'consent-fupa',
-        target: 'widget-fupa'
-      },
-
-      matches: {
-        consent: 'consent-matches',
-        target: 'widget-matches',
-        widgetId: 'f69d9144-d95b-4f6e-a7ae-4e6e818ba455',
-        widgetType: 'team-matches'
-      },
-
-      table: {
-        consent: 'consent-table',
-        target: 'widget-table',
-        widgetId: '3ff36dcd-b8ae-4e94-b189-1fbad88fa89b',
-        widgetType: 'table'
-      }
-    };
-
-    async function activateWidget(type) {
-      const settings = widgetSettings[type];
-
-      if (!settings) {
-        return;
-      }
-
-      const consent = document.getElementById(settings.consent);
-      const target = document.getElementById(settings.target);
-      const button = consent.querySelector('button');
-
-      if (button.disabled) {
-        return;
-      }
-
-      button.disabled = true;
-      button.textContent = 'Wird geladen ...';
-
-      try {
-        if (type === 'fupa') {
-          const root = document.createElement('div');
-
-          root.id = 'fp-widget_root-3NQJaG4sd51Wjnj2ZgPqgdhz4r6';
-
-          const link = document.createElement('a');
-          link.href =
-            'https://www.fupa.net/club/vfb-blau-weiss-voigtstedt';
-
-          link.target = '_blank';
-          link.rel = 'noopener noreferrer';
-          link.textContent =
-            'VfB Blau-Weiß Voigtstedt auf FuPa';
-
-          root.appendChild(link);
-          target.appendChild(root);
-
-          await loadExternalScript(
-            'fupa',
-            'https://widget-api.fupa.net/vendor/widget.js?v1'
-          );
-
-        } else {
-          /*
-            Beide FUSSBALL.DE-Container vor dem Laden
-            des Skripts anlegen, da das Widget-Skript
-            die Elemente beim Start suchen kann.
-          */
-
-          for (const widgetType of ['matches', 'table']) {
-            const item = widgetSettings[widgetType];
-            const element = document.getElementById(item.target);
-
-            if (!element.querySelector('.fussballde_widget')) {
-              const widget = document.createElement('div');
-
-              widget.className = 'fussballde_widget';
-              widget.dataset.id = item.widgetId;
-              widget.dataset.type = item.widgetType;
-              widget.style.width = '100%';
-
-              element.appendChild(widget);
-            }
-          }
-
-          await loadExternalScript(
-            'fussballde',
-            'https://www.fussball.de/widgets.js'
-          );
-        }
-
-        consent.hidden = true;
-        target.hidden = false;
-
-      } catch (error) {
-        console.error('Widget konnte nicht geladen werden:', error);
-
-        button.disabled = false;
-        button.textContent = 'Erneut versuchen';
-
-        let errorMessage = consent.querySelector('.widget-error');
-
-        if (!errorMessage) {
-          errorMessage = document.createElement('p');
-          errorMessage.className = 'widget-error';
-          consent.appendChild(errorMessage);
-        }
-
-        errorMessage.textContent =
-          'Der externe Inhalt konnte nicht geladen werden. ' +
-          'Bitte versuche es später erneut.';
-      }
-    }
-
-    document.querySelectorAll('[data-load-widget]').forEach(button => {
-      button.addEventListener('click', () => {
-        activateWidget(button.dataset.loadWidget);
-      });
-    });
-  </script>
+  <!-- FUPA-KADER -->
+  <script src="https://widget-api.fupa.net/vendor/widget.js?v1"></script>
 
   <!-- ANSPRECHPARTNER AUS PAGES CMS -->
   <script>

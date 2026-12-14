@@ -152,6 +152,7 @@
       margin: 12px 0;
     }
 
+    /* ERGEBNISDIENST */
     .results-section {
       padding: 75px 0;
     }
@@ -167,6 +168,23 @@
     .results-box p {
       color: #526071;
       line-height: 1.7;
+    }
+
+    .tkv-frame {
+      display: block;
+      width: 100%;
+      height: 850px;
+      margin-top: 30px;
+      border: 1px solid #e4eaf3;
+      border-radius: 9px;
+      background: #fff;
+    }
+
+    .tkv-note {
+      margin-top: 15px;
+      font-size: 13px;
+      color: #64748b;
+      line-height: 1.6;
     }
 
     @media (max-width: 900px) {
@@ -188,12 +206,21 @@
       .team-hero {
         padding: 65px 0;
       }
+
+      .results-box {
+        padding: 18px;
+      }
+
+      .tkv-frame {
+        height: 650px;
+      }
     }
   </style>
 </head>
 
 <body>
 
+  <!-- NAVIGATION -->
   <header class="top">
     <a class="brand" href="index.html">
       <img class="brand-logo"
@@ -246,6 +273,7 @@
           </p>
         </div>
 
+        <!-- ANSPRECHPARTNER -->
         <aside class="hero-contact">
           <span class="contact-label">
             DEIN ANSPRECHPARTNER
@@ -280,7 +308,7 @@
       </div>
     </section>
 
-    <!-- SPIELPLAN -->
+    <!-- SPIELPLAN & ERGEBNISSE -->
     <section class="results-section">
       <div class="wrap">
 
@@ -293,10 +321,12 @@
         </h2>
 
         <div class="results-box">
+
           <p>
-            Alle offiziellen Spieltermine und
-            Ergebnisse findest du beim
-            Thüringer Kegler-Verband.
+            Hier findest du den offiziellen
+            Ergebnisdienst des Thüringer
+            Kegler-Verbands mit Spielterminen
+            und Ergebnissen.
           </p>
 
           <a class="btn primary"
@@ -305,6 +335,24 @@
              rel="noopener noreferrer">
             ZUM TKV-ERGEBNISDIENST ↗
           </a>
+
+          <!-- TEST: TKV-SEITE DIREKT EINBINDEN -->
+          <iframe
+            class="tkv-frame"
+            src="https://www.tkv-kegeln.de/index.php?article_id=743"
+            title="Thüringer Kegler-Verband – Spielplan und Ergebnisse"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+          </iframe>
+
+          <p class="tkv-note">
+            Die Einbindung des TKV-Ergebnisdienstes
+            wird derzeit getestet. Sollte die Anzeige
+            nicht funktionieren, kannst du den
+            Ergebnisdienst über den Button oben
+            direkt öffnen.
+          </p>
+
         </div>
 
       </div>
@@ -342,6 +390,7 @@
 
   </main>
 
+  <!-- FOOTER -->
   <footer>
     <div class="wrap footer-inner">
       <div>
@@ -358,6 +407,7 @@
 
   <script src="script.js"></script>
 
+  <!-- SPIELER UND KONTAKTDATEN AUS PAGES CMS -->
   <script>
     async function loadKegeln() {
       try {
@@ -365,7 +415,9 @@
           cache: 'no-store'
         });
 
-        if (!response.ok) throw new Error('Daten nicht gefunden');
+        if (!response.ok) {
+          throw new Error('Daten nicht gefunden');
+        }
 
         const data = await response.json();
         const team = data.mannschaft1 || {};
@@ -374,7 +426,8 @@
         playersBox.replaceChildren();
 
         const players = Array.isArray(team.spieler)
-          ? team.spieler : [];
+          ? team.spieler
+          : [];
 
         if (!players.length) {
           playersBox.textContent =
@@ -395,9 +448,19 @@
           ) {
             const img = document.createElement('img');
             img.className = 'player-image';
-            img.src = photo.startsWith('/') ? photo : '/' + photo;
+            img.src = photo.startsWith('/')
+              ? photo
+              : '/' + photo;
             img.alt = 'Foto von ' + (player.name || 'Spieler');
             img.loading = 'lazy';
+
+            img.onerror = () => {
+              const placeholder = document.createElement('div');
+              placeholder.className = 'player-placeholder';
+              placeholder.textContent = '🎳';
+              img.replaceWith(placeholder);
+            };
+
             card.appendChild(img);
           } else {
             const placeholder = document.createElement('div');
@@ -424,6 +487,7 @@
         }
 
         const contact = team.ansprechpartner || {};
+
         document.getElementById('contact-name').textContent =
           contact.name || 'Wird ergänzt';
 
@@ -432,7 +496,8 @@
 
         if (contact.telefon) {
           const a = document.createElement('a');
-          a.href = 'tel:' + contact.telefon.replace(/[^\d+]/g, '');
+          a.href = 'tel:' +
+            String(contact.telefon).replace(/[^\d+]/g, '');
           a.textContent = '☎ ' + contact.telefon;
           details.appendChild(a);
         }
@@ -449,7 +514,11 @@
         }
 
       } catch (error) {
-        console.error('Kegeldaten konnten nicht geladen werden:', error);
+        console.error(
+          'Kegeldaten konnten nicht geladen werden:',
+          error
+        );
+
         document.getElementById('players').textContent =
           'Die Spielerdaten konnten nicht geladen werden.';
       }
@@ -460,4 +529,3 @@
 
 </body>
 </html>
-

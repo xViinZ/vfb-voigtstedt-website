@@ -294,3 +294,37 @@ content:
               - name: foto
                 label: Spielerfoto
                 type: image
+
+  - name: freizeitsport
+    label: Freizeitsport
+    type: file
+    path: freizeitsport.json
+    fields:
+      - name: angebote
+        label: Sportangebote
+        type: object
+        list: true
+        fields:
+          - { name: id, label: Kennung (z.B. tischtennis), type: string, required: true }
+          - { name: name, label: Sportart, type: string, required: true }
+          - { name: untertitel, label: Untertitel, type: string }
+          - { name: beschreibung, label: Beschreibung, type: text }
+          - { name: bild, label: Titelbild, type: image }
+          - name: galerie
+            label: Bildergalerie
+            type: object
+            list: true
+            fields:
+              - { name: bild, label: Foto, type: image, required: true }
+              - { name: beschreibung, label: Bildbeschreibung, type: string }
+          - { name: trainingszeiten, label: Trainingszeiten, type: text }
+          - { name: trainingsort, label: Trainingsort, type: string }
+          - { name: zielgruppe, label: Zielgruppe, type: string }
+          - name: ansprechpartner
+            label: Ansprechpartner
+            type: object
+            fields:
+              - { name: name, label: Name, type: string }
+              - { name: telefon, label: Telefon, type: string }
+              - { name: email, label: E-Mail, type: string }
+          - { name: aktiv, label: Auf Website anzeigen, type: boolean, default: true }

@@ -1,20 +1,9 @@
-
 {
   "mannschaft1": {
-    "ansprechpartner": {
-      "name": "",
-      "telefon": "",
-      "email": ""
-    },
-    "spieler": []
-  },
-  "mannschaft2": {
-    "ansprechpartner": {
-      "name": "",
-      "telefon": "",
-      "email": ""
-    },
-    "spieler": []
+    "spieler": [
+      {
+        "name": "Jonas Merkel"
+      }
+    ]
   }
 }
-

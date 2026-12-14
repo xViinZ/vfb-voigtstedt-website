@@ -1,25 +1,646 @@
 
-  - name: vereinskontakt
-    label: Kontakt - Allgemeiner Vereinskontakt
-    type: file
-    path: kontakt-daten.json
-    fields:
-      - name: vereinsname
-        label: Vereinsname
-        type: string
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-      - name: name
-        label: Name des Ansprechpartners
-        type: string
+  <meta name="description"
+        content="Kontakt zum VfB Blau-Weiß Voigtstedt. Ansprechpartner, Sektionen und Informationen rund um unseren Verein.">
 
-      - name: beschreibung
-        label: Beschreibung
-        type: string
+  <title>Kontakt | VfB Blau-Weiß Voigtstedt</title>
 
-      - name: email
-        label: E-Mail-Adresse
-        type: string
+  <link rel="stylesheet" href="style.css">
 
-      - name: telefon
-        label: Telefonnummer
-        type: string
+  <style>
+    .contact-hero {
+      background: linear-gradient(125deg,#08172e,#123b75);
+      color: #fff;
+      padding: 85px 0 90px;
+    }
+
+    .contact-hero .eyebrow {
+      color: #8dbaff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .contact-hero h1 {
+      font-size: clamp(48px,8vw,95px);
+      font-weight: 900;
+      line-height: 1;
+      margin: 22px 0;
+    }
+
+    .contact-hero h1 em {
+      color: #86baff;
+      font-style: normal;
+    }
+
+    .contact-hero p {
+      max-width: 650px;
+      color: #d3e2f5;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .contact-section {
+      padding: 80px 0;
+    }
+
+    .contact-section.alt {
+      background: #f5f7fb;
+    }
+
+    .contact-section h2 {
+      color: #08172e;
+      font-size: clamp(28px,4vw,43px);
+      font-weight: 900;
+      margin: 12px 0 28px;
+      text-transform: uppercase;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 22px;
+      margin-top: 32px;
+    }
+
+    .contact-card {
+      background: #fff;
+      border: 1px solid #e4eaf3;
+      border-radius: 10px;
+      padding: 30px;
+    }
+
+    .contact-card .card-number {
+      display: block;
+      color: #4776ad;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 28px;
+    }
+
+    .contact-card h3 {
+      color: #08172e;
+      font-size: 24px;
+      font-weight: 900;
+      margin: 0 0 14px;
+      text-transform: uppercase;
+    }
+
+    .contact-card p {
+      color: #526071;
+      line-height: 1.7;
+      margin: 0 0 24px;
+    }
+
+    .contact-card a {
+      color: #123b75;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .contact-card a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-info {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .contact-info p {
+      color: #526071;
+      line-height: 1.8;
+      max-width: 550px;
+    }
+
+    .info-box {
+      background: #fff;
+      border: 1px solid #e4eaf3;
+      border-radius: 10px;
+      padding: 32px;
+    }
+
+    .info-box strong {
+      display: block;
+      color: #08172e;
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .info-box p {
+      margin: 0 0 18px;
+    }
+
+    .info-box a {
+      color: #123b75;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .info-box a:hover {
+      text-decoration: underline;
+    }
+
+    /* CMS-KONTAKTDATEN */
+    .info-box .cms-contact-name {
+      font-weight: 700;
+      color: #08172e;
+    }
+
+    .info-box .cms-contact-description {
+      color: #526071;
+    }
+
+    .info-box .cms-contact-line {
+      margin-bottom: 12px;
+      overflow-wrap: anywhere;
+    }
+
+    .info-box .cms-contact-line span {
+      display: block;
+      color: #526071;
+      font-size: 13px;
+      margin-bottom: 3px;
+    }
+
+    /* LEERE CMS-FELDER AUSBLENDEN */
+    [hidden] {
+      display: none !important;
+    }
+
+    @media(max-width:850px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .contact-info {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+    }
+
+    @media(max-width:600px) {
+      .contact-hero {
+        padding: 55px 0 65px;
+      }
+
+      .contact-section {
+        padding: 55px 0;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-card,
+      .info-box {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="top">
+
+    <a class="brand" href="index.html">
+      <img
+        class="brand-logo"
+        src="VfB_Voigtstedt_Wappen.png"
+        alt="Vereinswappen VfB Blau-Weiß Voigtstedt">
+
+      <span>
+        VfB BLAU-WEISS
+        <small>VOIGTSTEDT</small>
+      </span>
+    </a>
+
+    <button
+      class="menu"
+      aria-label="Menü öffnen"
+      aria-expanded="false">
+      ☰
+    </button>
+
+    <nav id="nav" aria-label="Hauptnavigation">
+      <a href="index.html">Startseite</a>
+      <a href="fussball.html">Fußball</a>
+      <a href="kegeln.html">Kegeln</a>
+      <a href="freizeitsport.html">Freizeitsport</a>
+      <a href="verein.html">Verein</a>
+      <a href="sponsoren.html">Sponsoren</a>
+
+      <a
+        href="https://fcroeder.de/vfb-blau-weiss-voigtstedt-teamshop"
+        target="_blank"
+        rel="noopener noreferrer">
+        Vereinsshop
+      </a>
+
+      <a class="active" href="kontakt.html">Kontakt</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- TITELBEREICH -->
+    <section class="contact-hero">
+      <div class="wrap">
+
+        <div class="eyebrow">
+          VfB BLAU-WEISS VOIGTSTEDT / KONTAKT
+        </div>
+
+        <h1>
+          WIR SIND<br>
+          <em>FÜR DICH DA.</em>
+        </h1>
+
+        <p>
+          Du hast Fragen zu unserem Verein,
+          möchtest Mitglied werden oder
+          uns unterstützen?
+
+          Wir freuen uns darauf,
+          von dir zu hören.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ALLGEMEINER KONTAKT -->
+    <section class="contact-section">
+      <div class="wrap">
+
+        <span class="kicker">
+          DEIN DRAHT ZUM VEREIN
+        </span>
+
+        <h2>
+          KONTAKT ZUM VfB<span class="dot">.</span>
+        </h2>
+
+        <div class="contact-info">
+
+          <div>
+            <p>
+              Ob allgemeine Fragen, Mitgliedschaft,
+              Sponsoring oder Unterstützung
+              unserer Vereinsarbeit:
+              Wir helfen dir gerne weiter.
+            </p>
+
+            <p>
+              Wende dich direkt an unseren Verein
+              oder an die jeweilige Sektion.
+            </p>
+          </div>
+
+          <!-- KONTAKTDATEN AUS PAGES CMS -->
+          <div class="info-box" id="vereinskontakt">
+
+            <strong id="kontakt-vereinsname">
+              VfB Blau-Weiß Voigtstedt
+            </strong>
+
+            <p
+              id="kontakt-name"
+              class="cms-contact-name"
+              hidden>
+            </p>
+
+            <p
+              id="kontakt-beschreibung"
+              class="cms-contact-description">
+              Allgemeine Vereinsanfragen
+            </p>
+
+            <p
+              id="kontakt-email-zeile"
+              class="cms-contact-line"
+              hidden>
+              <span>E-Mail</span>
+              <a id="kontakt-email"></a>
+            </p>
+
+            <p
+              id="kontakt-telefon-zeile"
+              class="cms-contact-line"
+              hidden>
+              <span>Telefon</span>
+              <a id="kontakt-telefon"></a>
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEKTIONEN -->
+    <section class="contact-section alt">
+      <div class="wrap">
+
+        <span class="kicker">
+          DIE RICHTIGEN ANSPRECHPARTNER
+        </span>
+
+        <h2>
+          UNSERE SEKTIONEN<span class="dot">.</span>
+        </h2>
+
+        <div class="contact-grid">
+
+          <!-- FUSSBALL -->
+          <div class="contact-card">
+
+            <span class="card-number">
+              01 / SEKTION
+            </span>
+
+            <h3>FUSSBALL</h3>
+
+            <p>
+              Fragen zu unseren Mannschaften,
+              zum Trainingsbetrieb oder
+              zur Mitgliedschaft im Fußball?
+            </p>
+
+            <a href="fussball.html">
+              ZUR SEKTION FUSSBALL ↗
+            </a>
+
+          </div>
+
+          <!-- KEGELN -->
+          <div class="contact-card">
+
+            <span class="card-number">
+              02 / SEKTION
+            </span>
+
+            <h3>KEGELN</h3>
+
+            <p>
+              Du interessierst dich für
+              unseren Kegelsport oder
+              möchtest mitmachen?
+            </p>
+
+            <a href="kegeln.html">
+              ZUR SEKTION KEGELN ↗
+            </a>
+
+          </div>
+
+          <!-- FREIZEITSPORT -->
+          <div class="contact-card">
+
+            <span class="card-number">
+              03 / SEKTION
+            </span>
+
+            <h3>FREIZEITSPORT</h3>
+
+            <p>
+              Du möchtest gemeinsam
+              mit anderen aktiv sein
+              und unseren Freizeitsport kennenlernen?
+            </p>
+
+            <a href="freizeitsport.html">
+              ZUR SEKTION FREIZEITSPORT ↗
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SPORTGELÄNDE -->
+    <section class="contact-section">
+      <div class="wrap">
+
+        <span class="kicker">
+          HIER SIND WIR ZU HAUSE
+        </span>
+
+        <h2>
+          UNSER SPORTGELÄNDE<span class="dot">.</span>
+        </h2>
+
+        <div class="contact-info">
+
+          <div>
+            <p>
+              Unser Sportgelände ist
+              ein wichtiger Treffpunkt
+              für Sport, Gemeinschaft
+              und Vereinsleben in Voigtstedt.
+            </p>
+
+            <p>
+              Hier finden unsere Fußballspiele,
+              Trainingseinheiten und
+              verschiedene Vereinsveranstaltungen statt.
+            </p>
+          </div>
+
+          <div class="info-box">
+
+            <strong>
+              Sportgelände VfB Blau-Weiß Voigtstedt
+            </strong>
+
+            <p>
+              Voigtstedt, Thüringen
+            </p>
+
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=Sportplatz+Voigtstedt"
+              target="_blank"
+              rel="noopener noreferrer">
+              ANFAHRT ANZEIGEN ↗
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- MITGLIED WERDEN -->
+    <section class="section contact">
+      <div class="wrap split">
+
+        <div>
+          <span class="kicker">
+            SPORT VERBINDET
+          </span>
+
+          <h2>
+            WERDE TEIL<br>
+            DES VfB.
+          </h2>
+        </div>
+
+        <div>
+          <p>
+            Egal ob Fußball, Kegeln
+            oder Freizeitsport:
+            Bei uns ist jeder willkommen,
+            der Freude an Sport und
+            Gemeinschaft hat.
+          </p>
+
+          <a class="btn primary" href="verein.html">
+            UNSEREN VEREIN KENNENLERNEN ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap footer-inner">
+
+      <div>
+        <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
+        <small>Sport. Gemeinschaft. Heimat.</small>
+      </div>
+
+      <div>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <span>© <span id="year"></span> VfB Voigtstedt</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- KONTAKTDATEN AUS PAGES CMS LADEN -->
+  <script>
+    async function ladeVereinskontakt() {
+      try {
+        const response = await fetch('kontakt-daten.json', {
+          cache: 'no-store'
+        });
+
+        if (!response.ok) {
+          throw new Error('Kontaktdaten konnten nicht geladen werden.');
+        }
+
+        const daten = await response.json();
+
+        function wert(feld) {
+          return typeof feld === 'string' ? feld.trim() : '';
+        }
+
+        function setzeText(id, inhalt) {
+          const element = document.getElementById(id);
+          if (!element) return;
+
+          element.textContent = inhalt;
+          element.hidden = !inhalt;
+        }
+
+        // Vereinsname
+        setzeText(
+          'kontakt-vereinsname',
+          wert(daten.vereinsname)
+        );
+
+        // Ansprechpartner
+        setzeText(
+          'kontakt-name',
+          wert(daten.name)
+        );
+
+        // Beschreibung
+        setzeText(
+          'kontakt-beschreibung',
+          wert(daten.beschreibung)
+        );
+
+        // E-Mail-Adresse
+        const email = wert(daten.email);
+        const emailZeile = document.getElementById(
+          'kontakt-email-zeile'
+        );
+        const emailLink = document.getElementById(
+          'kontakt-email'
+        );
+
+        const gueltigeEmail =
+          /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+        emailZeile.hidden = !gueltigeEmail;
+
+        if (gueltigeEmail) {
+          emailLink.textContent = email;
+          emailLink.href = 'mailto:' + email;
+        } else {
+          emailLink.removeAttribute('href');
+          emailLink.textContent = '';
+        }
+
+        // Telefonnummer
+        const telefon = wert(daten.telefon);
+        const telefonZeile = document.getElementById(
+          'kontakt-telefon-zeile'
+        );
+        const telefonLink = document.getElementById(
+          'kontakt-telefon'
+        );
+
+        const telefonNummer = telefon.replace(
+          /[\s()./-]/g,
+          ''
+        );
+
+        const gueltigesTelefon =
+          /^\+?[0-9]{3,20}$/.test(telefonNummer);
+
+        telefonZeile.hidden = !gueltigesTelefon;
+
+        if (gueltigesTelefon) {
+          telefonLink.textContent = telefon;
+          telefonLink.href = 'tel:' + telefonNummer;
+        } else {
+          telefonLink.removeAttribute('href');
+          telefonLink.textContent = '';
+        }
+
+      } catch (fehler) {
+        console.error(
+          'Fehler beim Laden der Vereinskontaktdaten:',
+          fehler
+        );
+      }
+    }
+
+    ladeVereinskontakt();
+  </script>
+
+</body>
+</html>

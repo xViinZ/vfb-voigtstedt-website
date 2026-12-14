@@ -1,1 +1,477 @@
 
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Die 2. Kegelmannschaft des VfB Blau-Weiß Voigtstedt – Spieler, Spielplan und Ergebnisse.">
+
+  <title>2. Kegelmannschaft | VfB Blau-Weiß Voigtstedt</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* MANNSCHAFTSSEITE */
+    .team-hero {
+      background: linear-gradient(125deg, #08172e, #123b75);
+      color: #fff;
+      padding: 90px 0;
+    }
+
+    .team-hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 330px;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .team-hero .eyebrow {
+      color: #8dbaff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .team-hero h1 {
+      font-size: clamp(42px, 7vw, 75px);
+      font-weight: 900;
+      line-height: 1.05;
+      margin: 18px 0;
+      text-transform: uppercase;
+    }
+
+    .team-hero h1 em {
+      color: #86baff;
+      font-style: normal;
+    }
+
+    .team-hero p {
+      max-width: 600px;
+      color: #d3e2f5;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    /* ANSPRECHPARTNER */
+    .hero-contact {
+      background: #fff;
+      color: #08172e;
+      padding: 28px;
+      border-radius: 9px;
+      box-shadow: 0 15px 40px rgba(0,0,0,.12);
+    }
+
+    .hero-contact .contact-label {
+      color: #1456a3;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .hero-contact h2 {
+      margin: 12px 0 18px;
+      font-size: 25px;
+      font-weight: 900;
+      line-height: 1.2;
+      overflow-wrap: anywhere;
+    }
+
+    .hero-contact a {
+      display: block;
+      color: #1456a3;
+      text-decoration: none;
+      margin-top: 12px;
+      overflow-wrap: anywhere;
+    }
+
+    /* SPIELER */
+    .players-section {
+      background: #f5f7fb;
+      padding: 75px 0;
+    }
+
+    .players-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+
+    .player-card {
+      background: #fff;
+      border: 1px solid #e4eaf3;
+      border-radius: 9px;
+      overflow: hidden;
+    }
+
+    .player-image {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      display: block;
+      background: #e8eef6;
+    }
+
+    .player-placeholder {
+      aspect-ratio: 4 / 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg,#102c55,#2265b1);
+      color: #b9d7ff;
+      font-size: 65px;
+    }
+
+    .player-info {
+      padding: 20px;
+    }
+
+    .player-info h3 {
+      color: #08172e;
+      font-size: 19px;
+      font-weight: 900;
+      margin: 0 0 6px;
+      overflow-wrap: anywhere;
+    }
+
+    .player-info p {
+      color: #5b6778;
+      margin: 0;
+      font-size: 13px;
+    }
+
+    .section-title {
+      color: #08172e;
+      font-size: clamp(28px,4vw,43px);
+      font-weight: 900;
+      text-transform: uppercase;
+      margin: 12px 0;
+    }
+
+    .results-section {
+      padding: 75px 0;
+    }
+
+    .results-box {
+      margin-top: 25px;
+      background: #f5f7fb;
+      border: 1px solid #e4eaf3;
+      border-radius: 9px;
+      padding: 30px;
+    }
+
+    .results-box p {
+      color: #526071;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 900px) {
+      .team-hero-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .players-grid {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+      }
+    }
+
+    @media (max-width: 520px) {
+      .players-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .team-hero {
+        padding: 65px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="top">
+    <a class="brand" href="index.html">
+      <img class="brand-logo"
+           src="VfB_Voigtstedt_Wappen.png"
+           alt="Vereinswappen VfB Blau-Weiß Voigtstedt">
+      <span>
+        VfB BLAU-WEISS
+        <small>VOIGTSTEDT</small>
+      </span>
+    </a>
+
+    <button class="menu"
+            aria-label="Menü öffnen"
+            aria-expanded="false">☰</button>
+
+    <nav id="nav" aria-label="Hauptnavigation">
+      <a href="index.html">Startseite</a>
+      <a href="fussball.html">Fußball</a>
+      <a class="active" href="kegeln.html">Kegeln</a>
+      <a href="freizeitsport.html">Freizeitsport</a>
+      <a href="verein.html">Verein</a>
+      <a href="sponsoren.html">Sponsoren</a>
+      <a href="https://fcroeder.de/vfb-blau-weiss-voigtstedt-teamshop"
+         target="_blank" rel="noopener noreferrer">Vereinsshop</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- KOPFBEREICH -->
+    <section class="team-hero">
+      <div class="wrap team-hero-layout">
+
+        <div>
+          <div class="eyebrow">
+            VfB BLAU-WEISS VOIGTSTEDT / KEGELN
+          </div>
+
+          <h1>
+            2. KEGEL-<br>
+            <em>MANNSCHAFT.</em>
+          </h1>
+
+          <p>
+            Gemeinsam auf der Bahn.
+            Lerne unsere Spieler kennen und
+            informiere dich über den Spielbetrieb
+            der zweiten Kegelmannschaft.
+          </p>
+        </div>
+
+        <!-- ANSPRECHPARTNER -->
+        <aside class="hero-contact">
+          <span class="contact-label">
+            DEIN ANSPRECHPARTNER
+          </span>
+
+          <h2 id="contact-name">Wird ergänzt</h2>
+
+          <div id="contact-details">
+            Kontaktdaten folgen.
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- SPIELER -->
+    <section class="players-section">
+      <div class="wrap">
+
+        <span class="kicker">
+          UNSER TEAM
+        </span>
+
+        <h2 class="section-title">
+          UNSERE SPIELER<span class="dot">.</span>
+        </h2>
+
+        <div id="players" class="players-grid">
+          <p>Spieler werden geladen …</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SPIELPLAN -->
+    <section class="results-section">
+      <div class="wrap">
+
+        <span class="kicker">
+          SAISON 2026/2027
+        </span>
+
+        <h2 class="section-title">
+          SPIELPLAN & ERGEBNISSE<span class="dot">.</span>
+        </h2>
+
+        <div class="results-box">
+          <p>
+            Alle offiziellen Spieltermine und
+            Ergebnisse findest du beim
+            Thüringer Kegler-Verband.
+          </p>
+
+          <a class="btn primary"
+             href="https://www.tkv-kegeln.de/index.php?article_id=743"
+             target="_blank"
+             rel="noopener noreferrer">
+            ZUM TKV-ERGEBNISDIENST ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ZURÜCK -->
+    <section class="section contact">
+      <div class="wrap split">
+
+        <div>
+          <span class="kicker">
+            UNSERE SEKTION KEGELN
+          </span>
+
+          <h2>
+            GEMEINSAM<br>
+            STARK.
+          </h2>
+        </div>
+
+        <div>
+          <p>
+            Entdecke auch unsere erste
+            Kegelmannschaft und erfahre mehr
+            über den Kegelsport beim VfB.
+          </p>
+
+          <a class="btn primary" href="kegeln.html">
+            ALLE KEGELMANNSCHAFTEN ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap footer-inner">
+      <div>
+        <strong>VfB BLAU-WEISS VOIGTSTEDT</strong>
+        <small>Sport. Gemeinschaft. Heimat.</small>
+      </div>
+      <div>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <span>© <span id="year"></span> VfB Voigtstedt</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- SPIELER UND KONTAKTDATEN LADEN -->
+  <script>
+    async function loadKegeln() {
+      try {
+        const response = await fetch('kegeln-spieler.json', {
+          cache: 'no-store'
+        });
+
+        if (!response.ok) throw new Error('Daten nicht gefunden');
+
+        const data = await response.json();
+        const team = data.mannschaft2 || {};
+
+        const playersBox = document.getElementById('players');
+        playersBox.replaceChildren();
+
+        const players = Array.isArray(team.spieler)
+          ? team.spieler : [];
+
+        if (!players.length) {
+          playersBox.textContent =
+            'Die Spielervorstellung wird demnächst ergänzt.';
+        }
+
+        for (const player of players) {
+          const card = document.createElement('article');
+          card.className = 'player-card';
+
+          const photo = String(player.foto || '').trim();
+
+          if (
+            /^\/?media\/[^?#]+$/i.test(photo) &&
+            !photo.includes('..') &&
+            !photo.includes('\\') &&
+            !/[<>"']/.test(photo)
+          ) {
+            const img = document.createElement('img');
+            img.className = 'player-image';
+            img.src = photo.startsWith('/') ? photo : '/' + photo;
+            img.alt = 'Foto von ' + (player.name || 'Spieler');
+            img.loading = 'lazy';
+
+            img.onerror = () => {
+              const placeholder = document.createElement('div');
+              placeholder.className = 'player-placeholder';
+              placeholder.textContent = '🎳';
+              img.replaceWith(placeholder);
+            };
+
+            card.appendChild(img);
+          } else {
+            const placeholder = document.createElement('div');
+            placeholder.className = 'player-placeholder';
+            placeholder.textContent = '🎳';
+            card.appendChild(placeholder);
+          }
+
+          const info = document.createElement('div');
+          info.className = 'player-info';
+
+          const name = document.createElement('h3');
+          name.textContent = player.name || 'Name folgt';
+          info.appendChild(name);
+
+          if (player.funktion) {
+            const role = document.createElement('p');
+            role.textContent = player.funktion;
+            info.appendChild(role);
+          }
+
+          card.appendChild(info);
+          playersBox.appendChild(card);
+        }
+
+        const contact = team.ansprechpartner || {};
+
+        document.getElementById('contact-name').textContent =
+          contact.name || 'Wird ergänzt';
+
+        const details = document.getElementById('contact-details');
+        details.replaceChildren();
+
+        if (contact.telefon) {
+          const a = document.createElement('a');
+          a.href = 'tel:' + contact.telefon.replace(/[^\d+]/g, '');
+          a.textContent = '☎ ' + contact.telefon;
+          details.appendChild(a);
+        }
+
+        if (contact.email) {
+          const a = document.createElement('a');
+          a.href = 'mailto:' + contact.email;
+          a.textContent = '✉ ' + contact.email;
+          details.appendChild(a);
+        }
+
+        if (!contact.telefon && !contact.email) {
+          details.textContent = 'Kontaktdaten folgen.';
+        }
+
+      } catch (error) {
+        console.error('Kegeldaten konnten nicht geladen werden:', error);
+
+        document.getElementById('players').textContent =
+          'Die Spielerdaten konnten nicht geladen werden.';
+      }
+    }
+
+    loadKegeln();
+  </script>
+
+</body>
+</html>
+

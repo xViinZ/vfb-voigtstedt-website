@@ -1,1 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.vfb-blau-weiss-voigtstedt.de/sitemap.xml
 

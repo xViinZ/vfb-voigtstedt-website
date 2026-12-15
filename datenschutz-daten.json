@@ -1,1 +1,76 @@
 
+{
+  "einleitung": "Wir freuen uns über Ihr Interesse an unserem Verein. Der Schutz Ihrer personenbezogenen Daten ist uns wichtig. Nachfolgend informieren wir darüber, welche personenbezogenen Daten beim Besuch unserer Website verarbeitet werden, zu welchen Zwecken dies geschieht und welche Rechte Ihnen zustehen.",
+  "stand": "Entwurf: Dezember 2026",
+  "abschnitte": [
+    {
+      "titel": "Allgemeine Hinweise zur Datenverarbeitung",
+      "text": "Personenbezogene Daten sind Informationen, mit denen eine natürliche Person direkt oder indirekt identifiziert werden kann.\n\nWir verarbeiten personenbezogene Daten nur, soweit dies für den Betrieb unserer Website, die Kommunikation mit Besuchern oder die Darstellung unseres Vereins erforderlich ist und eine entsprechende Rechtsgrundlage besteht.\n\nJe nach Verarbeitung kommen insbesondere Art. 6 Abs. 1 lit. a DSGVO (Einwilligung), Art. 6 Abs. 1 lit. b DSGVO (Vertrag oder vorvertragliche Maßnahmen), Art. 6 Abs. 1 lit. c DSGVO (rechtliche Verpflichtung) oder Art. 6 Abs. 1 lit. f DSGVO (berechtigte Interessen) in Betracht."
+    },
+    {
+      "titel": "Hosting und Serverprotokolle",
+      "text": "Unsere Website wird über Cloudflare Pages bereitgestellt. Anbieter ist Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA.\n\nBeim Aufruf unserer Website werden technisch erforderliche Informationen verarbeitet, um die angeforderten Inhalte an Ihren Browser auszuliefern und die Sicherheit und Funktionsfähigkeit des Angebots zu gewährleisten.\n\nDazu können insbesondere folgende Informationen gehören:\n\n• IP-Adresse des zugreifenden Endgeräts\n• Datum und Uhrzeit des Zugriffs\n• Aufgerufene Seite beziehungsweise Datei\n• Browser- und Geräteinformationen\n• Technische Informationen zur Verbindung\n• Gegebenenfalls die zuvor besuchte Website\n\nDie Verarbeitung erfolgt zur technischen Bereitstellung, Stabilität und Sicherheit unserer Website auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO.\n\nUnser berechtigtes Interesse besteht darin, ein funktionsfähiges und sicheres Internetangebot bereitzustellen.\n\nIm Rahmen der Bereitstellung können personenbezogene Daten durch Cloudflare auch außerhalb der Europäischen Union verarbeitet werden. Die konkret einschlägigen Garantien für internationale Datenübermittlungen richten sich nach den vertraglichen Vereinbarungen mit dem Anbieter.\n\nWeitere Informationen: https://www.cloudflare.com/privacypolicy/"
+    },
+    {
+      "titel": "Verwaltung der Website",
+      "text": "Für die technische Verwaltung und Veröffentlichung unserer Website verwenden wir GitHub und Pages CMS. Die veröffentlichten Inhalte werden in einem Website-Repository gespeichert und über Cloudflare Pages bereitgestellt.\n\nDie Verarbeitung personenbezogener Daten im Zusammenhang mit der Veröffentlichung von Vereinsinformationen erfolgt auf Grundlage der jeweils einschlägigen Rechtsgrundlage nach Art. 6 DSGVO.\n\nWeitere Informationen zu GitHub: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\n\nInformationen zu Pages CMS: https://pagescms.org/"
+    },
+    {
+      "titel": "Domainverwaltung",
+      "text": "Die Vereinsdomain wird über den Anbieter dogado verwaltet. Im Zusammenhang mit der Domainverwaltung und der technischen Namensauflösung können technische Verbindungsdaten verarbeitet werden.\n\nUnser berechtigtes Interesse besteht in der zuverlässigen Erreichbarkeit unserer Website gemäß Art. 6 Abs. 1 lit. f DSGVO.\n\nWeitere Informationen zum Anbieter: https://www.dogado.de/"
+    },
+    {
+      "titel": "Kontaktaufnahme",
+      "text": "Wenn Sie uns per E-Mail, telefonisch oder über andere angegebene Kontaktmöglichkeiten kontaktieren, verarbeiten wir die von Ihnen übermittelten Daten, insbesondere Ihren Namen, Ihre Kontaktdaten und den Inhalt Ihrer Nachricht.\n\nDie Verarbeitung erfolgt zur Bearbeitung und Beantwortung Ihrer Anfrage.\n\nRechtsgrundlage ist je nach Art der Anfrage Art. 6 Abs. 1 lit. b DSGVO oder Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse besteht in der Bearbeitung Ihrer Anfrage und der Kommunikation mit Interessenten und Vereinsmitgliedern.\n\nDie Daten werden gelöscht, sobald sie für die Bearbeitung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen."
+    },
+    {
+      "titel": "Schriftarten",
+      "text": "Unsere Website verwendet Schriftarten zur einheitlichen und ansprechenden Darstellung der Inhalte.\n\nSoweit Schriftarten von externen Servern, beispielsweise über Google Fonts, geladen werden, stellt Ihr Browser eine Verbindung zum jeweiligen Anbieter her. Dabei können insbesondere Ihre IP-Adresse und technische Verbindungsdaten übertragen werden.\n\nWerden Schriftarten lokal auf unserem eigenen Webangebot bereitgestellt, ist für deren Darstellung keine Verbindung zu Google erforderlich.\n\nWeitere Informationen: https://policies.google.com/privacy"
+    },
+    {
+      "titel": "Einbindung von FUSSBALL.DE",
+      "text": "Auf unserer Website werden Informationen zum Fußballspielbetrieb bereitgestellt. Hierzu können insbesondere Spielpläne, Ergebnisse und Tabellen von FUSSBALL.DE eingebunden sein.\n\nAnbieter ist die DFB GmbH & Co. KG, DFB-Campus, Kennedyallee 274, 60528 Frankfurt am Main.\n\nBei der unmittelbaren Einbindung externer Inhalte kann Ihr Browser eine Verbindung zu Servern von FUSSBALL.DE herstellen. Dabei können insbesondere Ihre IP-Adresse sowie technische Browser- und Verbindungsdaten übertragen werden.\n\nJe nach eingesetztem Widget können außerdem Cookies oder ähnliche Technologien verwendet werden. Soweit hierfür eine Einwilligung erforderlich ist, darf die entsprechende Einbindung erst nach dieser Einwilligung erfolgen.\n\nWeitere Informationen: https://www.fussball.de/privacy"
+    },
+    {
+      "titel": "Einbindung von FuPa",
+      "text": "Auf einzelnen Mannschaftsseiten unserer Website werden Informationen zum Fußballspielbetrieb und zu Mannschaftskadern von FuPa eingebunden.\n\nBeim Laden dieser externen Inhalte kann Ihr Browser eine Verbindung zu Servern des Anbieters herstellen. Dabei können insbesondere Ihre IP-Adresse, Browserinformationen und weitere technische Verbindungsdaten verarbeitet werden.\n\nAbhängig von der technischen Einbindung können Cookies oder vergleichbare Technologien eingesetzt werden.\n\nSoweit eine Einwilligung erforderlich ist, dürfen die entsprechenden Inhalte erst nach deren Erteilung geladen werden.\n\nWeitere Informationen zum Anbieter: https://www.fupa.net/"
+    },
+    {
+      "titel": "Einbindung des Thüringer Kegler-Verbandes",
+      "text": "Auf den Seiten unserer Sektion Kegeln werden Informationen zum Spielbetrieb, insbesondere Ergebnisse, Tabellen und Mannschaftsinformationen des Thüringer Kegler-Verbandes, eingebunden.\n\nBeim Laden dieser externen Inhalte kann Ihr Browser eine Verbindung zu den Servern des Thüringer Kegler-Verbandes herstellen. Dabei können insbesondere Ihre IP-Adresse und technische Verbindungsdaten übertragen werden.\n\nSoweit für die Einbindung eine Einwilligung erforderlich ist, dürfen die Inhalte erst nach deren Erteilung geladen werden.\n\nWeitere Informationen zum Anbieter: https://www.tkv-kegeln.de/"
+    },
+    {
+      "titel": "Vereinsfotos und Veröffentlichungen",
+      "text": "Auf unserer Website veröffentlichen wir Informationen über unseren Verein, unsere Sektionen, Mannschaften, sportliche Veranstaltungen und Vereinsaktivitäten.\n\nDabei können Fotos, Namen und Funktionen von Vereinsmitgliedern, Spielern, Trainern, Vorstandsmitgliedern und anderen beteiligten Personen dargestellt werden.\n\nPersonenbezogene Veröffentlichungen erfolgen auf einer jeweils einschlägigen Rechtsgrundlage, insbesondere einer Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO oder, soweit rechtlich zulässig, auf Grundlage berechtigter Interessen nach Art. 6 Abs. 1 lit. f DSGVO unter Berücksichtigung der einschlägigen Bildnisrechte.\n\nUnser berechtigtes Interesse kann insbesondere in der Öffentlichkeitsarbeit, der Berichterstattung über das Vereinsleben und der Darstellung des sportlichen Geschehens bestehen.\n\nBei Aufnahmen von Kindern und Jugendlichen berücksichtigen wir die besonderen Schutzinteressen minderjähriger Personen.\n\nBei Fragen zu einer Veröffentlichung können Sie sich an die im Abschnitt Verantwortliche Stelle genannten Kontaktdaten wenden."
+    },
+    {
+      "titel": "Externe Links und Vereinsshop",
+      "text": "Unsere Website enthält Links zu externen Internetangeboten, beispielsweise zu Sportverbänden, Sponsoren, sozialen Netzwerken und unserem externen Vereinsshop.\n\nBeim Anklicken eines solchen Links verlassen Sie unser Internetangebot. Für die anschließende Verarbeitung personenbezogener Daten durch den jeweiligen Anbieter gelten dessen Datenschutzhinweise.\n\nBei gewöhnlichen externen Links erfolgt durch den Link allein grundsätzlich noch keine Verbindung zum Zielanbieter.\n\nBestellungen im externen Vereinsshop erfolgen beim jeweiligen Shopbetreiber. Für dessen Datenverarbeitung gelten die dort bereitgestellten Datenschutzinformationen."
+    },
+    {
+      "titel": "Cookies und ähnliche Technologien",
+      "text": "Beim Betrieb unserer Website oder bei der Einbindung externer Inhalte können Cookies und vergleichbare Technologien eingesetzt werden.\n\nSoweit Informationen auf Ihrem Endgerät gespeichert oder daraus ausgelesen werden, richtet sich die Zulässigkeit insbesondere nach § 25 TDDDG.\n\nFür nicht unbedingt erforderliche Zugriffe auf Ihr Endgerät ist grundsätzlich eine Einwilligung erforderlich.\n\nTechnisch unbedingt erforderliche Vorgänge können unter den gesetzlichen Voraussetzungen ohne eine solche Einwilligung zulässig sein.\n\nSoweit personenbezogene Daten auf Grundlage einer Einwilligung verarbeitet werden, erfolgt dies gemäß Art. 6 Abs. 1 lit. a DSGVO."
+    },
+    {
+      "titel": "Speicherdauer",
+      "text": "Personenbezogene Daten werden grundsätzlich nur so lange gespeichert, wie dies für den jeweiligen Verarbeitungszweck erforderlich ist.\n\nEine längere Speicherung kann erfolgen, soweit gesetzliche Aufbewahrungspflichten bestehen oder andere rechtliche Gründe dies erfordern.\n\nDie Speicherdauer technischer Zugriffsdaten bei eingesetzten Dienstleistern richtet sich nach deren tatsächlicher Verarbeitung und den vereinbarten Löschfristen."
+    },
+    {
+      "titel": "Ihre Rechte",
+      "text": "Soweit die gesetzlichen Voraussetzungen vorliegen, haben Sie insbesondere folgende Rechte:\n\n• Auskunft über Ihre personenbezogenen Daten gemäß Art. 15 DSGVO\n• Berichtigung unrichtiger Daten gemäß Art. 16 DSGVO\n• Löschung personenbezogener Daten gemäß Art. 17 DSGVO\n• Einschränkung der Verarbeitung gemäß Art. 18 DSGVO\n• Datenübertragbarkeit gemäß Art. 20 DSGVO\n• Widerspruch gemäß Art. 21 DSGVO\n\nWenn eine Verarbeitung auf Ihrer Einwilligung beruht, können Sie diese jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt unberührt.\n\nZur Wahrnehmung Ihrer Rechte wenden Sie sich bitte an die oben genannte verantwortliche Stelle."
+    },
+    {
+      "titel": "Widerspruchsrecht",
+      "text": "Sie haben das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit gegen die Verarbeitung Ihrer personenbezogenen Daten Widerspruch einzulegen, sofern die Verarbeitung auf Art. 6 Abs. 1 lit. e oder lit. f DSGVO beruht.\n\nWir verarbeiten die betreffenden personenbezogenen Daten anschließend nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe für die Verarbeitung nachweisen, die Ihre Interessen, Rechte und Freiheiten überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.\n\nGegen eine Verarbeitung zum Zwecke der Direktwerbung können Sie jederzeit Widerspruch einlegen."
+    },
+    {
+      "titel": "Beschwerderecht",
+      "text": "Sie haben gemäß Art. 77 DSGVO das Recht, sich bei einer Datenschutzaufsichtsbehörde über die Verarbeitung Ihrer personenbezogenen Daten zu beschweren.\n\nFür unseren Verein mit Sitz in Thüringen kommt insbesondere der Thüringer Landesbeauftragte für den Datenschutz und die Informationsfreiheit als zuständige Aufsichtsbehörde in Betracht.\n\nWeitere Informationen: https://www.tlfdi.de/"
+    },
+    {
+      "titel": "Aktualisierung dieser Erklärung",
+      "text": "Wir überprüfen diese Datenschutzerklärung bei wesentlichen Änderungen unserer Website, der eingesetzten Dienste oder der rechtlichen Anforderungen und passen sie bei Bedarf an."
+    }
+  ]
+}
+

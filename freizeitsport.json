@@ -17,6 +17,9 @@
       "untertitel": "Spielerisch in Bewegung",
       "beschreibung": "Beim Kindersport stehen Bewegung, Spiele und gemeinsame Erlebnisse im Mittelpunkt.",
       "trainingsort": "Turnhalle Voigtstedt",
+      "ansprechpartner": {
+        "name": "Birgit Hildenhagen"
+      },
       "aktiv": true
     },
     {

@@ -25,6 +25,9 @@
       "untertitel": "Spaß an Musik und Bewegung",
       "beschreibung": "Beim Kindertanzen entdecken Kinder die Freude an Musik, Rhythmus und Bewegung.",
       "trainingsort": "Turnhalle Voigtstedt",
+      "ansprechpartner": {
+        "name": "Birgit Hildenhagen"
+      },
       "aktiv": true
     },
     {

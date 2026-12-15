@@ -36,6 +36,9 @@
       "untertitel": "Aktiv im Rhythmus",
       "beschreibung": "Aerobic verbindet Bewegung und Rhythmus in der Gruppe.",
       "trainingsort": "Turnhalle Voigtstedt",
+      "ansprechpartner": {
+        "name": "Katrin Lannes"
+      },
       "aktiv": true
     },
     {
@@ -44,6 +47,9 @@
       "untertitel": "Beweglich und gemeinsam aktiv",
       "beschreibung": "Bei der Gymnastik stehen abwechslungsreiche Bewegung und gemeinsames Training im Mittelpunkt.",
       "trainingsort": "Turnhalle Voigtstedt",
+      "ansprechpartner": {
+        "name": "Marina Reddig"
+      },
       "aktiv": true
     }
   ]

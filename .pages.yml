@@ -143,6 +143,40 @@ content:
         label: Verantwortlich für redaktionelle Inhalte
         type: text
 
+  # DATENSCHUTZ
+  - name: datenschutz
+    label: Datenschutz
+    type: file
+    path: datenschutz-daten.json
+    format: json
+    fields:
+      - name: einleitung
+        label: Einleitung
+        type: text
+        options:
+          rows: 6
+
+      - name: stand
+        label: Stand der Erklärung
+        type: string
+
+      - name: abschnitte
+        label: Datenschutzabschnitte
+        type: object
+        list: true
+        fields:
+          - name: titel
+            label: Überschrift
+            type: string
+            required: true
+
+          - name: text
+            label: Inhalt
+            type: text
+            required: true
+            options:
+              rows: 12
+
   # VORSTAND
   - name: vorstand
     label: Vorstand
